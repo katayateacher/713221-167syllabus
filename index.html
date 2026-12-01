@@ -132,7 +132,123 @@
       </div>
     </div>
   </header>
+<!-- ===== แถบทางลัดเข้าบทเรียนและใบงานออนไลน์ ===== -->
+<style>
+  .su-week-hub {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff;
+    border: 1.5px solid #d5e3dc;
+    border-left: 6px solid #1b4d3e;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(27, 77, 62, 0.08);
+    font-family: "Sarabun", "TH Sarabun New", sans-serif;
+    box-sizing: border-box;
+  }
+  .su-week-hub * { box-sizing: border-box; }
+  .su-week-hub-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e6eee9;
+  }
+  .su-week-hub-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1b4d3e;
+  }
+  .su-week-hub-badge {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1b4d3e;
+    background: #eaf3ee;
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
+  .su-week-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px 16px;
+    background: #f9fbfa;
+    border: 1px solid #e2ece7;
+    border-radius: 10px;
+  }
+  .su-week-info h3 {
+    margin: 0 0 4px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1f2937;
+  }
+  .su-week-info p {
+    margin: 0;
+    font-size: 14px;
+    color: #4b5563;
+  }
+  .su-week-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .su-btn-lesson, .su-btn-work {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+  }
+  .su-btn-lesson {
+    background: #ffffff;
+    color: #1b4d3e;
+    border: 1.5px solid #1b4d3e;
+  }
+  .su-btn-work {
+    background: #1b4d3e;
+    color: #ffffff;
+    border: 1.5px solid #1b4d3e;
+  }
+  .su-btn-lesson:hover, .su-btn-work:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+  }
+  @media (max-width: 600px) {
+    .su-week-hub { margin: 14px 12px; padding: 16px; }
+    .su-week-actions { width: 100%; }
+    .su-btn-lesson, .su-btn-work { flex: 1 1 100%; }
+  }
+</style>
 
+<section class="su-week-hub" aria-label="ทางลัดเข้าบทเรียนและใบงานออนไลน์">
+  <div class="su-week-hub-header">
+    <h2 class="su-week-hub-title">บทเรียนและใบงานออนไลน์ประจำสัปดาห์</h2>
+    <span class="su-week-hub-badge">เข้าเรียนและส่งงานได้จากหน้านี้</span>
+  </div>
+
+  <!-- สัปดาห์ที่ 1 -->
+  <div class="su-week-card">
+    <div class="su-week-info">
+      <h3>บทที่ 1 (สัปดาห์ที่ 1): ปฐมนิเทศ บุคลิกภาพ และการพูด 60 วินาที</h3>
+      <p>อ่านเอกสารประกอบการสอนพร้อมภาพประกอบ ทำแบบประเมินตนเอง ฝึกพูด 60 วินาที และส่งงานออนไลน์</p>
+    </div>
+    <div class="su-week-actions">
+      <a class="su-btn-lesson" href="lesson-week1.html">อ่านเนื้อหาบทที่ 1</a>
+      <a class="su-btn-work" href="worksheet-week1.html">ทำใบงานบทที่ 1</a>
+    </div>
+  </div>
+</section>
+<!-- ===== จบแถบทางลัดบทเรียนและใบงาน ===== -->
   <!-- ==================== MAIN CONTENT AREA ==================== -->
   <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
 
