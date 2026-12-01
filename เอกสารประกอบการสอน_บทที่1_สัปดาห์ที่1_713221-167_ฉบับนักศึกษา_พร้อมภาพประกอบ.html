@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เอกสารประกอบการสอน บทที่ 1 (ฉบับนักศึกษาพร้อมภาพประกอบ) | รายวิชา 713221-167</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 16px;
+      background-color: #f4f4f4;
+      color: #000000;
+      font-family: "Sarabun", "TH Sarabun New", "TH SarabunPSK", sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      letter-spacing: 0;
+      word-break: normal;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .print-bar {
+      max-width: 210mm;
+      margin: 0 auto 12px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .print-bar-label {
+      font-size: 14px;
+      color: #333333;
+    }
+
+    .print-bar-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: "Sarabun", "TH Sarabun New", "TH SarabunPSK", sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 6px 14px;
+      background-color: #ffffff;
+      color: #000000;
+      border: 1px solid #555555;
+      border-radius: 2px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #eeeeee;
+    }
+
+    .document-page {
+      max-width: 210mm;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 22mm 19mm 22mm 23mm;
+      border: 1px solid #d6d6d6;
+    }
+
+    .doc-header {
+      text-align: center;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1.5px solid #000000;
+    }
+
+    .doc-header h1 {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0 0 6px 0;
+      line-height: 1.5;
+    }
+
+    .doc-header .chapter-title {
+      font-size: 17.5px;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+      line-height: 1.55;
+      text-align: center;
+    }
+
+    .doc-header .meta-line {
+      font-size: 14.5px;
+      margin: 0 0 2px 0;
+      line-height: 1.65;
+      text-align: center;
+    }
+
+    .doc-header .meta-line:last-child {
+      margin-bottom: 0;
+    }
+
+    section {
+      margin-bottom: 24px;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 17.5px;
+      font-weight: 700;
+      margin: 0 0 12px 0;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #000000;
+      line-height: 1.55;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 18px 0 8px 0;
+      line-height: 1.6;
+    }
+
+    p {
+      margin: 0 0 10px 0;
+      text-align: left;
+      line-height: 1.8;
+    }
+
+    p.indent {
+      text-indent: 2.2em;
+    }
+
+    ul, ol {
+      margin: 6px 0 12px 0;
+      padding-left: 26px;
+    }
+
+    li {
+      margin-bottom: 7px;
+      line-height: 1.75;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-caption {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 14px 0 6px 0;
+      line-height: 1.6;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 6px 0 14px 0;
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      line-height: 1.65;
+    }
+
+    table.data-table th,
+    table.data-table td {
+      border: 1px solid #000000;
+      padding: 8px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    table.data-table th {
+      background-color: #ededed;
+      font-weight: 700;
+      text-align: center;
+      vertical-align: middle;
+      line-height: 1.55;
+    }
+
+    table.data-table td.center {
+      text-align: center;
+    }
+
+    table.data-table td.nowrap {
+      white-space: nowrap;
+    }
+
+    table.data-table tr.total-row {
+      background-color: #ededed;
+      font-weight: 700;
+    }
+
+    table.rubric-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      line-height: 1.58;
+    }
+
+    table.rubric-table th,
+    table.rubric-table td {
+      border: 1px solid #000000;
+      padding: 7px 8px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    table.rubric-table th {
+      background-color: #ededed;
+      font-weight: 700;
+      text-align: center;
+      vertical-align: middle;
+      line-height: 1.5;
+    }
+
+    .callout-box {
+      border: 1px solid #333333;
+      background-color: #f7f7f7;
+      padding: 12px 16px;
+      margin: 16px 0;
+    }
+
+    .callout-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+      line-height: 1.55;
+    }
+
+    .callout-box ol,
+    .callout-box ul {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    .callout-box li {
+      font-size: 14.5px;
+      line-height: 1.7;
+      margin-bottom: 6px;
+    }
+
+    .student-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      margin: 8px 0 16px 0;
+      padding: 10px 12px;
+      border: 1px solid #888888;
+      background-color: #fafafa;
+      font-size: 15px;
+    }
+
+    .student-meta label {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      flex: 1 1 210px;
+    }
+
+    .line-input {
+      font-family: "Sarabun", "TH Sarabun New", "TH SarabunPSK", sans-serif;
+      font-size: 15px;
+      border: none;
+      border-bottom: 1px dotted #000000;
+      background: transparent;
+      color: #000000;
+      flex: 1;
+      min-width: 110px;
+      padding: 1px 4px;
+    }
+
+    .line-input:focus {
+      outline: none;
+      border-bottom: 1px solid #000000;
+    }
+
+    .write-area {
+      width: 100%;
+      min-height: 68px;
+      font-family: "Sarabun", "TH Sarabun New", "TH SarabunPSK", sans-serif;
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: #000000;
+      background-color: #ffffff;
+      border: 1px solid #cccccc;
+      padding: 6px 8px;
+      resize: vertical;
+    }
+
+    .write-area.tall {
+      min-height: 92px;
+    }
+
+    .write-area:focus {
+      outline: none;
+      border-color: #333333;
+    }
+
+    .score-summary {
+      margin: 8px 0 16px 0;
+      padding: 10px 14px;
+      border: 1px solid #555555;
+      background-color: #fafafa;
+      font-size: 14.5px;
+      line-height: 1.7;
+    }
+
+    .mcq-item {
+      margin-bottom: 14px;
+    }
+
+    .mcq-question {
+      font-weight: 500;
+      margin: 0 0 6px 0;
+      line-height: 1.75;
+    }
+
+    .mcq-options {
+      list-style: none;
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .mcq-options li {
+      margin-bottom: 4px;
+      line-height: 1.7;
+    }
+
+    .mcq-options label {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .mcq-options input[type="radio"] {
+      margin-top: 6px;
+      accent-color: #000000;
+    }
+
+    .ca-radio {
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+      accent-color: #000000;
+    }
+
+    .case-box {
+      border: 1px solid #555555;
+      background-color: #fafafa;
+      padding: 10px 14px;
+      margin: 8px 0 14px 0;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    .ref-list {
+      margin: 8px 0 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .ref-list li {
+      padding-left: 2.2em;
+      text-indent: -2.2em;
+      font-size: 14.5px;
+      line-height: 1.7;
+      margin-bottom: 8px;
+    }
+
+    .note-text {
+      font-size: 14.5px;
+      line-height: 1.7;
+      margin: 6px 0 12px 0;
+    }
+
+    .signature-block {
+      margin-top: 28px;
+      text-align: right;
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .doc-footer {
+      margin-top: 28px;
+      padding-top: 10px;
+      border-top: 1px solid #999999;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #333333;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cell-input {
+      width: 100%;
+      font-family: "Sarabun", "TH Sarabun New", "TH SarabunPSK", sans-serif;
+      font-size: 13.5px;
+      border: none;
+      background: transparent;
+      color: #000000;
+      text-align: inherit;
+      padding: 2px;
+    }
+
+    .cell-input:focus {
+      outline: 1px solid #999999;
+    }
+
+    @media screen and (max-width: 768px) {
+      body {
+        padding: 12px 8px;
+        font-size: 15px;
+        line-height: 1.75;
+      }
+
+      .document-page {
+        padding: 20px 14px;
+      }
+
+      table.data-table,
+      table.rubric-table {
+        min-width: 640px;
+      }
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 20mm 18mm 20mm 22mm;
+      @bottom-right {
+        content: "หน้า " counter(page) " จาก " counter(pages);
+        font-family: "Sarabun", "TH Sarabun New", "TH SarabunPSK", sans-serif;
+        font-size: 10pt;
+        color: #000000;
+      }
+    }
+
+    @media print {
+      body {
+        background-color: #ffffff;
+        padding: 0;
+        font-size: 11.5pt;
+        line-height: 1.65;
+      }
+
+      .print-bar,
+      .no-print {
+        display: none !important;
+      }
+
+      .document-page {
+        max-width: none;
+        width: 100%;
+        padding: 0;
+        border: none;
+        margin: 0;
+      }
+
+      .doc-header {
+        margin-bottom: 16px;
+        padding-bottom: 10px;
+      }
+
+      .doc-header h1 {
+        font-size: 14.5pt;
+      }
+
+      .doc-header .chapter-title {
+        font-size: 12.5pt;
+      }
+
+      .doc-header .meta-line {
+        font-size: 10.5pt;
+      }
+
+      section {
+        margin-bottom: 16px;
+      }
+
+      h2 {
+        font-size: 12.5pt;
+        margin: 0 0 8px 0;
+      }
+
+      h3 {
+        font-size: 11.5pt;
+        margin: 12px 0 6px 0;
+      }
+
+      .table-caption {
+        font-size: 10.5pt;
+      }
+
+      .table-wrap {
+        overflow: visible;
+      }
+
+      table.data-table {
+        min-width: 0;
+        font-size: 10pt;
+        line-height: 1.5;
+      }
+
+      table.data-table th,
+      table.data-table td {
+        padding: 5px 7px;
+      }
+
+      table.rubric-table {
+        min-width: 0;
+        font-size: 9.2pt;
+        line-height: 1.45;
+      }
+
+      table.rubric-table th,
+      table.rubric-table td {
+        padding: 4px 6px;
+      }
+
+      .callout-box,
+      .case-box,
+      .score-summary,
+      .student-meta {
+        background-color: #ffffff;
+      }
+
+      .callout-box li,
+      .note-text,
+      .ref-list li {
+        font-size: 10pt;
+        line-height: 1.55;
+      }
+
+      .write-area {
+        border: none;
+        border-bottom: 1px dotted #666666;
+        padding: 2px 0;
+        resize: none;
+        font-size: 10.5pt;
+      }
+
+      .doc-footer {
+        margin-top: 18px;
+        font-size: 9.5pt;
+      }
+
+      thead {
+        display: table-header-group;
+      }
+
+      tr, .callout-box, .mcq-item, .signature-block {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      h2, h3, .table-caption {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      .page-break {
+        break-before: page;
+        page-break-before: always;
+      }
+    }
+
+    figure.visual-figure {
+      margin: 16px 0 18px 0;
+      padding: 12px 12px 10px 12px;
+      border: 1px solid #cfcabf;
+      background-color: #fcfaf6;
+      border-radius: 3px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    figure.visual-figure svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    figure.visual-figure figcaption {
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px dashed #d6d0c4;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #222222;
+      text-align: center;
+    }
+
+    .edition-note {
+      margin: 0 0 16px 0;
+      padding: 8px 12px;
+      border: 1px solid #bdb7aa;
+      background-color: #f8f6f1;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #222222;
+    }
+
+    @media print {
+      figure.visual-figure {
+        background-color: #ffffff;
+        border-color: #888888;
+        padding: 8px;
+        margin: 10px 0 12px 0;
+      }
+
+      figure.visual-figure figcaption {
+        font-size: 9.5pt;
+      }
+
+      .edition-note {
+        font-size: 9.5pt;
+        background-color: #ffffff;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <span class="print-bar-label">เอกสารประกอบการสอน บทที่ 1 (ฉบับนักศึกษาพร้อมภาพประกอบ) | รายวิชา 713221-167</span>
+    <div class="print-bar-actions">
+      <button type="button" class="btn" onclick="window.print()">พิมพ์ / บันทึกเป็น PDF</button>
+    </div>
+  </div>
+
+  <main class="document-page">
+    <header class="doc-header">
+      <h1>เอกสารประกอบการสอน บทที่ 1 (สัปดาห์ที่ 1)</h1>
+      <p class="chapter-title">ปฐมนิเทศรายวิชา บทบาทของบุคลิกภาพและการพูดในที่สาธารณะสำหรับนักส่งเสริมการเกษตร และการประเมินทักษะพื้นฐานก่อนเรียน</p>
+      <p class="meta-line">รายวิชา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ หน่วยกิต 3 (2-3-4)</p>
+      <p class="meta-line">หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาส่งเสริมการเกษตร คณะสัตวศาสตร์และเทคโนโลยีการเกษตร</p>
+      <p class="meta-line">มหาวิทยาลัยศิลปากร วิทยาเขตสารสนเทศเพชรบุรี ภาคการศึกษาที่ 2 ปีการศึกษา 2569</p>
+      <p class="meta-line">อาจารย์ผู้สอน: อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์ วันพุธที่ 2 ธันวาคม 2569 ห้องเรียน 2205 อาคารเรียนรวม 2</p>
+    </header>
+    <div class="edition-note">
+      <strong>ฉบับสื่อเสริมการเรียนรู้สำหรับนักศึกษา (พร้อมแผนภาพประกอบความเข้าใจ)</strong> — จัดทำแยกจากเอกสารประกอบการสอนฉบับวิชาการมาตรฐาน เพื่อช่วยให้นักศึกษามองเห็นภาพรวมแนวคิดหลักในสัปดาห์ที่ 1 ได้ชัดเจนขึ้น สามารถเปิดอ่านบนมือถือ ทำใบกิจกรรม และกดพิมพ์เป็น PDF ส่งงานใน MS Teams ได้ทันที
+    </div>
+
+
+    <section>
+      <h2>แผนบริหารการสอนประจำบทที่ 1</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width: 26%;">องค์ประกอบ</th>
+              <th style="width: 74%;">รายละเอียด</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>หัวข้อเนื้อหาประจำบท</strong></td>
+              <td>
+                1.1 เป้าหมาย โครงสร้างรายวิชา และระบบการเรียนรู้แบบมุ่งเน้นผลลัพธ์ตาม มคอ.3<br>
+                1.2 แนวคิดเบื้องต้นเกี่ยวกับบุคลิกภาพและการพูดในที่สาธารณะในบริบทงานส่งเสริมการเกษตร<br>
+                1.3 ความตระหนักรู้ในตนเองและความวิตกกังวลในการสื่อสาร (Communication Apprehension)<br>
+                1.4 การประเมินทักษะพื้นฐานก่อนเรียน (Diagnostic Pre-assessment) และการวางแผนพัฒนาตนเอง
+              </td>
+            </tr>
+            <tr>
+              <td><strong>ผลลัพธ์การเรียนรู้ที่คาดหวัง (CLOs)</strong></td>
+              <td>
+                <strong>CLO1</strong> อธิบายและประยุกต์ใช้บุคลิกภาพ ทักษะการพูด และมารยาททางสังคมที่เหมาะสมสำหรับงานส่งเสริมการเกษตรและการทำงานกับชุมชน<br>
+                <strong>CLO2</strong> วางแผนและดำเนินการนำเสนอ ถ่ายทอดความรู้ด้านการเกษตรอย่างมีประสิทธิภาพ
+              </td>
+            </tr>
+            <tr>
+              <td><strong>วัตถุประสงค์เชิงพฤติกรรม (Behavioral Objectives)</strong></td>
+              <td>
+                เมื่อศึกษาบทที่ 1 จบแล้ว นักศึกษาสามารถ<br>
+                1. อธิบายขอบเขตเนื้อหา ผลลัพธ์การเรียนรู้ แผนการเรียน 16 สัปดาห์ และเกณฑ์การประเมินผลของรายวิชาได้ถูกต้อง (ความเข้าใจ — CLO1, CLO2)<br>
+                2. วิเคราะห์บทบาทของบุคลิกภาพและองค์ประกอบการพูดในที่สาธารณะที่มีต่อวิชาชีพนักส่งเสริมการเกษตรได้ (การวิเคราะห์ — CLO1)<br>
+                3. ประเมินจุดแข็ง จุดที่ควรพัฒนา และระดับความวิตกกังวลในการสื่อสารของตนเองตามสภาพจริงได้ (การประเมินค่า — CLO1)<br>
+                4. ปฏิบัติการพูดแนะนำตนเองและแนวคิดด้านการเกษตรภายในเวลา 60 วินาที พร้อมกำหนดเป้าหมายพัฒนาตนเองได้ (ทักษะพิสัย — CLO1, CLO2)
+              </td>
+            </tr>
+            <tr>
+              <td><strong>เวลาเรียน (5 ชั่วโมง)</strong></td>
+              <td>
+                ภาคบรรยาย 2 ชั่วโมง (เวลา 13.00–14.45 น.)<br>
+                ภาคฝึกปฏิบัติ 3 ชั่วโมง (เวลา 14.50–17.30 น.)<br>
+                การศึกษาด้วยตนเอง 4 ชั่วโมงต่อสัปดาห์
+              </td>
+            </tr>
+            <tr>
+              <td><strong>กิจกรรมการเรียนการสอน (ตาม มคอ.3)</strong></td>
+              <td>
+                <strong>กิจกรรมการสอน:</strong> TA1 การบรรยายเชิงโต้ตอบ และ TA36 กิจกรรมการเรียนรู้เชิงรุก<br>
+                <strong>กิจกรรมการเรียนรู้:</strong> LA1 การฟังและจดบันทึก และ LA36 การเข้าร่วมกิจกรรมและปฏิบัติจริง (ประเมินตนเองก่อนเรียน พูดปฏิบัติ 60 วินาที และวางแผนพัฒนาตนเองรายบุคคล)
+              </td>
+            </tr>
+            <tr>
+              <td><strong>สื่อการเรียนการสอน</strong></td>
+              <td>เอกสารประกอบการสอน บทที่ 1 ประมวลการสอน (Course Syllabus) สไลด์นำเสนอ ระบบ Microsoft Teams (MS Teams) ใบกิจกรรมที่ 1.1–1.3 และนาฬิกาจับเวลา</td>
+            </tr>
+            <tr>
+              <td><strong>การวัดผลและประเมินผล</strong></td>
+              <td>
+                1. การประเมินก่อนเรียน (Diagnostic Pre-assessment): แบบสำรวจความวิตกกังวลในการสื่อสาร และการพูดปฏิบัติ 60 วินาที (ใช้เป็นข้อมูลฐานพัฒนาผู้เรียน ไม่หักคะแนน)<br>
+                2. การประเมินระหว่างเรียน (Formative Assessment): การมีส่วนร่วมในชั้นเรียน และใบกิจกรรมวางแผนพัฒนาตนเอง (IDP)<br>
+                3. การประเมินหลังเรียน (Post-test): แบบทดสอบหลังเรียน บทที่ 1 (ปรนัย 8 ข้อ และอัตนัยวิเคราะห์กรณีศึกษา 2 ข้อ)
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>บทนำ</h2>
+      <p class="indent">ในบริบทของงานส่งเสริมการเกษตรยุคใหม่ บทบาทของนักส่งเสริมการเกษตรมิได้จำกัดอยู่เพียงความเชี่ยวชาญด้านวิชาการเกษตรหรือเทคโนโลยีการผลิตเท่านั้น หากแต่จำเป็นต้องอาศัยสมรรถนะด้านการสื่อสาร การถ่ายทอดความรู้ และการสร้างความเชื่อมั่นศรัทธาแก่เกษตรกรและภาคีเครือข่ายในชุมชน บุคลิกภาพที่สง่างามเหมาะสมและทักษะการพูดในที่สาธารณะจึงเป็นกลไกสำคัญที่เชื่อมโยงองค์ความรู้ทางวิทยาศาสตร์การเกษตรไปสู่การปฏิบัติจริงในพื้นที่อย่างมีประสิทธิภาพ (ปราณี สุรสิทธิ์, 2556; Lucas, 2020)</p>
+      <p class="indent">บทเรียนแรกในสัปดาห์ที่ 1 นี้ ออกแบบขึ้นเพื่อปูพื้นฐานความเข้าใจเกี่ยวกับโครงสร้างและทิศทางการเรียนรู้ตลอดภาคการศึกษา สร้างความตระหนักรู้ในตนเองด้านบุคลิกภาพและความวิตกกังวลในการสื่อสาร รวมถึงดำเนินการประเมินทักษะพื้นฐานก่อนเรียน (Diagnostic Pre-assessment) เพื่อให้นักศึกษาแต่ละคนได้เห็นจุดเริ่มต้นของตนเองอย่างชัดเจน และสามารถวางแผนพัฒนาทักษะการสื่อสารได้อย่างตรงจุดตลอด 15 สัปดาห์ของการเรียนการสอน</p>
+    </section>
+
+    <section>
+      <h2>1.1 เป้าหมาย โครงสร้างรายวิชา และระบบการเรียนรู้แบบมุ่งเน้นผลลัพธ์</h2>
+      <p class="indent">การจัดการเรียนการสอนในระดับอุดมศึกษาตามเกณฑ์มาตรฐานหลักสูตรระดับปริญญาตรี พ.ศ. 2565 มุ่งเน้นแนวคิดการจัดการศึกษาแบบมุ่งเน้นผลลัพธ์ (Outcome-Based Education: OBE) ซึ่งให้ความสำคัญกับสมรรถนะที่ผู้เรียนสามารถปฏิบัติได้จริงเมื่อสำเร็จการเรียนรู้ มากกว่าการเน้นเพียงการจดจำเนื้อหา (กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม, 2565) ในรายวิชา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ จึงนำหลักการความสอดคล้องเชิงสร้างสรรค์ (Constructive Alignment) ของ Biggs และ Tang (2011) มาใช้ในการออกแบบรายวิชา โดยจัดให้องค์ประกอบทั้งสามส่วน ได้แก่ ผลลัพธ์การเรียนรู้ที่คาดหวัง (CLOs) กิจกรรมการเรียนรู้เชิงรุก (Active Learning) และวิธีการวัดและประเมินผลตามสภาพจริง มีความสอดคล้องเชื่อมโยงกันอย่างเป็นระบบ</p>
+      <p class="indent">เนื่องจากรายวิชานี้เป็นรายวิชาทักษะปฏิบัติขนาด 3 (2-3-4) หน่วยกิต จึงกำหนดให้ไม่มีการจัดสอบกลางภาคและไม่มีการจัดสอบปลายภาค แต่ใช้ระบบการประเมินผลแบบต่อเนื่องตลอดภาคการศึกษา (Continuous Assessment) ผ่านแบบทดสอบย่อย ใบงานสะท้อนการเรียนรู้ การฝึกปฏิบัติการพูดรายบุคคล การอภิปรายเจรจากลุ่ม และการจัดทำรายงานการศึกษาค้นคว้าพร้อมนำเสนอด้วยสื่อเทคโนโลยี ดังแสดงความเชื่อมโยงในตารางที่ 1.1</p>
+
+      <p class="table-caption">ตารางที่ 1.1 สรุปโครงสร้างการวัดและประเมินผลรายวิชา 713221-167 ตาม มคอ.3</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width: 52%;">องค์ประกอบการประเมิน</th>
+              <th style="width: 21%;">ช่วงเวลา</th>
+              <th style="width: 13%;">สัดส่วน<br>(ร้อยละ)</th>
+              <th style="width: 14%;">ความสอดคล้อง<br>CLOs</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1. แบบทดสอบย่อยวัดความรู้ความเข้าใจระหว่างเรียน (ครั้งที่ 1–2)</td>
+              <td class="center">สัปดาห์ที่ 8 และ 14</td>
+              <td class="center">15</td>
+              <td class="center">CLO1</td>
+            </tr>
+            <tr>
+              <td>2. ใบงาน แบบฝึกหัด และบันทึกสะท้อนการเรียนรู้</td>
+              <td class="center">ตลอดภาคการศึกษา</td>
+              <td class="center">10</td>
+              <td class="center">CLO1</td>
+            </tr>
+            <tr>
+              <td>3. การฝึกปฏิบัติบุคลิกภาพ กิริยาท่าทาง และการพูดในที่สาธารณะรายบุคคล</td>
+              <td class="center">สัปดาห์ที่ 3, 5, 6 และ 7</td>
+              <td class="center">25</td>
+              <td class="center">CLO1, CLO2</td>
+            </tr>
+            <tr>
+              <td>4. การฝึกปฏิบัติการอภิปราย การให้เหตุผล การเจรจา และการชักชวนแบบกลุ่ม</td>
+              <td class="center">สัปดาห์ที่ 4, 8 และ 10</td>
+              <td class="center">15</td>
+              <td class="center">CLO1, CLO2</td>
+            </tr>
+            <tr>
+              <td>5. การจัดทำรายงานการศึกษาค้นคว้าและวิเคราะห์ (รูปเล่ม ร้อยละ 15 และการนำเสนอปากเปล่า ร้อยละ 10)</td>
+              <td class="center">สัปดาห์ที่ 13–15</td>
+              <td class="center">25</td>
+              <td class="center">CLO1, CLO2</td>
+            </tr>
+            <tr>
+              <td>6. การเข้าชั้นเรียน พฤติกรรม และมารยาทการมีส่วนร่วมในชั้นเรียน</td>
+              <td class="center">สัปดาห์ที่ 1–15</td>
+              <td class="center">10</td>
+              <td class="center">CLO1, CLO2</td>
+            </tr>
+            <tr class="total-row">
+              <td>รวมทั้งหมด (เกณฑ์ผ่านขั้นต่ำตามรูบิค ระดับ “พอใช้” = 5.0–6.9 จาก 10 คะแนน)</td>
+              <td class="center">14 สัปดาห์การสอน</td>
+              <td class="center">100</td>
+              <td class="center">CLO1, CLO2</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>1.2 แนวคิดเบื้องต้นเกี่ยวกับบุคลิกภาพและการพูดในที่สาธารณะในบริบทงานส่งเสริมการเกษตร</h2>
+
+      <h3>1.2.1 ความหมายและองค์ประกอบของบุคลิกภาพ</h3>
+      <p class="indent">ในทางจิตวิทยา Allport (1961) ได้ให้คำนิยามบุคลิกภาพ (Personality) ไว้อย่างครอบคลุมว่าหมายถึง การจัดระเบียบเชิงพลวัตของระบบจิตและกายภายในตัวบุคคล ซึ่งเป็นตัวกำหนดแบบแผนพฤติกรรมและความคิดอันเป็นเอกลักษณ์ในการปรับตัวเข้ากับสิ่งแวดล้อม คำว่า “เชิงพลวัต” (Dynamic) สะท้อนสาระสำคัญทางการศึกษาว่า บุคลิกภาพมิใช่สิ่งตายตัวที่ติดตัวมาแต่กำเนิดเท่านั้น หากแต่สามารถเรียนรู้ ฝึกฝน และพัฒนาให้ดีขึ้นได้อย่างต่อเนื่องตลอดชีวิต</p>
+      <p class="indent">สอดคล้องกับแนวคิดด้านนิเทศศาสตร์ของ ปราณี สุรสิทธิ์ (2556) ที่อธิบายว่าบุคลิกภาพของบุคคลที่ปรากฏต่อสังคมประกอบด้วยสองมิติสำคัญซึ่งเกื้อหนุนซึ่งกันและกัน ได้แก่</p>
+      <ul>
+        <li><strong>บุคลิกภาพภายนอก (External Personality)</strong> ลักษณะที่บุคคลอื่นสามารถสังเกตเห็นหรือรับรู้ได้ทันทีผ่านประสาทสัมผัส เช่น รูปร่างหน้าตา การแต่งกายที่ถูกกาลเทศะ ท่วงท่าการยืน เดิน นั่ง การสบตา สีหน้า น้ำเสียง และมารยาททางสังคม บุคลิกภาพภายนอกเป็นด่านแรกที่สร้างความประทับใจแรกพบ (First Impression) และเปิดประตูสู่ความไว้วางใจในการสื่อสาร</li>
+        <li><strong>บุคลิกภาพภายใน (Internal Personality)</strong> ลักษณะที่ซ่อนอยู่ภายในจิตใจและสะท้อนออกมาผ่านการกระทำและคำพูดในระยะยาว เช่น ความเชื่อมั่นในตนเอง ความจริงใจ ความคิดสร้างสรรค์ วุฒิภาวะทางอารมณ์ ความรับผิดชอบ การรู้จักเอาใจเขามาใส่ใจเรา และจริยธรรมวิชาชีพ บุคลิกภาพภายในเป็นรากฐานที่ทำให้ความน่าเชื่อถือของนักส่งเสริมการเกษตรมีความยั่งยืน</li>
+      </ul>
+
+      <figure class="visual-figure">
+        <svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="แผนภาพต้นไม้แห่งบุคลิกภาพ แสดงบุคลิกภาพภายนอกและบุคลิกภาพภายใน">
+          <rect x="0" y="0" width="760" height="400" fill="#fcfaf6"/>
+          <rect x="12" y="12" width="736" height="218" rx="4" fill="#f5f8f2" stroke="#dce4d7" stroke-width="1"/>
+          <rect x="12" y="230" width="736" height="158" rx="4" fill="#f7f2ea" stroke="#e4d9c9" stroke-width="1"/>
+          <line x1="12" y1="230" x2="748" y2="230" stroke="#7d6852" stroke-width="2" stroke-dasharray="6,4"/>
+
+          <g stroke="#445c42" stroke-width="1.6">
+            <circle cx="380" cy="108" r="64" fill="#c7dcc0"/>
+            <circle cx="332" cy="126" r="46" fill="#b7d2af"/>
+            <circle cx="428" cy="126" r="46" fill="#b7d2af"/>
+            <circle cx="352" cy="84" r="40" fill="#d3e4cc"/>
+            <circle cx="410" cy="86" r="38" fill="#cde0c6"/>
+            <circle cx="380" cy="136" r="48" fill="#bed7b6" stroke="none"/>
+          </g>
+          <circle cx="348" cy="96" r="5" fill="#e5a95c" stroke="#7c5321" stroke-width="1"/>
+          <circle cx="414" cy="102" r="5" fill="#e5a95c" stroke="#7c5321" stroke-width="1"/>
+          <circle cx="378" cy="76" r="4.5" fill="#e5a95c" stroke="#7c5321" stroke-width="1"/>
+          <circle cx="328" cy="134" r="4.5" fill="#e5a95c" stroke="#7c5321" stroke-width="1"/>
+          <circle cx="430" cy="136" r="4.5" fill="#e5a95c" stroke="#7c5321" stroke-width="1"/>
+
+          <path d="M364 230 C366 196 368 168 362 146 L346 126 M380 144 L380 116 M396 230 C394 196 392 168 398 146 L414 126" fill="none" stroke="#6f523a" stroke-width="3" stroke-linecap="round"/>
+          <path d="M362 230 Q368 190 366 148 L394 148 Q392 190 398 230 Z" fill="#9c7b5c" stroke="#5b412c" stroke-width="1.6"/>
+          <text x="380" y="198" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#ffffff">ตัวตน</text>
+
+          <g fill="none" stroke="#6f523a" stroke-linecap="round">
+            <path d="M368 230 C358 260 330 282 292 300" stroke-width="4.5"/>
+            <path d="M335 275 C322 294 318 318 308 338" stroke-width="2.5"/>
+            <path d="M376 230 C374 268 362 308 348 352" stroke-width="4"/>
+            <path d="M384 230 C386 268 398 308 412 352" stroke-width="4"/>
+            <path d="M392 230 C402 260 430 282 468 300" stroke-width="4.5"/>
+            <path d="M425 275 C438 294 442 318 452 338" stroke-width="2.5"/>
+            <path d="M380 230 L380 342" stroke-width="3"/>
+          </g>
+
+          <rect x="24" y="22" width="234" height="32" rx="4" fill="#3a5a40"/>
+          <text x="141" y="43" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="700" fill="#ffffff">บุคลิกภาพภายนอก (เห็นได้ทันที)</text>
+
+          <rect x="24" y="242" width="234" height="32" rx="4" fill="#6f523a"/>
+          <text x="141" y="263" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="700" fill="#ffffff">บุคลิกภาพภายใน (รากฐานที่ยั่งยืน)</text>
+
+          <rect x="24" y="68" width="218" height="62" rx="4" fill="#ffffff" stroke="#8aa386" stroke-width="1.2"/>
+          <text x="36" y="91" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#1f3320">การแต่งกายและรูปลักษณ์</text>
+          <text x="36" y="113" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">สุภาพ สะอาด ถูกกาลเทศะและบริบท</text>
+          <line x1="242" y1="99" x2="296" y2="108" stroke="#536b50" stroke-width="1.3" stroke-dasharray="3,2"/>
+
+          <rect x="24" y="144" width="218" height="62" rx="4" fill="#ffffff" stroke="#8aa386" stroke-width="1.2"/>
+          <text x="36" y="167" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#1f3320">ท่วงท่าและภาษากาย</text>
+          <text x="36" y="189" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">การยืน เดิน นั่ง และการผายมือที่สง่างาม</text>
+          <line x1="242" y1="175" x2="310" y2="152" stroke="#536b50" stroke-width="1.3" stroke-dasharray="3,2"/>
+
+          <rect x="518" y="68" width="218" height="62" rx="4" fill="#ffffff" stroke="#8aa386" stroke-width="1.2"/>
+          <text x="530" y="91" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#1f3320">การสบตาและสีหน้า</text>
+          <text x="530" y="113" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">ยิ้มแย้ม เป็นมิตร สบตาผู้ฟังอย่างทั่วถึง</text>
+          <line x1="518" y1="99" x2="464" y2="108" stroke="#536b50" stroke-width="1.3" stroke-dasharray="3,2"/>
+
+          <rect x="518" y="144" width="218" height="62" rx="4" fill="#ffffff" stroke="#8aa386" stroke-width="1.2"/>
+          <text x="530" y="167" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#1f3320">น้ำเสียงและมารยาทสังคม</text>
+          <text x="530" y="189" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">พูดชัดเจน สุภาพ สร้างความประทับใจแรก</text>
+          <line x1="518" y1="175" x2="452" y2="152" stroke="#536b50" stroke-width="1.3" stroke-dasharray="3,2"/>
+
+          <rect x="24" y="286" width="234" height="86" rx="4" fill="#ffffff" stroke="#a68a6d" stroke-width="1.2"/>
+          <text x="36" y="310" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#4a3523">ความจริงใจและจริยธรรมวิชาชีพ</text>
+          <text x="36" y="334" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">• ความรับผิดชอบต่อคำสัญญาและหน้าที่</text>
+          <text x="36" y="356" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">• ความเชื่อมั่นในตนเองและวุฒิภาวะทางอารมณ์</text>
+          <line x1="258" y1="322" x2="306" y2="302" stroke="#6f523a" stroke-width="1.3" stroke-dasharray="3,2"/>
+
+          <rect x="502" y="286" width="234" height="86" rx="4" fill="#ffffff" stroke="#a68a6d" stroke-width="1.2"/>
+          <text x="514" y="310" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#4a3523">การเอาใจเขามาใส่ใจเรา (Empathy)</text>
+          <text x="514" y="334" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">• เคารพภูมิปัญญาและรับฟังเกษตรกร</text>
+          <text x="514" y="356" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">• พัฒนาได้ตลอดเวลา (Dynamic — Allport)</text>
+          <line x1="502" y1="322" x2="454" y2="302" stroke="#6f523a" stroke-width="1.3" stroke-dasharray="3,2"/>
+        </svg>
+        <figcaption><strong>ภาพที่ 1.1</strong> ต้นไม้แห่งบุคลิกภาพ แสดงความเชื่อมโยงระหว่างบุคลิกภาพภายนอกและบุคลิกภาพภายใน (สังเคราะห์จาก Allport, 1961; ปราณี สุรสิทธิ์, 2556)</figcaption>
+      </figure>
+
+
+      <h3>1.2.2 ธรรมชาติและองค์ประกอบของการพูดในที่สาธารณะ</h3>
+      <p class="indent">การพูดในที่สาธารณะ (Public Speaking) มิใช่เพียงการพูดเสียงดังต่อหน้าผู้คนจำนวนมาก แต่คือกระบวนการสื่อสารอย่างมีเป้าหมายที่ยึดผู้ฟังเป็นศูนย์กลาง (Audience-Centered Approach) โดยผู้พูดต้องวิเคราะห์ความต้องการ พื้นฐานความรู้ และบริบททางวัฒนธรรมของผู้ฟังเป็นแกนหลักในทุกขั้นตอนของการเตรียมและการนำเสนอ (Beebe &amp; Beebe, 2018) สำหรับงานส่งเสริมการเกษตร ผู้ฟังมักมีความหลากหลายทั้งวัย ระดับการศึกษา และประสบการณ์ทางการเกษตร ดังนั้น ผู้พูดที่ประสบความสำเร็จจึงต้องเข้าใจองค์ประกอบ 7 ประการของกระบวนการพูดในที่สาธารณะตามกรอบแนวคิดของ Lucas (2020) ซึ่งสามารถประยุกต์สู่บริบทวิชาชีพส่งเสริมการเกษตรได้ดังตารางที่ 1.2</p>
+
+      
+      <figure class="visual-figure">
+        <svg viewBox="0 0 760 415" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="แผนภาพ 7 องค์ประกอบของการพูดในที่สาธารณะในบริบทงานส่งเสริมการเกษตร">
+          <defs>
+            <marker id="arrowRight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#3a5a40"/>
+            </marker>
+            <marker id="arrowLeft" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c5a2b"/>
+            </marker>
+          </defs>
+
+          <rect x="0" y="0" width="760" height="415" fill="#fcfaf6"/>
+
+          <polygon points="380,14 26,72 734,72" fill="#e8dfd1" stroke="#6d5843" stroke-width="1.8"/>
+          <rect x="38" y="72" width="684" height="256" fill="#ffffff" stroke="#6d5843" stroke-width="1.6"/>
+          <rect x="180" y="32" width="400" height="30" rx="4" fill="#6d5843"/>
+          <text x="380" y="52" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="700" fill="#ffffff">⑦ สถานการณ์ (Situation): ศาลาอเนกประสงค์หมู่บ้าน ยามบ่าย</text>
+
+          <rect x="56" y="96" width="176" height="212" rx="6" fill="#f3f7f2" stroke="#4f7053" stroke-width="1.4"/>
+          <circle cx="144" cy="144" r="20" fill="#f2cfb6" stroke="#4a3b32" stroke-width="1.5"/>
+          <path d="M124 140 Q144 114 164 140" fill="#4a3b32"/>
+          <path d="M137 150 Q144 156 151 150" fill="none" stroke="#4a3b32" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M116 212 C116 176 172 176 172 212 Z" fill="#4f7053" stroke="#314a34" stroke-width="1.5"/>
+          <line x1="166" y1="186" x2="178" y2="172" stroke="#333333" stroke-width="2.5"/>
+          <circle cx="180" cy="170" r="4" fill="#555555"/>
+          <text x="144" y="236" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="700" fill="#1f3320">① ผู้พูด (Speaker)</text>
+          <text x="144" y="258" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">นักส่งเสริมการเกษตร</text>
+          <text x="144" y="278" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12" fill="#555555">สุภาพ น่าเชื่อถือ เคารพผู้ฟัง</text>
+
+          <rect x="528" y="96" width="176" height="212" rx="6" fill="#f9f5ef" stroke="#8c6d53" stroke-width="1.4"/>
+          <g stroke="#4a3b32" stroke-width="1.4">
+            <circle cx="576" cy="150" r="14" fill="#f0c8ab"/>
+            <path d="M556 206 C556 180 596 180 596 206 Z" fill="#7c9885"/>
+            <circle cx="616" cy="144" r="15" fill="#f0c8ab"/>
+            <path d="M594 206 C594 176 638 176 638 206 Z" fill="#b5835a"/>
+            <circle cx="656" cy="150" r="14" fill="#f0c8ab"/>
+            <path d="M636 206 C636 180 676 180 676 206 Z" fill="#6d8299"/>
+          </g>
+          <text x="616" y="236" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="700" fill="#4a3523">④ ผู้ฟัง (Listener)</text>
+          <text x="616" y="258" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">กลุ่มเกษตรกรในชุมชน</text>
+          <text x="616" y="278" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12" fill="#555555">มีประสบการณ์และบริบทจริง</text>
+
+          <rect x="260" y="96" width="240" height="58" rx="5" fill="#eef4ec" stroke="#3a5a40" stroke-width="1.3"/>
+          <text x="380" y="119" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#1f3320">② สาร (Message)</text>
+          <text x="380" y="140" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">เนื้อหาปุ๋ยหมักลดต้นทุน + ภาษากายเปิดรับ</text>
+
+          <line x1="238" y1="188" x2="520" y2="188" stroke="#3a5a40" stroke-width="2.4" marker-end="url(#arrowRight)"/>
+          <rect x="268" y="168" width="224" height="40" rx="18" fill="#ffffff" stroke="#3a5a40" stroke-width="1.4"/>
+          <text x="380" y="185" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" font-weight="700" fill="#1f3320">③ ช่องทาง (Channel)</text>
+          <text x="380" y="201" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" fill="#333333">พูดต่อหน้า ไมโครโฟน สไลด์ และตัวอย่างจริง</text>
+
+          <line x1="522" y1="252" x2="240" y2="252" stroke="#8c5a2b" stroke-width="2.4" stroke-dasharray="5,3" marker-end="url(#arrowLeft)"/>
+          <rect x="260" y="264" width="240" height="46" rx="5" fill="#fbf5ec" stroke="#8c5a2b" stroke-width="1.3"/>
+          <text x="380" y="284" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#5c3a18">⑤ ข้อมูลป้อนกลับ (Feedback)</text>
+          <text x="380" y="302" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12" fill="#333333">การพยักหน้า สีหน้าสนใจ หรือการยกมือซักถาม</text>
+
+          <rect x="38" y="342" width="684" height="58" rx="5" fill="#fdf2ef" stroke="#a65246" stroke-width="1.4" stroke-dasharray="5,3"/>
+          <text x="380" y="365" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#7d2e24">⑥ สิ่งรบกวน (Interference) ที่ผู้พูดต้องเตรียมรับมือ</text>
+          <text x="380" y="387" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">สิ่งรบกวนภายนอก: เสียงรถไถ อากาศร้อน ไมโครโฟนขัดข้อง   |   สิ่งรบกวนภายใน: ความประหม่าของผู้พูด ความเหนื่อยล้าของผู้ฟัง</text>
+        </svg>
+        <figcaption><strong>ภาพที่ 1.2</strong> แบบจำลององค์ประกอบการพูดในที่สาธารณะ 7 ประการ ประยุกต์สู่บริบทงานส่งเสริมการเกษตร (ประยุกต์จาก Lucas, 2020; Beebe &amp; Beebe, 2018)</figcaption>
+      </figure>
+
+      <p class="table-caption">ตารางที่ 1.2 การประยุกต์องค์ประกอบการพูดในที่สาธารณะ 7 ประการ สู่บริบทงานส่งเสริมการเกษตร</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width: 21%;">องค์ประกอบ<br>(Lucas, 2020)</th>
+              <th style="width: 34%;">ความหมายโดยสังเขป</th>
+              <th style="width: 45%;">การประยุกต์ใช้ในบริบทงานส่งเสริมการเกษตร</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. ผู้พูด</strong><br>(Speaker)</td>
+              <td>ผู้ริเริ่มส่งสารและถ่ายทอดความคิด ความรู้ หรือความรู้สึก</td>
+              <td>นักส่งเสริมการเกษตรต้องมีบุคลิกภาพสุภาพ เป็นกันเอง น่าเชื่อถือ มีความรู้แม่นยำ และเคารพภูมิปัญญาเกษตรกร</td>
+            </tr>
+            <tr>
+              <td><strong>2. สาร</strong><br>(Message)</td>
+              <td>เนื้อหาสาระที่สื่อออกทั้งวัจนภาษา (คำพูด) และอวัจนภาษา (ท่าทาง น้ำเสียง)</td>
+              <td>จัดลำดับเนื้อหาเป็นขั้นตอน ใช้ภาษาไทยเข้าใจง่าย หลีกเลี่ยงศัพท์วิชาการที่ซับซ้อนเกินจำเป็น และใช้ภาษากายที่เปิดรับ</td>
+            </tr>
+            <tr>
+              <td><strong>3. ช่องทาง</strong><br>(Channel)</td>
+              <td>สื่อกลางที่ใช้ส่งผ่านสารจากผู้พูดไปยังผู้ฟัง</td>
+              <td>การพูดต่อหน้าในศาลาประชาคม แปลงสาธิต การใช้สไลด์ ภาพประกอบ สื่อดิจิทัล หรือระบบประชุมออนไลน์</td>
+            </tr>
+            <tr>
+              <td><strong>4. ผู้ฟัง</strong><br>(Listener)</td>
+              <td>ผู้รับสารและตีความสารผ่านกรอบประสบการณ์ของตนเอง</td>
+              <td>เกษตรกร ผู้นำชุมชน หรือผู้ประกอบการเกษตร ซึ่งต้องวิเคราะห์พื้นฐานความรู้ ความสนใจ และปัญหาจริงในพื้นที่</td>
+            </tr>
+            <tr>
+              <td><strong>5. ข้อมูลป้อนกลับ</strong><br>(Feedback)</td>
+              <td>ปฏิกิริยาตอบกลับของผู้ฟังทั้งสีหน้า ท่าทาง และคำถาม</td>
+              <td>สังเกตสีหน้าความเข้าใจของเกษตรกร การพยักหน้า หรือการซักถาม เพื่อปรับจังหวะการพูดและอธิบายเพิ่มเติมทันที</td>
+            </tr>
+            <tr>
+              <td><strong>6. สิ่งรบกวน</strong><br>(Interference)</td>
+              <td>อุปสรรคทั้งภายนอก (เสียงดัง อากาศร้อน) และภายใน (ความกังวล อคติ)</td>
+              <td>เตรียมรับมือเสียงเครื่องจักรเกษตร ไมโครโฟนขัดข้อง หรือความเหนื่อยล้าของผู้ฟังด้วยการสร้างกิจกรรมมีส่วนร่วม</td>
+            </tr>
+            <tr>
+              <td><strong>7. สถานการณ์</strong><br>(Situation)</td>
+              <td>เวลา สถานที่ และบรรยากาศทางสังคมที่การพูดเกิดขึ้น</td>
+              <td>ปรับการแต่งกาย ระดับภาษา และความยาวของการพูดให้เหมาะกับบริบท เช่น เวทีอบรมทางการ กับการพูดคุยริมแปลงนา</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>1.3 ความตระหนักรู้ในตนเองและความวิตกกังวลในการสื่อสาร</h2>
+
+      <h3>1.3.1 ความตระหนักรู้ในตนเอง: จุดตั้งต้นของการพัฒนาบุคลิกภาพ</h3>
+      <p class="indent">การพัฒนาบุคลิกภาพและทักษะการพูดไม่อาจเกิดขึ้นได้หากผู้เรียนไม่รู้จักตนเองอย่างแท้จริง DeVito (2016) ชี้ให้เห็นว่าความตระหนักรู้ในตนเอง (Self-Awareness) คือความสามารถในการเข้าใจลักษณะนิสัย จุดแข็ง ข้อจำกัด ค่านิยม และรูปแบบการสื่อสารของตนเอง ซึ่งสามารถพัฒนาได้ผ่าน 2 ช่องทางหลัก ได้แก่ การสำรวจสะท้อนความคิดตนเอง (Self-Reflection) และการเปิดใจรับข้อมูลป้อนกลับจากผู้อื่น (Feedback from Others) เพื่อให้ส่วนที่เป็นจุดบอด (Blind Area) เช่น ท่าทางที่ทำโดยไม่รู้ตัว คำพูดติดปาก หรือระดับน้ำเสียงที่เบาเกินไป ได้รับการมองเห็นและแก้ไขได้อย่างตรงจุด</p>
+
+      <h3>1.3.2 ความวิตกกังวลในการสื่อสารและการเปลี่ยนความประหม่าเป็นพลัง</h3>
+      <p class="indent">นักศึกษาจำนวนมากมักประสบปัญหาความตื่นเต้นหรือความกลัวเมื่อต้องพูดต่อหน้าชั้นเรียน ปรากฏการณ์นี้ในทางนิเทศศาสตร์เรียกว่า ความวิตกกังวลในการสื่อสาร (Communication Apprehension: CA) ซึ่ง McCroskey (1977; 1982) นิยามว่าเป็นระดับความกลัวหรือความวิตกกังวลของบุคคลที่สัมพันธ์กับการสื่อสารที่เกิดขึ้นจริงหรือที่คาดว่าจะเกิดขึ้นกับบุคคลอื่น โดยจำแนกได้ทั้งแบบที่ติดตัวเป็นลักษณะนิสัย (Trait-like CA) และแบบที่เกิดขึ้นเฉพาะบริบทหรือสถานการณ์ (Context-based CA) ซึ่งบริบทการพูดในที่สาธารณะเป็นสถานการณ์ที่ก่อให้เกิดความวิตกกังวลสูงที่สุดในกลุ่มผู้เรียนระดับอุดมศึกษา</p>
+      <p class="indent">อย่างไรก็ตาม Lucas (2020) เสนอแนวคิดสำคัญว่า ความประหม่าก่อนการพูดเป็นปฏิกิริยาทางชีววิทยาตามธรรมชาติที่เกิดขึ้นได้แม้กระทั่งกับนักพูดมืออาชีพ เป้าหมายของการเรียนรายวิชานี้จึงมิใช่การขจัดความตื่นเต้นให้หมดไปเป็นศูนย์ หากแต่เป็นการเรียนรู้ที่จะเปลี่ยนความประหม่าให้กลายเป็น “ความตื่นตัวเชิงบวก” (Positive Nervousness) ผ่านการเตรียมตัวอย่างเป็นระบบ การฝึกหายใจลึก การจินตนาการเชิงบวก และการได้ฝึกปฏิบัติซ้ำในสภาพแวดล้อมชั้นเรียนที่ปลอดภัยและเกื้อกูลกัน</p>
+
+      <figure class="visual-figure">
+        <svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="แผนภาพการเปลี่ยนความประหม่าเป็นความตื่นตัวเชิงบวก">
+          <defs>
+            <marker id="arrowStep" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#444444"/>
+            </marker>
+          </defs>
+          <rect x="0" y="0" width="760" height="250" fill="#fcfaf6"/>
+
+          <rect x="18" y="20" width="214" height="210" rx="6" fill="#fdf4f0" stroke="#b5715c" stroke-width="1.4"/>
+          <circle cx="125" cy="72" r="22" fill="#f2cfb6" stroke="#5a4337" stroke-width="1.5"/>
+          <path d="M116 80 Q125 74 134 80" fill="none" stroke="#5a4337" stroke-width="1.5"/>
+          <circle cx="118" cy="68" r="2" fill="#5a4337"/>
+          <circle cx="132" cy="68" r="2" fill="#5a4337"/>
+          <path d="M153 62 Q157 68 153 72 Q149 68 153 62 Z" fill="#89b0c9"/>
+          <text x="125" y="122" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14.5" font-weight="700" fill="#7d3a27">ความตื่นเต้นและประหม่า</text>
+          <text x="125" y="144" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">ใจเต้นแรง มือสั่น กังวลจะลืมบท</text>
+          <text x="125" y="166" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">เป็นปฏิกิริยาธรรมชาติของร่างกาย</text>
+          <text x="125" y="198" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12" font-weight="700" fill="#7d3a27">(เกิดขึ้นได้แม้แต่นักพูดมืออาชีพ)</text>
+
+          <line x1="238" y1="125" x2="266" y2="125" stroke="#444444" stroke-width="2" marker-end="url(#arrowStep)"/>
+
+          <rect x="272" y="20" width="216" height="210" rx="6" fill="#ffffff" stroke="#5c705b" stroke-width="1.5"/>
+          <rect x="272" y="20" width="216" height="36" rx="5" fill="#3a5a40"/>
+          <text x="380" y="43" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3 วิธีเปลี่ยนพลังความประหม่า</text>
+          <text x="286" y="84" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#1f3320">1. เตรียมตัวและฝึกซ้อมซ้ำ</text>
+          <text x="300" y="103" font-family="Sarabun, sans-serif" font-size="12" fill="#444444">รู้เนื้อหาแม่นยำ ช่วยลดความกังวล</text>
+          <text x="286" y="134" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#1f3320">2. หายใจเข้า–ออกช้า ๆ ลึก ๆ</text>
+          <text x="300" y="153" font-family="Sarabun, sans-serif" font-size="12" fill="#444444">ผ่อนคลายร่างกายและจังหวะเสียง</text>
+          <text x="286" y="184" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#1f3320">3. มองผู้ฟังเป็นมิตรและผู้ร่วมเรียนรู้</text>
+          <text x="300" y="203" font-family="Sarabun, sans-serif" font-size="12" fill="#444444">ตั้งใจแบ่งปัน ไม่ใช่รอถูกตัดสิน</text>
+
+          <line x1="494" y1="125" x2="522" y2="125" stroke="#444444" stroke-width="2" marker-end="url(#arrowStep)"/>
+
+          <rect x="528" y="20" width="214" height="210" rx="6" fill="#eef5ed" stroke="#3a5a40" stroke-width="1.5"/>
+          <circle cx="635" cy="72" r="22" fill="#f2cfb6" stroke="#314a34" stroke-width="1.5"/>
+          <path d="M625 76 Q635 86 645 76" fill="none" stroke="#314a34" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="628" cy="67" r="2" fill="#314a34"/>
+          <circle cx="642" cy="67" r="2" fill="#314a34"/>
+          <line x1="635" y1="38" x2="635" y2="44" stroke="#c98842" stroke-width="2" stroke-linecap="round"/>
+          <line x1="605" y1="50" x2="610" y2="54" stroke="#c98842" stroke-width="2" stroke-linecap="round"/>
+          <line x1="665" y1="50" x2="660" y2="54" stroke="#c98842" stroke-width="2" stroke-linecap="round"/>
+          <text x="635" y="122" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14.5" font-weight="700" fill="#1f3d23">ความตื่นตัวเชิงบวก</text>
+          <text x="635" y="142" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" font-weight="700" fill="#3a5a40">(Positive Nervousness)</text>
+          <text x="635" y="168" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">มีสมาธิ น้ำเสียงมีพลัง กระตือรือร้น</text>
+          <text x="635" y="190" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">และสื่อสารกับผู้ฟังได้อย่างมั่นใจ</text>
+        </svg>
+        <figcaption><strong>ภาพที่ 1.3</strong> กระบวนการจัดการความวิตกกังวลในการสื่อสารเพื่อแปรเปลี่ยนเป็นความตื่นตัวเชิงบวก (สังเคราะห์จาก McCroskey, 1982; Lucas, 2020)</figcaption>
+      </figure>
+
+    </section>
+
+    <section>
+      <h2>1.4 การประเมินทักษะพื้นฐานก่อนเรียนและการเรียนรู้จากประสบการณ์</h2>
+      <p class="indent">การประเมินทักษะพื้นฐานก่อนเรียน (Diagnostic Pre-assessment) เป็นขั้นตอนสำคัญในกระบวนการเรียนรู้เชิงรุก (Active Learning) ตามแนวคิดของ Black และ Wiliam (1998) ที่ระบุว่าการประเมินเพื่อพัฒนาการเรียนรู้ (Formative Assessment) จะเกิดประสิทธิผลสูงสุดเมื่อทั้งผู้สอนและผู้เรียนทราบจุดเริ่มต้นที่แท้จริง (Baseline) เป้าหมายปลายทางที่ต้องการไปให้ถึง และช่องว่างที่ต้องพัฒนา นอกจากนี้ การลงมือฝึกพูดจริงตั้งแต่สัปดาห์แรกยังสอดคล้องกับวงจรการเรียนรู้จากประสบการณ์ (Experiential Learning Cycle) ของ Kolb (1984) 4 ขั้นตอน ได้แก่ การรับประสบการณ์ตรงจากการพูด (Concrete Experience) การสังเกตและสะท้อนคิด (Reflective Observation) การสรุปเป็นหลักการและเป้าหมายพัฒนาตนเอง (Abstract Conceptualization) และการนำไปทดลองปรับปรุงในการพูดครั้งต่อไป (Active Experimentation)</p>
+
+      <div class="callout-box">
+        <p class="callout-title">กรอบแนวคิดสำคัญประจำบทที่ 1 (Key Takeaways)</p>
+        <ol>
+          <li><strong>บุคลิกภาพพัฒนาได้จริง</strong> บุคลิกภาพเป็นระบบพลวัตทั้งภายนอกและภายในที่ฝึกฝนได้ (Allport, 1961; ปราณี สุรสิทธิ์, 2556)</li>
+          <li><strong>ยึดผู้ฟังเป็นศูนย์กลาง</strong> การพูดในงานส่งเสริมการเกษตรต้องคำนึงถึงองค์ประกอบ 7 ประการ โดยเฉพาะพื้นฐานและความต้องการของเกษตรกร (Beebe &amp; Beebe, 2018; Lucas, 2020)</li>
+          <li><strong>ประหม่าได้ แต่จัดการได้</strong> ความวิตกกังวลในการสื่อสารเป็นเรื่องปกติ และเปลี่ยนเป็นพลังเชิงบวกได้ด้วยการเตรียมตัวและการฝึกซ้ำ (McCroskey, 1982; Lucas, 2020)</li>
+          <li><strong>รู้จุดเริ่มต้นเพื่อก้าวหน้า</strong> การประเมินก่อนเรียนและวางแผนพัฒนาตนเอง (IDP) ในสัปดาห์ที่ 1 คือเข็มทิศสำคัญสู่ความสำเร็จตลอดภาคการศึกษา</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="page-break">
+      <h2>กิจกรรมฝึกปฏิบัติประจำสัปดาห์ที่ 1 (เวลา 14.50–17.30 น.)</h2>
+
+      <div class="student-meta">
+        <label><strong>ชื่อ–สกุล</strong><input type="text" class="line-input" aria-label="ชื่อ–สกุล"></label>
+        <label><strong>รหัสนักศึกษา</strong><input type="text" class="line-input" aria-label="รหัสนักศึกษา"></label>
+        <label style="flex: 0 1 190px;"><strong>วันที่</strong><span>2 ธันวาคม 2569</span></label>
+      </div>
+
+      <h3>ใบกิจกรรมที่ 1.1 แบบประเมินตนเองก่อนเรียนด้านความวิตกกังวลและความพร้อมในการสื่อสาร</h3>
+      <p class="note-text"><strong>คำชี้แจง</strong> โปรดเลือกหรือทำเครื่องหมายในช่องระดับความคิดเห็นที่ตรงกับความรู้สึกของนักศึกษามากที่สุดในปัจจุบัน (ไม่มีคำตอบถูกหรือผิด และไม่นำไปหักคะแนนรายวิชา ใช้เพื่อวางแผนพัฒนาตนเองเท่านั้น) โดย 1 = น้อยที่สุด, 2 = น้อย, 3 = ปานกลาง, 4 = มาก และ 5 = มากที่สุด</p>
+
+      <div class="table-wrap">
+        <table class="data-table" id="caTable">
+          <thead>
+            <tr>
+              <th style="width: 7%;">ข้อ</th>
+              <th style="width: 63%;">รายการประเมินความวิตกกังวลและความพร้อมในการสื่อสาร (ประยุกต์จาก McCroskey, 1982)</th>
+              <th style="width: 6%;">1</th>
+              <th style="width: 6%;">2</th>
+              <th style="width: 6%;">3</th>
+              <th style="width: 6%;">4</th>
+              <th style="width: 6%;">5</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="center">1</td><td>ฉันรู้สึกตื่นเต้นหรือใจเต้นแรงเมื่อรู้ว่าจะต้องออกไปพูดหน้าชั้นเรียน</td><td class="center"><input class="ca-radio" type="radio" name="ca1" value="1"></td><td class="center"><input class="ca-radio" type="radio" name="ca1" value="2"></td><td class="center"><input class="ca-radio" type="radio" name="ca1" value="3"></td><td class="center"><input class="ca-radio" type="radio" name="ca1" value="4"></td><td class="center"><input class="ca-radio" type="radio" name="ca1" value="5"></td></tr>
+            <tr><td class="center">2</td><td>ฉันมักกลัวว่าจะลืมเนื้อหาหรือพูดติดขัดขณะพูดต่อหน้าคนจำนวนมาก</td><td class="center"><input class="ca-radio" type="radio" name="ca2" value="1"></td><td class="center"><input class="ca-radio" type="radio" name="ca2" value="2"></td><td class="center"><input class="ca-radio" type="radio" name="ca2" value="3"></td><td class="center"><input class="ca-radio" type="radio" name="ca2" value="4"></td><td class="center"><input class="ca-radio" type="radio" name="ca2" value="5"></td></tr>
+            <tr><td class="center">3</td><td>ฉันรู้สึกประหม่าเมื่อต้องสบตากับผู้ฟังหลายคนพร้อมกัน</td><td class="center"><input class="ca-radio" type="radio" name="ca3" value="1"></td><td class="center"><input class="ca-radio" type="radio" name="ca3" value="2"></td><td class="center"><input class="ca-radio" type="radio" name="ca3" value="3"></td><td class="center"><input class="ca-radio" type="radio" name="ca3" value="4"></td><td class="center"><input class="ca-radio" type="radio" name="ca3" value="5"></td></tr>
+            <tr><td class="center">4</td><td>ฉันไม่มั่นใจว่าจะวางมือหรือจัดท่าทางอย่างไรขณะยืนพูดหน้าเวที</td><td class="center"><input class="ca-radio" type="radio" name="ca4" value="1"></td><td class="center"><input class="ca-radio" type="radio" name="ca4" value="2"></td><td class="center"><input class="ca-radio" type="radio" name="ca4" value="3"></td><td class="center"><input class="ca-radio" type="radio" name="ca4" value="4"></td><td class="center"><input class="ca-radio" type="radio" name="ca4" value="5"></td></tr>
+            <tr><td class="center">5</td><td>ฉันกังวลว่าผู้ฟังจะประเมินหรือวิจารณ์การพูดและบุคลิกภาพของฉันในทางลบ</td><td class="center"><input class="ca-radio" type="radio" name="ca5" value="1"></td><td class="center"><input class="ca-radio" type="radio" name="ca5" value="2"></td><td class="center"><input class="ca-radio" type="radio" name="ca5" value="3"></td><td class="center"><input class="ca-radio" type="radio" name="ca5" value="4"></td><td class="center"><input class="ca-radio" type="radio" name="ca5" value="5"></td></tr>
+            <tr><td class="center">6</td><td>ฉันรู้สึกกล้าแสดงความคิดเห็นและซักถามเมื่อร่วมอภิปรายในกลุ่มเพื่อน (ข้อกลับคะแนน*)</td><td class="center"><input class="ca-radio" type="radio" name="ca6" value="1" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca6" value="2" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca6" value="3" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca6" value="4" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca6" value="5" data-reverse="true"></td></tr>
+            <tr><td class="center">7</td><td>ฉันสามารถควบคุมระดับเสียงและจังหวะการพูดของตนเองได้ดี (ข้อกลับคะแนน*)</td><td class="center"><input class="ca-radio" type="radio" name="ca7" value="1" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca7" value="2" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca7" value="3" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca7" value="4" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca7" value="5" data-reverse="true"></td></tr>
+            <tr><td class="center">8</td><td>ฉันรู้สึกมั่นใจเมื่อต้องพูดอธิบายความรู้ด้านการเกษตรให้ผู้อื่นฟัง (ข้อกลับคะแนน*)</td><td class="center"><input class="ca-radio" type="radio" name="ca8" value="1" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca8" value="2" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca8" value="3" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca8" value="4" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca8" value="5" data-reverse="true"></td></tr>
+            <tr><td class="center">9</td><td>ฉันสามารถแต่งกายและวางตัวได้เหมาะสมตามกาลเทศะในโอกาสต่าง ๆ (ข้อกลับคะแนน*)</td><td class="center"><input class="ca-radio" type="radio" name="ca9" value="1" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca9" value="2" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca9" value="3" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca9" value="4" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca9" value="5" data-reverse="true"></td></tr>
+            <tr><td class="center">10</td><td>ฉันพร้อมเปิดรับคำแนะนำจากอาจารย์และเพื่อนเพื่อปรับปรุงตนเอง (ข้อกลับคะแนน*)</td><td class="center"><input class="ca-radio" type="radio" name="ca10" value="1" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca10" value="2" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca10" value="3" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca10" value="4" data-reverse="true"></td><td class="center"><input class="ca-radio" type="radio" name="ca10" value="5" data-reverse="true"></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="score-summary">
+        <p style="margin-bottom: 4px;"><strong>วิธีการคำนวณคะแนนความวิตกกังวลเบื้องต้น</strong> รวมคะแนนข้อ 1–5 ตามจริง แล้วนำคะแนนข้อ 6–10 มากลับคะแนน (1 เป็น 5, 2 เป็น 4, 3 เป็น 3, 4 เป็น 2 และ 5 เป็น 1) จากนั้นนำมารวมกันทั้งหมด (ช่วงคะแนน 10–50 คะแนน)</p>
+        <p style="margin-bottom: 0;"><strong>คะแนนรวมของฉัน:</strong> <span id="caScoreDisplay">................</span> คะแนน &nbsp;|&nbsp; <strong>ผลการแปลระดับ:</strong> <span id="caLevelDisplay">[ &nbsp; ] 10–23 คะแนน (ต่ำ) &nbsp; [ &nbsp; ] 24–36 คะแนน (ปานกลาง) &nbsp; [ &nbsp; ] 37–50 คะแนน (สูง)</span></p>
+      </div>
+
+      <h3>ใบกิจกรรมที่ 1.2 ปฏิบัติการพูดพื้นฐาน “60 วินาที สู่การเป็นนักส่งเสริมการเกษตรมืออาชีพ”</h3>
+      <p class="note-text"><strong>คำชี้แจง</strong> ให้นักศึกษาเตรียมโครงร่างบทพูดสั้นความยาว 60 วินาที (ไม่เกิน 1 นาที 15 วินาที) จากนั้นฝึกซ้อมกับเพื่อนคู่คิด 1 รอบ แล้วออกมาพูดหน้าชั้นเรียนทีละคนเพื่อบันทึกเป็นข้อมูลพื้นฐานก่อนเรียน โดยครอบคลุม 3 ประเด็นต่อไปนี้</p>
+      <ol>
+        <li>การทักทาย แนะนำชื่อ–สกุล และความสนใจหรือความถนัดด้านการเกษตรของตนเอง (ประมาณ 15 วินาที)</li>
+        <li>ประเด็นความรู้ด้านการเกษตร 1 เรื่องที่อยากสื่อสารหรือถ่ายทอดแก่เกษตรกรในอนาคต พร้อมเหตุผลสั้น ๆ (ประมาณ 30 วินาที)</li>
+        <li>สิ่งที่อยากพัฒนาตนเองมากที่สุดในรายวิชานี้ และกล่าวปิดอย่างสุภาพ (ประมาณ 15 วินาที)</li>
+      </ol>
+
+      <figure class="visual-figure">
+        <svg viewBox="0 0 760 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="แผนภาพโครงสร้างการแบ่งเวลาพูด 60 วินาที">
+          <rect x="0" y="0" width="760" height="230" fill="#fcfaf6"/>
+
+          <rect x="112" y="18" width="26" height="10" rx="2" fill="#666666"/>
+          <line x1="125" y1="28" x2="125" y2="38" stroke="#444444" stroke-width="4"/>
+          <circle cx="125" cy="118" r="76" fill="#ffffff" stroke="#333333" stroke-width="3"/>
+          <path d="M125 118 L125 50 A68 68 0 0 1 193 118 Z" fill="#d7e6d2" stroke="#ffffff" stroke-width="2"/>
+          <path d="M125 118 L193 118 A68 68 0 0 1 57 118 Z" fill="#f3dfc1" stroke="#ffffff" stroke-width="2"/>
+          <path d="M125 118 L57 118 A68 68 0 0 1 125 50 Z" fill="#dce6f0" stroke="#ffffff" stroke-width="2"/>
+          <text x="125" y="64" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#222222">0 / 60</text>
+          <text x="180" y="122" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#222222">15</text>
+          <text x="125" y="178" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#222222">30</text>
+          <text x="70" y="122" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#222222">45</text>
+          <line x1="125" y1="118" x2="125" y2="70" stroke="#222222" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="125" cy="118" r="5" fill="#222222"/>
+          <text x="125" y="214" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#222222">กรอบเวลา 60 วินาที</text>
+
+          <rect x="236" y="20" width="504" height="54" rx="5" fill="#f1f7ef" stroke="#4f7053" stroke-width="1.3"/>
+          <rect x="236" y="20" width="112" height="54" rx="4" fill="#4f7053"/>
+          <text x="292" y="45" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#ffffff">0–15 วินาที</text>
+          <text x="292" y="63" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" fill="#eef4ec">(ช่วงเปิดเรื่อง)</text>
+          <text x="364" y="44" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#1f3320">1. ทักทายและแนะนำตัว</text>
+          <text x="364" y="64" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">กล่าวทักทายอย่างสุภาพ แนะนำชื่อ–สกุล และความสนใจด้านการเกษตร</text>
+
+          <rect x="236" y="88" width="504" height="54" rx="5" fill="#fbf5eb" stroke="#9e6d34" stroke-width="1.3"/>
+          <rect x="236" y="88" width="112" height="54" rx="4" fill="#9e6d34"/>
+          <text x="292" y="113" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#ffffff">15–45 วินาที</text>
+          <text x="292" y="131" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" fill="#fbf5eb">(ช่วงสาระหลัก)</text>
+          <text x="364" y="112" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#593a14">2. ประเด็นความรู้ด้านการเกษตร 1 เรื่อง</text>
+          <text x="364" y="132" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">บอกเรื่องที่อยากถ่ายทอดแก่เกษตรกร (เช่น ปุ๋ยหมักลดต้นทุน) พร้อมเหตุผลสั้น ๆ</text>
+
+          <rect x="236" y="156" width="504" height="54" rx="5" fill="#f1f5fa" stroke="#476685" stroke-width="1.3"/>
+          <rect x="236" y="156" width="112" height="54" rx="4" fill="#476685"/>
+          <text x="292" y="181" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#ffffff">45–60 วินาที</text>
+          <text x="292" y="199" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" fill="#eef4fa">(ช่วงปิดเรื่อง)</text>
+          <text x="364" y="180" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#233b54">3. เป้าหมายพัฒนาตนเองและกล่าวปิด</text>
+          <text x="364" y="200" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">ระบุทักษะที่อยากพัฒนาในรายวิชานี้มากที่สุด แล้วกล่าวขอบคุณอย่างมั่นใจ</text>
+        </svg>
+        <figcaption><strong>ภาพที่ 1.4</strong> โครงสร้างการบริหารเวลา 60 วินาที สำหรับปฏิบัติการพูดพื้นฐานก่อนเรียนในใบกิจกรรมที่ 1.2</figcaption>
+      </figure>
+
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width: 30%;">ส่วนของบทพูด</th>
+              <th style="width: 70%;">พื้นที่ร่างประเด็นสำคัญ (Key Words — ไม่จำเป็นต้องเขียนเต็มทุกคำ)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. ทักทายและแนะนำตัว</strong><br>(15 วินาที)</td>
+              <td><textarea class="write-area" aria-label="ร่างประเด็นทักทายและแนะนำตัว"></textarea></td>
+            </tr>
+            <tr>
+              <td><strong>2. แนวคิดด้านการเกษตรที่อยากถ่ายทอด</strong><br>(30 วินาที)</td>
+              <td><textarea class="write-area tall" aria-label="ร่างแนวคิดด้านการเกษตร"></textarea></td>
+            </tr>
+            <tr>
+              <td><strong>3. เป้าหมายพัฒนาตนเองและกล่าวปิด</strong><br>(15 วินาที)</td>
+              <td><textarea class="write-area" aria-label="ร่างเป้าหมายพัฒนาตนเองและกล่าวปิด"></textarea></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="table-caption">ตารางที่ 1.3 เกณฑ์รูบิคประเมินทักษะการพูดพื้นฐานก่อนเรียน (Diagnostic Speaking Rubric)</p>
+      <div class="table-wrap">
+        <table class="rubric-table">
+          <thead>
+            <tr>
+              <th style="width: 22%;">เกณฑ์การประเมิน</th>
+              <th style="width: 19.5%;">อ่อน (1)<br>0–4.9</th>
+              <th style="width: 19.5%;">พอใช้ (2)<br>5.0–6.9</th>
+              <th style="width: 19.5%;">ดี (3)<br>7.0–8.4</th>
+              <th style="width: 19.5%;">ดีมาก (4)<br>8.5–10</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. บุคลิกภาพ ท่าทาง และการสบตา</strong> (CLO1)</td>
+              <td>ยืนไม่นิ่ง หลบสายตาตลอดเวลา แสดงอาการประหม่ามาก</td>
+              <td>ยืนนิ่งได้บางช่วง สบตาผู้ฟังเป็นระยะ ยังมีท่าทางเกร็ง</td>
+              <td>ท่วงท่าสุภาพ สบตาผู้ฟังทั่วถึงโดยรวม สีหน้าเป็นมิตร</td>
+              <td>บุคลิกภาพสง่างาม เป็นธรรมชาติ สบตาและใช้ภาษากายดึงดูดใจ</td>
+            </tr>
+            <tr>
+              <td><strong>2. การใช้เสียงและภาษาไทย</strong> (CLO1)</td>
+              <td>เสียงเบาเกินไป พูดรัวหรือไม่ชัดเจน ใช้คำไม่เหมาะสม</td>
+              <td>ได้ยินพอประมาณ มีพูดติดขัดหรือคำฟุ่มเฟือยบ้าง</td>
+              <td>เสียงดังฟังชัด ออกเสียงอักขระถูกต้อง ใช้ภาษาสุภาพเหมาะสม</td>
+              <td>น้ำเสียงน่าฟัง มีจังหวะจะโคน ชัดเจน น่าเชื่อถือตลอดการพูด</td>
+            </tr>
+            <tr>
+              <td><strong>3. โครงสร้างและสาระสำคัญ</strong> (CLO2)</td>
+              <td>พูดไม่ครบ 3 ประเด็น เนื้อหาวกวนจับใจความไม่ได้</td>
+              <td>พูดครบแต่ขาดความเชื่อมโยงหรือรายละเอียดบางส่วน</td>
+              <td>ลำดับเนื้อหาชัดเจน ครบทั้ง 3 ประเด็น เชื่อมโยงการเกษตรได้ดี</td>
+              <td>ลำดับเรื่องโดดเด่น กระชับ ชัดเจน และสะท้อนมุมมองนักส่งเสริมเกษตร</td>
+            </tr>
+            <tr>
+              <td><strong>4. ความมั่นใจและการบริหารเวลา</strong> (CLO2)</td>
+              <td>หยุดชะงักนาน หรือใช้เวลาต่ำกว่า 30 วินาที หรือเกิน 90 วินาที</td>
+              <td>ควบคุมสถานการณ์ได้พอสมควร เวลาคลาดเคลื่อนเล็กน้อย</td>
+              <td>มีความมั่นใจ พูดต่อเนื่องจบใกล้เคียง 60 วินาที</td>
+              <td>มั่นใจสูง ผ่อนคลาย ควบคุมเวลาได้แม่นยำและจบอย่างประทับใจ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>ใบกิจกรรมที่ 1.3 แผนพัฒนาตนเองรายบุคคล (Individual Development Plan: IDP)</h3>
+      <p class="note-text"><strong>คำชี้แจง</strong> จากผลการประเมินตนเอง (ใบกิจกรรมที่ 1.1) และข้อเสนอแนะที่ได้รับจากการพูด 60 วินาที (ใบกิจกรรมที่ 1.2) ให้นักศึกษาสรุปแผนพัฒนาตนเองตลอดภาคการศึกษา แล้วบันทึกส่งใน MS Teams ภายในวันที่กำหนด</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width: 33%;">ประเด็นสะท้อนตนเอง</th>
+              <th style="width: 67%;">รายละเอียดการวิเคราะห์และวางแผนของนักศึกษา</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. จุดแข็งของฉันที่สังเกตได้วันนี้</strong><br>(Strengths)</td>
+              <td><textarea class="write-area" aria-label="จุดแข็งของฉัน"></textarea></td>
+            </tr>
+            <tr>
+              <td><strong>2. จุดที่ฉันต้องการปรับปรุงพัฒนา</strong><br>(Areas for Improvement)</td>
+              <td><textarea class="write-area" aria-label="จุดที่ต้องการปรับปรุง"></textarea></td>
+            </tr>
+            <tr>
+              <td><strong>3. เป้าหมายพัฒนาตนเองที่วัดผลได้ 2 ข้อ ภายในสัปดาห์ที่ 15</strong><br>(SMART Goals)</td>
+              <td><textarea class="write-area tall" placeholder="เป้าหมายที่ 1: &#10;เป้าหมายที่ 2: " aria-label="เป้าหมายพัฒนาตนเอง"></textarea></td>
+            </tr>
+            <tr>
+              <td><strong>4. แนวทางฝึกฝนด้วยตนเองนอกห้องเรียน</strong><br>(สัปดาห์ละ 4 ชั่วโมง)</td>
+              <td><textarea class="write-area" aria-label="แนวทางฝึกฝนด้วยตนเอง"></textarea></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>บทสรุปประจำบทที่ 1</h2>
+      <p class="indent">บทที่ 1 ได้วางรากฐานความเข้าใจร่วมกันระหว่างผู้สอนและผู้เรียนเกี่ยวกับเป้าหมายของรายวิชา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ ภายใต้แนวคิดการเรียนรู้ที่มุ่งเน้นผลลัพธ์และการประเมินตามสภาพจริงอย่างต่อเนื่อง นักศึกษาได้เรียนรู้ว่าบุคลิกภาพประกอบด้วยทั้งมิติภายนอกและภายในที่สามารถพัฒนาได้ การพูดในที่สาธารณะสำหรับนักส่งเสริมการเกษตรต้องยึดผู้ฟังเป็นศูนย์กลางโดยคำนึงถึงองค์ประกอบ 7 ประการ และความวิตกกังวลในการสื่อสารเป็นสภาวะปกติที่สามารถจัดการให้เป็นความตื่นตัวเชิงบวกได้ ทั้งนี้ ข้อมูลจากการประเมินก่อนเรียนและแผนพัฒนาตนเองรายบุคคล (IDP) ในสัปดาห์นี้จะเป็นจุดตั้งต้นสำคัญในการต่อยอดสู่บทเรียนสัปดาห์ที่ 2 เรื่องความรู้และทฤษฎีเกี่ยวกับบุคลิกภาพต่อไป</p>
+    </section>
+
+    <section class="page-break">
+      <h2>แบบทดสอบหลังเรียนประจำบทที่ 1 (Post-test)</h2>
+      <p class="note-text"><strong>คำชี้แจง</strong> แบบทดสอบแบ่งออกเป็น 2 ตอน ได้แก่ ตอนที่ 1 ปรนัย 8 ข้อ (8 คะแนน) และตอนที่ 2 อัตนัยประยุกต์กรณีศึกษา 2 ข้อ (10 คะแนน) รวม 18 คะแนน ใช้เวลาทำ 15 นาที</p>
+
+      <h3>ตอนที่ 1 แบบทดสอบปรนัย (เลือกคำตอบที่ถูกต้องที่สุดเพียงข้อเดียว ข้อละ 1 คะแนน)</h3>
+
+      <div class="mcq-item">
+        <p class="mcq-question">1. เหตุผลสำคัญที่สุดที่รายวิชา 713221-167 กำหนดให้ไม่มีการจัดสอบกลางภาคและปลายภาค แต่ใช้การประเมินผลแบบต่อเนื่องคือข้อใด</p>
+        <ul class="mcq-options">
+          <li><label><input type="radio" name="q1" value="ก"><span>ก. เพื่อลดภาระงานของนักศึกษาชั้นปีที่ 2 ในช่วงสัปดาห์สอบของคณะวิชา</span></label></li>
+          <li><label><input type="radio" name="q1" value="ข"><span>ข. เพื่อให้สอดคล้องกับธรรมชาติของรายวิชาทักษะปฏิบัติและหลักการความสอดคล้องเชิงสร้างสรรค์ (Constructive Alignment)</span></label></li>
+          <li><label><input type="radio" name="q1" value="ค"><span>ค. เพราะเนื้อหาเกี่ยวกับบุคลิกภาพและการพูดไม่สามารถวัดผลด้วยแบบทดสอบข้อเขียนได้เลย</span></label></li>
+          <li><label><input type="radio" name="q1" value="ง"><span>ง. เพื่อให้คะแนนทั้งหมดขึ้นอยู่กับการเข้าชั้นเรียนและจิตพิสัยเพียงอย่างเดียว</span></label></li>
+        </ul>
+      </div>
+
+      <div class="mcq-item">
+        <p class="mcq-question">2. ข้อใดต่อไปนี้แสดงถึง “บุคลิกภาพภายใน” (Internal Personality) ของนักส่งเสริมการเกษตรได้ชัดเจนที่สุด</p>
+        <ul class="mcq-options">
+          <li><label><input type="radio" name="q2" value="ก"><span>ก. การสวมชุดสุภาพและรองเท้าหุ้มส้นเมื่อเข้าพบกลุ่มเกษตรกร</span></label></li>
+          <li><label><input type="radio" name="q2" value="ข"><span>ข. การยืนหลังตรง สบตาผู้ฟัง และใช้ไมโครโฟนด้วยท่าทางคล่องแคล่ว</span></label></li>
+          <li><label><input type="radio" name="q2" value="ค"><span>ค. ความจริงใจในการรับฟังปัญหาของเกษตรกรและมีความรับผิดชอบต่อคำสัญญา</span></label></li>
+          <li><label><input type="radio" name="q2" value="ง"><span>ง. การออกเสียง ร ล ชัดเจนและใช้น้ำเสียงดังฟังชัดในห้องประชุม</span></label></li>
+        </ul>
+      </div>
+
+      <div class="mcq-item">
+        <p class="mcq-question">3. นิยามบุคลิกภาพของ Allport (1961) ที่ระบุว่าเป็น “การจัดระเบียบเชิงพลวัต” (Dynamic Organization) สะท้อนแนวคิดสำคัญใดต่อการเรียนรายวิชานี้</p>
+        <ul class="mcq-options">
+          <li><label><input type="radio" name="q3" value="ก"><span>ก. บุคลิกภาพถูกกำหนดโดยพันธุกรรมตั้งแต่วัยเด็กและเปลี่ยนแปลงได้ยาก</span></label></li>
+          <li><label><input type="radio" name="q3" value="ข"><span>ข. บุคลิกภาพเป็นกระบวนการที่ปรับเปลี่ยน เรียนรู้ และพัฒนาให้ดีขึ้นได้ตลอดเวลา</span></label></li>
+          <li><label><input type="radio" name="q3" value="ค"><span>ค. บุคลิกภาพที่ดีหมายถึงการเลียนแบบท่าทางของผู้อื่นให้เหมือนกันทุกประการ</span></label></li>
+          <li><label><input type="radio" name="q3" value="ง"><span>ง. บุคลิกภาพขึ้นอยู่กับรูปร่างหน้าตาและการแต่งกายภายนอกเป็นสำคัญ</span></label></li>
+        </ul>
+      </div>
+
+      <div class="mcq-item">
+        <p class="mcq-question">4. ขณะนักส่งเสริมการเกษตรกำลังบรรยายเรื่องการจัดการดินในศาลาประชาคม มีเสียงรถไถวิ่งผ่านและเกษตรกรหลายคนเริ่มหาวนอน ปัจจัยทั้งสองนี้จัดเป็นองค์ประกอบใดตามกรอบของ Lucas (2020) ตามลำดับ</p>
+        <ul class="mcq-options">
+          <li><label><input type="radio" name="q4" value="ก"><span>ก. ช่องทาง (Channel) และ สถานการณ์ (Situation)</span></label></li>
+          <li><label><input type="radio" name="q4" value="ข"><span>ข. สิ่งรบกวนภายนอก (External Interference) และ ข้อมูลป้อนกลับ (Feedback)</span></label></li>
+          <li><label><input type="radio" name="q4" value="ค"><span>ค. ผู้ฟัง (Listener) และ สิ่งรบกวนภายใน (Internal Interference)</span></label></li>
+          <li><label><input type="radio" name="q4" value="ง"><span>ง. สาร (Message) และ สถานการณ์ (Situation)</span></label></li>
+        </ul>
+      </div>
+
+      <div class="mcq-item">
+        <p class="mcq-question">5. แนวคิดการพูดแบบยึดผู้ฟังเป็นศูนย์กลาง (Audience-Centered Approach) ของ Beebe และ Beebe (2018) ควรปฏิบัติอย่างไรเมื่อต้องถ่ายทอดเทคโนโลยีการเกษตรให้เกษตรกรสูงอายุในชุมชน</p>
+        <ul class="mcq-options">
+          <li><label><input type="radio" name="q5" value="ก"><span>ก. ใช้คำศัพท์ภาษาอังกฤษและตารางสถิติขั้นสูงเพื่อแสดงความน่าเชื่อถือทางวิชาการ</span></label></li>
+          <li><label><input type="radio" name="q5" value="ข"><span>ข. พูดเนื้อหาให้จบเร็วที่สุดตามสไลด์ที่เตรียมมาโดยไม่ต้องเปิดโอกาสให้ซักถาม</span></label></li>
+          <li><label><input type="radio" name="q5" value="ค"><span>ค. ปรับภาษาให้เข้าใจง่าย ยกตัวอย่างเชื่อมโยงกับพืชในพื้นที่ และใช้ตัวอักษรขนาดใหญ่ชัดเจน</span></label></li>
+          <li><label><input type="radio" name="q5" value="ง"><span>ง. เน้นเล่าประสบการณ์ส่วนตัวของผู้พูดเป็นหลักเพื่อสร้างบรรยากาศที่เป็นกันเอง</span></label></li>
+        </ul>
+      </div>
+
+      <div class="mcq-item">
+        <p class="mcq-question">6. นักศึกษาคนหนึ่งสามารถคุยกับเพื่อนสนิทได้อย่างคล่องแคล่วเป็นธรรมชาติ แต่กลับมีอาการมือสั่นและเสียงสั่นทุกครั้งเมื่อต้องออกไปพูดหน้าชั้นเรียน อาการดังกล่าวสอดคล้องกับความวิตกกังวลในการสื่อสารลักษณะใด (McCroskey, 1982)</p>
+        <ul class="mcq-options">
+          <li><label><input type="radio" name="q6" value="ก"><span>ก. ความวิตกกังวลเชิงลักษณะนิสัย (Trait-like Communication Apprehension)</span></label></li>
+          <li><label><input type="radio" name="q6" value="ข"><span>ข. ความวิตกกังวลตามบริบทสถานการณ์ (Context-based Communication Apprehension)</span></label></li>
+          <li><label><input type="radio" name="q6" value="ค"><span>ค. การขาดความตระหนักรู้ในตนเอง (Lack of Self-Awareness)</span></label></li>
+          <li><label><input type="radio" name="q6" value="ง"><span>ง. ความบกพร่องทางบุคลิกภาพภายนอก (External Personality Deficit)</span></label></li>
+        </ul>
+      </div>
+
+      <div class="mcq-item">
+        <p class="mcq-question">7. แนวทางใดสอดคล้องกับแนวคิด “ความตื่นตัวเชิงบวก” (Positive Nervousness) ของ Lucas (2020) มากที่สุด</p>
+        <ul class="mcq-options">
+          <li><label><input type="radio" name="q7" value="ก"><span>ก. พยายามบังคับตนเองไม่ให้รู้สึกตื่นเต้นเลยก่อนขึ้นพูด หากยังตื่นเต้นแสดงว่าไม่พร้อม</span></label></li>
+          <li><label><input type="radio" name="q7" value="ข"><span>ข. ยอมรับความตื่นเต้นว่าเป็นเรื่องธรรมชาติ และเปลี่ยนพลังนั้นให้เป็นการเตรียมตัวและถ่ายทอดอย่างกระตือรือร้น</span></label></li>
+          <li><label><input type="radio" name="q7" value="ค"><span>ค. หลีกเลี่ยงการสบตาผู้ฟังโดยก้มอ่านสคริปต์ทุกตัวอักษรเพื่อลดความประหม่า</span></label></li>
+          <li><label><input type="radio" name="q7" value="ง"><span>ง. รีบพูดให้จบเร็วกว่ากำหนดครึ่งหนึ่งเพื่อจะได้ลงจากเวทีโดยเร็ว</span></label></li>
+        </ul>
+      </div>
+
+      <div class="mcq-item">
+        <p class="mcq-question">8. เหตุใดในสัปดาห์ที่ 1 ผู้สอนจึงให้นักศึกษาทำแบบประเมินตนเอง พูดปฏิบัติ 60 วินาที และเขียนแผนพัฒนาตนเอง (IDP) ก่อนเข้าสู่เนื้อหาทฤษฎีในสัปดาห์ถัดไป</p>
+        <ul class="mcq-options">
+          <li><label><input type="radio" name="q8" value="ก"><span>ก. เพื่อคัดแยกนักศึกษาที่พูดเก่งกับพูดไม่เก่งสำหรับตัดเกรดตั้งแต่ต้นภาคเรียน</span></label></li>
+          <li><label><input type="radio" name="q8" value="ข"><span>ข. เพื่อใช้เวลาฝึกปฏิบัติให้ครบ 3 ชั่วโมงตามตารางเรียนเท่านั้น</span></label></li>
+          <li><label><input type="radio" name="q8" value="ค"><span>ค. เพื่อให้ได้ข้อมูลพื้นฐานก่อนเรียน (Diagnostic Baseline) และกระตุ้นวงจรการเรียนรู้จากประสบการณ์และสะท้อนคิด</span></label></li>
+          <li><label><input type="radio" name="q8" value="ง"><span>ง. เพื่อทดแทนการทำรายงานการศึกษาค้นคว้าในช่วงปลายภาคการศึกษา</span></label></li>
+        </ul>
+      </div>
+
+      <h3>ตอนที่ 2 แบบทดสอบอัตนัยประยุกต์กรณีศึกษา (ข้อละ 5 คะแนน รวม 10 คะแนน)</h3>
+      <div class="case-box">
+        <strong>กรณีศึกษา</strong> นางสาวแพรวา เป็นนักส่งเสริมการเกษตรจบใหม่ ได้รับมอบหมายให้ไปพูดแนะนำเรื่อง “การทำปุ๋ยหมักลดต้นทุน” ให้แก่กลุ่มเกษตรกรผู้ปลูกสับปะรด จำนวน 35 คน ณ ศาลาอเนกประสงค์ของหมู่บ้าน เวลา 13.30 น. ซึ่งเป็นช่วงบ่ายอากาศร้อน นางสาวแพรวารู้สึกประหม่ามาก กลัวว่าจะพูดผิดหรือตอบคำถามเกษตรกรที่มีประสบการณ์มากกว่าไม่ได้
+      </div>
+
+      <div class="mcq-item">
+        <p class="mcq-question">9. จากกรณีศึกษาข้างต้น จงวิเคราะห์องค์ประกอบการพูดในที่สาธารณะอย่างน้อย 4 ประการตามแนวคิดของ Lucas (2020) ที่นางสาวแพรวาต้องคำนึงถึง พร้อมเสนอแนวทางเตรียมความพร้อมอย่างเป็นรูปธรรม (5 คะแนน)</p>
+        <textarea class="write-area tall" aria-label="คำตอบข้อ 9"></textarea>
+      </div>
+
+      <div class="mcq-item">
+        <p class="mcq-question">10. จงเสนอแนวทางเชิงจิตวิทยาและเชิงปฏิบัติอย่างน้อย 3 แนวทาง เพื่อช่วยให้นางสาวแพรวาจัดการความวิตกกังวลในการสื่อสารและสร้างบุคลิกภาพที่น่าเชื่อถือต่อหน้ากลุ่มเกษตรกรได้อย่างเหมาะสม (5 คะแนน)</p>
+        <textarea class="write-area tall" aria-label="คำตอบข้อ 10"></textarea>
+      </div>
+    </section>
+
+    <section class="page-break">
+      <h2>เอกสารอ้างอิงประจำบทที่ 1</h2>
+      <ul class="ref-list">
+        <li>กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม. (2565). <em>ประกาศคณะกรรมการมาตรฐานการอุดมศึกษา เรื่อง เกณฑ์มาตรฐานหลักสูตรระดับปริญญาตรี พ.ศ. 2565</em>. สำนักงานปลัดกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม.</li>
+        <li>ทิศนา แขมมณี. (2560). <em>ศาสตร์การสอน: องค์ความรู้เพื่อการจัดกระบวนการเรียนรู้ที่มีประสิทธิภาพ</em> (พิมพ์ครั้งที่ 21). สำนักพิมพ์แห่งจุฬาลงกรณ์มหาวิทยาลัย.</li>
+        <li>ปราณี สุรสิทธิ์. (2556). <em>การพัฒนาบุคลิกภาพเพื่องานนิเทศศาสตร์</em> (พิมพ์ครั้งที่ 3). แสงดาว.</li>
+        <li>Allport, G. W. (1961). <em>Pattern and growth in personality</em>. Holt, Rinehart and Winston.</li>
+        <li>Anderson, L. W., &amp; Krathwohl, D. R. (Eds.). (2001). <em>A taxonomy for learning, teaching, and assessing: A revision of Bloom's taxonomy of educational objectives</em>. Longman.</li>
+        <li>Beebe, S. A., &amp; Beebe, S. J. (2018). <em>Public speaking: An audience-centered approach</em> (10th ed.). Pearson.</li>
+        <li>Biggs, J., &amp; Tang, C. (2011). <em>Teaching for quality learning at university: What the student does</em> (4th ed.). McGraw-Hill / Open University Press.</li>
+        <li>Black, P., &amp; Wiliam, D. (1998). Assessment and classroom learning. <em>Assessment in Education: Principles, Policy &amp; Practice</em>, 5(1), 7–74.</li>
+        <li>Bonwell, C. C., &amp; Eison, J. A. (1991). <em>Active learning: Creating excitement in the classroom</em> (ASHE-ERIC Higher Education Report No. 1). George Washington University.</li>
+        <li>Brookhart, S. M. (2013). <em>How to create and use rubrics for formative assessment and grading</em>. ASCD.</li>
+        <li>DeVito, J. A. (2016). <em>The interpersonal communication book</em> (14th ed.). Pearson.</li>
+        <li>Kolb, D. A. (1984). <em>Experiential learning: Experience as the source of learning and development</em>. Prentice-Hall.</li>
+        <li>Lucas, S. E. (2020). <em>The art of public speaking</em> (13th ed.). McGraw-Hill Education.</li>
+        <li>McCroskey, J. C. (1977). Oral communication apprehension: A summary of recent theory and research. <em>Human Communication Research</em>, 4(1), 78–96.</li>
+        <li>McCroskey, J. C. (1982). <em>An introduction to rhetorical communication</em> (4th ed.). Prentice-Hall.</li>
+      </ul>
+    </section>
+
+    <footer class="doc-footer">
+      <span>รายวิชา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ บทที่ 1</span>
+      <span>อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์ ภาคการศึกษาที่ 2 ปีการศึกษา 2569</span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var radios = document.querySelectorAll('.ca-radio');
+      var scoreEl = document.getElementById('caScoreDisplay');
+      var levelEl = document.getElementById('caLevelDisplay');
+
+      function updateCAScore() {
+        var total = 0;
+        var answered = 0;
+        for (var i = 1; i <= 10; i++) {
+          var checked = document.querySelector('input[name="ca' + i + '"]:checked');
+          if (checked) {
+            var val = parseInt(checked.value, 10);
+            if (checked.getAttribute('data-reverse') === 'true') {
+              val = 6 - val;
+            }
+            total += val;
+            answered++;
+          }
+        }
+        if (answered === 0) {
+          scoreEl.textContent = '................';
+          levelEl.textContent = '[   ] 10–23 คะแนน (ต่ำ)   [   ] 24–36 คะแนน (ปานกลาง)   [   ] 37–50 คะแนน (สูง)';
+          return;
+        }
+        if (answered < 10) {
+          scoreEl.textContent = total + ' (ตอบแล้ว ' + answered + '/10 ข้อ)';
+          levelEl.textContent = 'กรุณาตอบให้ครบทั้ง 10 ข้อเพื่อแปลผล';
+          return;
+        }
+        scoreEl.textContent = total;
+        if (total <= 23) {
+          levelEl.textContent = 'ระดับต่ำ (10–23 คะแนน) — มีความมั่นใจในการสื่อสารดี';
+        } else if (total <= 36) {
+          levelEl.textContent = 'ระดับปานกลาง (24–36 คะแนน) — มีความตื่นเต้นตามปกติ ฝึกเพิ่มความคล่องแคล่วได้';
+        } else {
+          levelEl.textContent = 'ระดับสูง (37–50 คะแนน) — ควรฝึกเสริมความมั่นใจและการเตรียมตัวอย่างเป็นระบบ';
+        }
+      }
+
+      radios.forEach(function (r) {
+        r.addEventListener('change', updateCAScore);
+      });
+    })();
+  </script>
+</body>
+</html>
