@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ | มหาวิทยาลัยศิลปากร</title>
+  <meta name="description" content="ประมวลรายวิชาและพอร์ทัลนักศึกษา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ คณะสัตวศาสตร์และเทคโนโลยีการเกษตร มหาวิทยาลัยศิลปากร" />
+
+  <!-- Google Fonts: Prompt (Headings) & Sarabun (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            su: {
+              primary: '#006B54',
+              teal: '#0F766E',
+              dark: '#004D3C',
+              bg: '#F8FAF9',
+              soft: '#EDF5F3',
+              border: '#D6E6E1',
+              amber: '#D97706',
+              amberBg: '#FEF3C7',
+            }
+          },
+          fontFamily: {
+            heading: ['Prompt', 'sans-serif'],
+            body: ['Sarabun', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      font-size: 16px;
+    }
+    html.font-large {
+      font-size: 18.5px;
+    }
+    body {
+      font-family: 'Sarabun', sans-serif;
+      background-color: #F8FAF9;
+      color: #1E293B;
+      padding-bottom: 5.5rem; /* Space for mobile bottom nav */
+    }
+    @media (min-width: 1024px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Prompt', sans-serif;
+    }
+    /* Custom Range Slider */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 9999px;
+      background: #E2E8F0;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #006B54;
+      border: 2.5px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(0, 77, 60, 0.35);
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.1);
+      background: #0F766E;
+    }
+    /* Smooth Tab Fade */
+    .tab-panel {
+      animation: fadeIn 0.22s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-su-primary selection:text-white">
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-su-border shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand -->
+        <button onclick="switchTab('overview')" class="flex items-center gap-3 text-left group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-su-primary to-su-teal flex items-center justify-center text-white shadow-sm shrink-0 group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <div class="font-heading font-bold text-su-dark text-sm sm:text-base">713221-167</div>
+            <div class="text-xs text-slate-500">ส่งเสริมการเกษตร • ม.ศิลปากร</div>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation Tabs -->
+        <nav class="hidden lg:flex items-center gap-1 bg-su-soft p-1 rounded-xl border border-su-border" aria-label="เมนูหลัก">
+          <button onclick="switchTab('overview')" data-tab="overview" class="desktop-tab px-3.5 py-2 rounded-lg text-xs font-heading font-semibold transition-all">ภาพรวมรายวิชา</button>
+          <button onclick="switchTab('weekly')" data-tab="weekly" class="desktop-tab px-3.5 py-2 rounded-lg text-xs font-heading font-semibold transition-all">แผนการเรียน 16 สัปดาห์</button>
+          <button onclick="switchTab('assessment')" data-tab="assessment" class="desktop-tab px-3.5 py-2 rounded-lg text-xs font-heading font-semibold transition-all">คะแนน & รูบิค</button>
+          <button onclick="switchTab('practice')" data-tab="practice" class="desktop-tab px-3.5 py-2 rounded-lg text-xs font-heading font-semibold transition-all">ฝึกพูดฉับพลัน</button>
+          <button onclick="switchTab('contact')" data-tab="contact" class="desktop-tab px-3.5 py-2 rounded-lg text-xs font-heading font-semibold transition-all">ติดต่อ & อุทธรณ์</button>
+        </nav>
+
+        <!-- Font Size Toggle (ปกติ / ใหญ่) -->
+        <div class="flex items-center gap-1.5 bg-su-soft p-1 rounded-xl border border-su-border shrink-0" role="group" aria-label="ปรับขนาดตัวอักษร">
+          <span class="hidden sm:inline text-[11px] font-heading text-slate-500 pl-2 pr-1">ขนาดอักษร:</span>
+          <button id="font-normal-btn" onclick="setFontSize('normal')" class="px-2.5 py-1 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all">ปกติ</button>
+          <button id="font-large-btn" onclick="setFontSize('large')" class="px-2.5 py-1 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all">ใหญ่</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT AREA ==================== -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- ========================================================== -->
+    <!-- TAB 1: ภาพรวมรายวิชา (OVERVIEW) -->
+    <!-- ========================================================== -->
+    <section id="tab-overview" class="tab-panel space-y-6">
+      <!-- Hero Banner -->
+      <div class="rounded-3xl bg-gradient-to-br from-su-dark via-su-primary to-su-teal text-white p-6 sm:p-9 shadow-lg relative overflow-hidden">
+        <div class="relative z-10 space-y-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-white/15 border border-white/25 text-xs font-heading font-semibold">มคอ.3 ฉบับปรับแก้ • 27 พ.ย. 2569</span>
+            <span class="px-3 py-1 rounded-full bg-su-amber text-white text-xs font-heading font-bold shadow-sm">ไม่มีสอบกลางภาคและปลายภาค (ประเมินต่อเนื่อง 100%)</span>
+          </div>
+          <div>
+            <p class="text-emerald-100 text-xs sm:text-sm font-heading mb-1">
+              หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาส่งเสริมการเกษตร • คณะสัตวศาสตร์และเทคโนโลยีการเกษตร มหาวิทยาลัยศิลปากร วิทยาเขตสารสนเทศเพชรบุรี
+            </p>
+            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold leading-tight">
+              713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ
+            </h1>
+            <p class="text-emerald-100/90 text-sm sm:text-base mt-1 font-medium">
+              Public Speaking and Personality Development
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Info Grid -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-4 border border-su-border shadow-sm flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-su-soft text-su-primary flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
+          </div>
+          <div>
+            <div class="text-xs font-heading text-slate-400">อาจารย์ผู้รับผิดชอบและผู้สอน</div>
+            <div class="font-heading font-bold text-slate-800 text-sm sm:text-base">อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 border border-su-border shadow-sm flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-su-soft text-su-primary flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+          </div>
+          <div>
+            <div class="text-xs font-heading text-slate-400">หน่วยกิต & จำนวนชั่วโมง</div>
+            <div class="font-heading font-bold text-slate-800 text-sm sm:text-base">3 (2-3-4) • รวม 70 ชม./เทอม</div>
+            <div class="text-xs text-slate-500 mt-0.5">บรรยาย 28 ชม. (2 ชม./สัปดาห์) | ปฏิบัติ 42 ชม. (3 ชม./สัปดาห์) | ศึกษาเอง 4 ชม./สัปดาห์</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 border border-su-border shadow-sm flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-su-soft text-su-primary flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          </div>
+          <div>
+            <div class="text-xs font-heading text-slate-400">ประเภทวิชา & วิชาบังคับก่อน</div>
+            <div class="font-heading font-bold text-slate-800 text-sm sm:text-base">วิชาบังคับ ชั้นปีที่ 2 (ภาคเรียนที่ 2)</div>
+            <div class="text-xs text-slate-500 mt-0.5">รายวิชาบังคับก่อน (Pre-requisite): ไม่มี</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 border border-su-border shadow-sm flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-su-soft text-su-primary flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          </div>
+          <div>
+            <div class="text-xs font-heading text-slate-400">วันและเวลาเรียน</div>
+            <div class="font-heading font-bold text-slate-800 text-sm sm:text-base">วันพุธ 13.00–14.45 น. และ 14.50–17.30 น.</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 border border-su-border shadow-sm flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-su-soft text-su-primary flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+          </div>
+          <div>
+            <div class="text-xs font-heading text-slate-400">สถานที่เรียน</div>
+            <div class="font-heading font-bold text-slate-800 text-sm sm:text-base">ห้องเรียน 2205 อาคารเรียนรวม 2</div>
+            <div class="text-xs text-slate-500 mt-0.5">มหาวิทยาลัยศิลปากร วิทยาเขตสารสนเทศเพชรบุรี</div>
+          </div>
+        </div>
+
+        <div class="bg-su-amberBg/70 rounded-2xl p-4 border border-amber-300 shadow-sm flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-su-amber text-white flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          </div>
+          <div>
+            <div class="text-xs font-heading font-bold text-amber-800">ไฮไลต์การประเมินผล</div>
+            <div class="font-heading font-bold text-slate-900 text-sm sm:text-base">ไม่มีสอบกลางภาคและปลายภาค</div>
+            <div class="text-xs text-amber-900/80 mt-0.5">ประเมินผลแบบต่อเนื่องตลอดภาคการศึกษา 100%</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course Description (TH/EN Toggle) -->
+      <div class="bg-white rounded-3xl p-6 border border-su-border shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <h2 class="text-lg sm:text-xl font-heading font-bold text-su-dark flex items-center gap-2">
+            <span class="w-1.5 h-6 rounded-full bg-su-primary"></span>
+            คำอธิบายรายวิชา
+          </h2>
+          <div class="inline-flex bg-su-soft p-1 rounded-xl border border-su-border">
+            <button id="btn-lang-th" onclick="toggleDescLang('th')" class="px-3.5 py-1.5 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all">ภาษาไทย</button>
+            <button id="btn-lang-en" onclick="toggleDescLang('en')" class="px-3.5 py-1.5 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all">English</button>
+          </div>
+        </div>
+        <p id="desc-th" class="text-slate-700 leading-relaxed text-base">
+          รายวิชานี้มุ่งเน้นพัฒนาทักษะการพูดในที่สาธารณะและบุคลิกภาพนักศึกษา รวมถึงการฝึกกิริยาท่าทางที่เหมาะสม การแต่งกาย และมารยาททางสังคม ตลอดจนการใช้จิตวิทยาการสื่อสาร ภาษาพูดและภาษากายอย่างเหมาะสม เน้นการให้เหตุผล การอภิปราย การเจรจา การชักชวน และการนำเสนอ พร้อมประยุกต์ใช้เทคโนโลยีเพื่อการสื่อสารได้อย่างมีประสิทธิภาพ
+        </p>
+        <p id="desc-en" class="hidden text-slate-700 leading-relaxed text-base">
+          Public speaking and personality development skills including appropriate gestures, attire, and social etiquette. Understanding communication psychology, verbal and nonverbal language. Emphasis on reasoning, debating, negotiation, persuasion, and presentation skills. Application of technology in effective communication.
+        </p>
+      </div>
+
+      <!-- Course Goals (6 items) & CLOs -->
+      <div class="grid lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 border border-su-border shadow-sm">
+          <h2 class="text-lg font-heading font-bold text-su-dark mb-4 flex items-center gap-2">
+            <span class="w-1.5 h-6 rounded-full bg-su-amber"></span>
+            จุดมุ่งหมายของรายวิชา (6 ข้อ)
+          </h2>
+          <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+            <li class="flex gap-3"><span class="font-heading font-bold text-su-primary shrink-0">1.1</span><span>เพื่อให้นักศึกษาเข้าใจถึงบุคลิกภาพจากทฤษฎีต่าง ๆ และสามารถปรับบุคลิกภาพของตนเองให้เหมาะสมกับสังคมและวัฒนธรรมอันดีงาม</span></li>
+            <li class="flex gap-3"><span class="font-heading font-bold text-su-primary shrink-0">1.2</span><span>เพื่อให้นักศึกษาสามารถปรับกิริยาท่าทาง การแต่งกาย และเข้าใจมารยาททางสังคมต่าง ๆ</span></li>
+            <li class="flex gap-3"><span class="font-heading font-bold text-su-primary shrink-0">1.3</span><span>เพื่อให้นักศึกษาเข้าใจจิตวิทยาการสื่อสารและสามารถใช้เทคโนโลยีเพื่อการสื่อสารได้อย่างเหมาะสม</span></li>
+            <li class="flex gap-3"><span class="font-heading font-bold text-su-primary shrink-0">1.4</span><span>เพื่อให้นักศึกษาสามารถใช้ภาษาได้อย่างถูกต้องในการนำเสนองาน และการพูดในที่สาธารณะ</span></li>
+            <li class="flex gap-3"><span class="font-heading font-bold text-su-primary shrink-0">1.5</span><span>เพื่อให้นักศึกษามีความกล้าและมั่นใจในการพูดในที่สาธารณะ</span></li>
+            <li class="flex gap-3"><span class="font-heading font-bold text-su-primary shrink-0">1.6</span><span>เพื่อให้นักศึกษาสามารถแก้ไขปัญหาเฉพาะหน้าในการพูดโดยไม่ได้เตรียมตัวมาล่วงหน้า</span></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-5 space-y-4">
+          <div class="bg-white rounded-3xl p-5 border border-su-border shadow-sm space-y-4">
+            <h2 class="text-lg font-heading font-bold text-su-dark">ผลลัพธ์การเรียนรู้ที่คาดหวัง (CLOs)</h2>
+            <div class="p-4 rounded-2xl bg-su-soft border border-su-border">
+              <div class="flex items-center justify-between mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-su-primary text-white text-xs font-heading font-bold">CLO 1</span>
+                <span class="text-xs font-heading font-semibold text-su-primary">เป้าหมาย 50%</span>
+              </div>
+              <p class="text-sm font-medium text-slate-800 mb-2">อธิบายและประยุกต์ใช้บุคลิกภาพ ทักษะการพูด และมารยาททางสังคมที่เหมาะสมสำหรับงานส่งเสริมการเกษตรและการทำงานกับชุมชน</p>
+              <div class="text-xs text-slate-500">เชื่อมโยง: <strong>PLO11</strong> (สื่อสารไทย-อังกฤษทางการเกษตร), <strong>PLO13</strong> (ผู้นำและผู้ตาม)</div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+              <div class="flex items-center justify-between mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-su-amber text-white text-xs font-heading font-bold">CLO 2</span>
+                <span class="text-xs font-heading font-semibold text-amber-800">เป้าหมาย 50%</span>
+              </div>
+              <p class="text-sm font-medium text-slate-800 mb-2">วางแผนและดำเนินการนำเสนอ ถ่ายทอดความรู้ด้านการเกษตรอย่างมีประสิทธิภาพ</p>
+              <div class="text-xs text-slate-500">เชื่อมโยง: <strong>PLO11</strong> (สื่อสารไทย-อังกฤษทางการเกษตร), <strong>PLO13</strong> (ผู้นำและผู้ตาม)</div>
+            </div>
+          </div>
+
+          <!-- Reference Textbook -->
+          <div class="bg-white rounded-3xl p-5 border border-su-border shadow-sm flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-su-amberBg text-su-amber flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+            </div>
+            <div>
+              <div class="text-xs font-heading font-bold text-su-amber">ตำราหลักประกอบการเรียน</div>
+              <p class="text-sm text-slate-700 mt-1">ปราณี สุรสิทธิ์. (2556). <strong>การพัฒนาบุคลิกภาพเพื่องานนิเทศศาสตร์</strong>. (พิมพ์ครั้งที่ 3). กรุงเทพฯ: แสงดาว.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- TAB 2: แผนการเรียน 16 สัปดาห์ (WEEKLY PLAN) -->
+    <!-- ========================================================== -->
+    <section id="tab-weekly" class="tab-panel hidden space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-heading font-bold uppercase tracking-wider text-su-amber">Weekly Schedule</span>
+          <h2 class="text-2xl sm:text-3xl font-heading font-bold text-su-dark">แผนการเรียน 16 สัปดาห์</h2>
+          <p class="text-sm text-slate-500 mt-0.5">ติ๊กเครื่องหมายหน้าสัปดาห์เพื่อบันทึกความคืบหน้าการเรียนของคุณ (บันทึกอัตโนมัติในเครื่อง)</p>
+        </div>
+
+        <!-- Progress Widget -->
+        <div class="bg-white rounded-2xl p-4 border border-su-border shadow-sm w-full md:w-80">
+          <div class="flex justify-between items-center text-xs font-heading font-semibold mb-2">
+            <span class="text-slate-600">ความคืบหน้าการเรียน</span>
+            <span id="weekly-progress-text" class="text-su-primary">0 / 14 สัปดาห์เรียน (0%)</span>
+          </div>
+          <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+            <div id="weekly-progress-bar" class="h-full bg-gradient-to-r from-su-primary to-su-amber rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search & Filters -->
+      <div class="bg-white rounded-2xl p-4 border border-su-border shadow-sm flex flex-col md:flex-row gap-3 justify-between">
+        <div class="flex flex-wrap gap-2">
+          <button onclick="setWeeklyFilter('all')" data-wfilter="all" class="wfilter-btn px-3.5 py-2 rounded-xl text-xs font-heading font-semibold bg-su-primary text-white transition-colors">ทั้งหมด (16 สัปดาห์)</button>
+          <button onclick="setWeeklyFilter('quiz')" data-wfilter="quiz" class="wfilter-btn px-3.5 py-2 rounded-xl text-xs font-heading font-semibold bg-su-soft text-slate-700 hover:bg-su-border transition-colors">มีทดสอบย่อย / นำเสนอ</button>
+          <button onclick="setWeeklyFilter('noexam')" data-wfilter="noexam" class="wfilter-btn px-3.5 py-2 rounded-xl text-xs font-heading font-semibold bg-su-soft text-slate-700 hover:bg-su-border transition-colors">สัปดาห์งดสอบ</button>
+        </div>
+        <div class="relative w-full md:w-72">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+          <input id="weekly-search" type="text" placeholder="ค้นหาหัวข้อการเรียน, TA, LA..." class="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-su-primary/30 focus:border-su-primary" />
+        </div>
+      </div>
+
+      <!-- Weekly Cards Container -->
+      <div id="weekly-list" class="space-y-3"></div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- TAB 3: คะแนน เกณฑ์เกรด และรูบิค (ASSESSMENT & RUBRICS) -->
+    <!-- ========================================================== -->
+    <section id="tab-assessment" class="tab-panel hidden space-y-8">
+      <div>
+        <span class="text-xs font-heading font-bold uppercase tracking-wider text-su-amber">Assessment & Rubrics</span>
+        <h2 class="text-2xl sm:text-3xl font-heading font-bold text-su-dark">คะแนน เกณฑ์เกรด และเกณฑ์รูบิค</h2>
+      </div>
+
+      <!-- Score Distribution Bar -->
+      <div class="bg-white rounded-3xl p-6 border border-su-border shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-heading font-bold text-lg text-su-dark">สัดส่วนคะแนน 100% (แบ่งตามกลุ่มทักษะ)</h3>
+          <span class="text-xs font-heading font-semibold px-3 py-1 rounded-full bg-su-amberBg text-amber-800">ประเมินผลต่อเนื่องตลอดภาคการศึกษา</span>
+        </div>
+
+        <!-- Stacked Horizontal Bar -->
+        <div class="w-full h-5 rounded-full overflow-hidden flex shadow-inner bg-slate-100">
+          <div class="bg-su-amber h-full flex items-center justify-center text-[11px] font-heading font-bold text-white" style="width: 25%" title="ความรู้ความเข้าใจ 25%">25%</div>
+          <div class="bg-su-primary h-full flex items-center justify-center text-[11px] font-heading font-bold text-white" style="width: 65%" title="ทักษะปฏิบัติ 65%">65%</div>
+          <div class="bg-sky-600 h-full flex items-center justify-center text-[11px] font-heading font-bold text-white" style="width: 10%" title="พฤติกรรมและการมีส่วนร่วม 10%">10%</div>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-3 text-sm">
+          <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200 flex items-center gap-3">
+            <span class="w-3.5 h-3.5 rounded-full bg-su-amber shrink-0"></span>
+            <div><div class="font-heading font-bold text-slate-800">ความรู้ความเข้าใจ 25%</div><div class="text-xs text-slate-500">ข้อ 1–2 (สอบย่อย, ใบงาน)</div></div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-su-soft border border-su-border flex items-center gap-3">
+            <span class="w-3.5 h-3.5 rounded-full bg-su-primary shrink-0"></span>
+            <div><div class="font-heading font-bold text-slate-800">ทักษะปฏิบัติ 65%</div><div class="text-xs text-slate-500">ข้อ 3–5 (พูด, อภิปราย, รายงาน)</div></div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-sky-50 border border-sky-200 flex items-center gap-3">
+            <span class="w-3.5 h-3.5 rounded-full bg-sky-600 shrink-0"></span>
+            <div><div class="font-heading font-bold text-slate-800">พฤติกรรมและการมีส่วนร่วม 10%</div><div class="text-xs text-slate-500">ข้อ 6 (เข้าเรียน & มารยาท)</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grade Calculator + Grading Scale -->
+      <div class="grid lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 border border-su-border shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-4 pb-4 mb-5 border-b border-slate-100">
+            <div>
+              <h3 class="font-heading font-bold text-lg text-su-dark">จำลองการคำนวณเกรด (Grade Calculator)</h3>
+              <p class="text-xs text-slate-500">เลื่อนแถบคะแนนทั้ง 6 รายการเพื่อดูเกรดคาดการณ์ทันที</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="text-right">
+                <div class="text-xs text-slate-400 font-heading">คะแนนรวม</div>
+                <div class="text-2xl font-heading font-bold text-su-dark"><span id="calc-total">80</span><span class="text-xs text-slate-400 font-normal">/100</span></div>
+              </div>
+              <div id="calc-badge" class="w-14 h-14 rounded-2xl bg-su-primary text-white flex flex-col items-center justify-center shadow-md">
+                <span class="text-[10px] opacity-80">เกรด</span>
+                <span id="calc-grade" class="text-2xl font-heading font-bold leading-none">A</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="grade-sliders" class="space-y-5"></div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 flex justify-end">
+            <button onclick="resetGradeCalc()" class="px-4 py-2 rounded-xl text-xs font-heading font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors">รีเซ็ตคะแนนเริ่มต้น</button>
+          </div>
+        </div>
+
+        <!-- Grading Scale Table -->
+        <div class="lg:col-span-5 bg-white rounded-3xl p-6 border border-su-border shadow-sm space-y-4">
+          <h3 class="font-heading font-bold text-lg text-su-dark">เกณฑ์ระดับผลการเรียน (มคอ.3)</h3>
+          <div class="grid grid-cols-2 gap-2.5 text-sm">
+            <div class="flex justify-between items-center px-3.5 py-2.5 rounded-xl bg-emerald-50 border border-emerald-200"><span class="font-heading font-bold text-su-primary">A</span><span class="text-slate-700 font-medium">80 – 100%</span></div>
+            <div class="flex justify-between items-center px-3.5 py-2.5 rounded-xl bg-emerald-50/60 border border-emerald-100"><span class="font-heading font-bold text-su-teal">B+</span><span class="text-slate-700 font-medium">75 – 79%</span></div>
+            <div class="flex justify-between items-center px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200"><span class="font-heading font-bold text-slate-700">B</span><span class="text-slate-600">70 – 74%</span></div>
+            <div class="flex justify-between items-center px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200"><span class="font-heading font-bold text-slate-700">C+</span><span class="text-slate-600">65 – 69%</span></div>
+            <div class="flex justify-between items-center px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200"><span class="font-heading font-bold text-slate-700">C</span><span class="text-slate-600">60 – 64%</span></div>
+            <div class="flex justify-between items-center px-3.5 py-2.5 rounded-xl bg-amber-50/70 border border-amber-200"><span class="font-heading font-bold text-amber-700">D+</span><span class="text-slate-600">55 – 59%</span></div>
+            <div class="flex justify-between items-center px-3.5 py-2.5 rounded-xl bg-amber-50 border border-amber-200"><span class="font-heading font-bold text-amber-700">D</span><span class="text-slate-600">50 – 54%</span></div>
+            <div class="flex justify-between items-center px-3.5 py-2.5 rounded-xl bg-rose-50 border border-rose-200"><span class="font-heading font-bold text-rose-600">F</span><span class="text-slate-600">0 – 49%</span></div>
+          </div>
+          <p class="text-xs text-slate-500 pt-1">* ระดับ S = ผ่าน (ตามเกณฑ์ที่กำหนด), U = ไม่ผ่าน</p>
+        </div>
+      </div>
+
+      <!-- Scoring Rubrics (Responsive Cards on Mobile / Table on Desktop) -->
+      <div class="bg-white rounded-3xl p-6 border border-su-border shadow-sm space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-su-dark">เกณฑ์รูบิค (Scoring Rubrics)</h3>
+            <p class="text-xs text-slate-500">ระดับขั้นต่ำที่ถือว่าผ่านเกณฑ์คือ "พอใช้" (5.0–6.9 คะแนน)</p>
+          </div>
+          <div class="inline-flex bg-su-soft p-1 rounded-xl border border-su-border self-start">
+            <button id="rubric-btn-clo1" onclick="switchRubric('clo1')" class="px-4 py-1.5 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all">CLO 1 (บุคลิกภาพ & การพูด)</button>
+            <button id="rubric-btn-clo2" onclick="switchRubric('clo2')" class="px-4 py-1.5 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all">CLO 2 (รายงาน & นำเสนอ)</button>
+          </div>
+        </div>
+
+        <div id="rubric-content" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- TAB 4: ห้องฝึกพูดฉับพลัน (SPEAKING PRACTICE) -->
+    <!-- ========================================================== -->
+    <section id="tab-practice" class="tab-panel hidden space-y-6">
+      <div>
+        <span class="text-xs font-heading font-bold uppercase tracking-wider text-su-amber">Impromptu Speaking Lab</span>
+        <h2 class="text-2xl sm:text-3xl font-heading font-bold text-su-dark">ห้องฝึกพูดฉับพลัน (Speaking Practice)</h2>
+        <p class="text-sm text-slate-500 mt-0.5">สุ่มหัวข้อจากคลัง 15 โจทย์ พร้อมตัวจับเวลาและเช็กลิสต์เตรียมความพร้อมก่อนขึ้นพูดจริง</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6 items-start">
+        <!-- Random Topic Generator -->
+        <div class="lg:col-span-7 bg-gradient-to-br from-su-dark to-su-teal text-white rounded-3xl p-6 sm:p-8 shadow-lg space-y-6">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-full bg-white/15 border border-white/20 text-xs font-heading font-semibold">คลังโจทย์ 15 หัวข้อ</span>
+            <span id="topic-counter" class="text-xs text-emerald-200 font-heading">พร้อมสุ่มหัวข้อ</span>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 min-h-[140px] flex flex-col justify-center">
+            <div class="text-xs text-amber-300 font-heading uppercase tracking-wider mb-2">หัวข้อฝึกพูดของคุณ:</div>
+            <p id="practice-topic" class="text-lg sm:text-2xl font-heading font-semibold leading-snug transition-opacity duration-200">
+              กดปุ่ม "สุ่มหัวข้อพูดฉับพลัน" ด้านล่างเพื่อเริ่มฝึกซ้อม
+            </p>
+          </div>
+
+          <button onclick="randomTopic()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-su-amber hover:bg-amber-500 text-white font-heading font-bold text-sm shadow-md transition-transform active:scale-95">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" /></svg>
+            สุ่มหัวข้อพูดฉับพลัน (Impromptu Topic)
+          </button>
+        </div>
+
+        <!-- Countdown Timer -->
+        <div class="lg:col-span-5 bg-white rounded-3xl p-6 border border-su-border shadow-sm space-y-5">
+          <h3 class="font-heading font-bold text-su-dark text-lg text-center">ตัวจับเวลาถอยหลัง</h3>
+
+          <!-- Preset Buttons -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-2">
+            <button onclick="setTimer(30)" data-sec="30" class="timer-btn px-3 py-2 rounded-xl text-xs font-heading font-semibold bg-su-soft text-su-primary hover:bg-su-primary hover:text-white transition-colors">30 วิ (เตรียมตัว)</button>
+            <button onclick="setTimer(60)" data-sec="60" class="timer-btn px-3 py-2 rounded-xl text-xs font-heading font-semibold bg-su-soft text-su-primary hover:bg-su-primary hover:text-white transition-colors">1 นาที</button>
+            <button onclick="setTimer(120)" data-sec="120" class="timer-btn px-3 py-2 rounded-xl text-xs font-heading font-semibold bg-su-primary text-white transition-colors">2 นาที</button>
+            <button onclick="setTimer(180)" data-sec="180" class="timer-btn px-3 py-2 rounded-xl text-xs font-heading font-semibold bg-su-soft text-su-primary hover:bg-su-primary hover:text-white transition-colors">3 นาที</button>
+          </div>
+
+          <!-- Display & Progress Bar -->
+          <div class="text-center py-4 bg-su-bg rounded-2xl border border-su-border">
+            <div id="timer-text" class="text-5xl font-heading font-bold text-su-dark tabular-nums">02:00</div>
+            <div id="timer-label" class="text-xs font-heading text-slate-500 mt-1">พร้อมเริ่มจับเวลา</div>
+            <div class="mx-6 mt-4 h-2.5 bg-slate-200 rounded-full overflow-hidden">
+              <div id="timer-bar" class="h-full bg-su-primary rounded-full transition-all duration-500" style="width: 100%"></div>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <div class="flex gap-2">
+            <button id="timer-toggle-btn" onclick="toggleTimer()" class="flex-1 py-2.5 rounded-xl bg-su-primary hover:bg-su-dark text-white font-heading font-semibold text-sm transition-colors">เริ่ม</button>
+            <button onclick="resetTimer()" class="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-heading font-semibold text-sm transition-colors">รีเซ็ต</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pre-Speaking Checklist -->
+      <div class="bg-white rounded-3xl p-6 border border-su-border shadow-sm space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="font-heading font-bold text-lg text-su-dark">เช็กลิสต์เตรียมความพร้อมก่อนขึ้นพูด</h3>
+          <button onclick="clearChecklist()" class="text-xs font-heading font-semibold text-slate-500 hover:text-su-primary">ล้างการติ๊ก</button>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3 text-sm">
+          <label class="flex items-start gap-2.5 p-3.5 rounded-2xl bg-su-bg border border-su-border cursor-pointer hover:border-su-primary transition-colors">
+            <input type="checkbox" class="speak-check accent-su-primary w-4 h-4 mt-0.5 rounded" />
+            <div><div class="font-heading font-bold text-slate-800">บุคลิกภาพ</div><div class="text-xs text-slate-500">แต่งกายสุภาพ ยิ้มแย้ม มั่นใจ</div></div>
+          </label>
+          <label class="flex items-start gap-2.5 p-3.5 rounded-2xl bg-su-bg border border-su-border cursor-pointer hover:border-su-primary transition-colors">
+            <input type="checkbox" class="speak-check accent-su-primary w-4 h-4 mt-0.5 rounded" />
+            <div><div class="font-heading font-bold text-slate-800">การยืนและท่าทาง</div><div class="text-xs text-slate-500">ยืนตัวตรง มั่นคง ภาษากายธรรมชาติ</div></div>
+          </label>
+          <label class="flex items-start gap-2.5 p-3.5 rounded-2xl bg-su-bg border border-su-border cursor-pointer hover:border-su-primary transition-colors">
+            <input type="checkbox" class="speak-check accent-su-primary w-4 h-4 mt-0.5 rounded" />
+            <div><div class="font-heading font-bold text-slate-800">การสบตาผู้ฟัง</div><div class="text-xs text-slate-500">กวาดสายตาให้ทั่วถึงห้องอย่างเป็นมิตร</div></div>
+          </label>
+          <label class="flex items-start gap-2.5 p-3.5 rounded-2xl bg-su-bg border border-su-border cursor-pointer hover:border-su-primary transition-colors">
+            <input type="checkbox" class="speak-check accent-su-primary w-4 h-4 mt-0.5 rounded" />
+            <div><div class="font-heading font-bold text-slate-800">น้ำเสียงและจังหวะ</div><div class="text-xs text-slate-500">ออกเสียงชัดเจน ไม่เร็วเกินไป เว้นวรรค</div></div>
+          </label>
+          <label class="flex items-start gap-2.5 p-3.5 rounded-2xl bg-su-bg border border-su-border cursor-pointer hover:border-su-primary transition-colors">
+            <input type="checkbox" class="speak-check accent-su-primary w-4 h-4 mt-0.5 rounded" />
+            <div><div class="font-heading font-bold text-slate-800">คุมความประหม่า</div><div class="text-xs text-slate-500">หายใจเข้าลึก ๆ เรียบเรียง 3 ประเด็นหลัก</div></div>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- TAB 5: ช่องทางติดต่อและอุทธรณ์ผลการเรียน (CONTACT & APPEAL) -->
+    <!-- ========================================================== -->
+    <section id="tab-contact" class="tab-panel hidden space-y-6">
+      <div>
+        <span class="text-xs font-heading font-bold uppercase tracking-wider text-su-amber">Contact & Grade Appeal</span>
+        <h2 class="text-2xl sm:text-3xl font-heading font-bold text-su-dark">ช่องทางติดต่อและอุทธรณ์ผลการเรียน</h2>
+      </div>
+
+      <!-- Contact Cards -->
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-3xl p-6 border border-su-border shadow-sm flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-su-primary flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+          </div>
+          <div>
+            <span class="text-xs font-heading font-bold text-su-primary">สถานที่และเวลาเรียน</span>
+            <h3 class="font-heading font-bold text-lg text-slate-800 mt-0.5">ห้องเรียน 2205 อาคารเรียนรวม 2</h3>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+              มหาวิทยาลัยศิลปากร วิทยาเขตสารสนเทศเพชรบุรี<br />
+              <strong>วันพุธ</strong> เวลา 13.00–14.45 น. และ 14.50–17.30 น.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-su-border shadow-sm flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z" /></svg>
+          </div>
+          <div>
+            <span class="text-xs font-heading font-bold text-indigo-600">ช่องทางรับงาน ส่งงาน และรับ Feedback หลัก</span>
+            <h3 class="font-heading font-bold text-lg text-slate-800 mt-0.5">Microsoft Teams (MS Teams) มหาวิทยาลัยศิลปากร</h3>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+              นักศึกษาสามารถตรวจสอบงานที่มอบหมาย ส่งการบ้าน รายงาน ดูผลคะแนน รับข้อมูลป้อนกลับ (Feedback) และสอบถามโต้ตอบกับ <strong>อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์</strong> ได้โดยตรงผ่านกลุ่มเรียนในระบบ MS Teams
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-su-border shadow-sm flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-su-soft text-su-primary flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          </div>
+          <div>
+            <span class="text-xs font-heading font-bold text-su-primary">การให้คำปรึกษาทางวิชาการ</span>
+            <h3 class="font-heading font-bold text-lg text-slate-800 mt-0.5">อย่างน้อย 1 ชั่วโมงต่อสัปดาห์</h3>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+              อาจารย์ผู้สอนเปิดให้คำปรึกษาและแนะนำทางวิชาการทั้งแบบ <strong>รายบุคคลหรือกลุ่ม</strong> เพื่อช่วยพัฒนาบุคลิกภาพ ทักษะการพูด และโครงร่างรายงานการศึกษาค้นคว้า
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8-Step Grade Appeal Flowchart -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-su-border shadow-sm space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="font-heading font-bold text-xl text-su-dark">แผนผังขั้นตอนการอุทธรณ์ผลการเรียน (8 ขั้นตอน)</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1">
+              ตามประกาศคณะสัตวศาสตร์และเทคโนโลยีการเกษตร มหาวิทยาลัยศิลปากร ณ วันที่ 22 ธันวาคม พ.ศ. 2563
+            </p>
+          </div>
+          <a href="https://shorturl.at/CtU7J" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-su-primary hover:bg-su-dark text-white text-xs font-heading font-semibold shadow-sm transition-colors self-start shrink-0">
+            ระเบียบและแบบฟอร์มคณะฯ
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+          </a>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+          <div class="p-4 rounded-2xl bg-su-bg border border-su-border">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-su-primary text-white text-xs font-heading font-bold mb-2">ขั้นที่ 1</span>
+            <h4 class="font-heading font-bold text-slate-800 mb-1">นักศึกษายื่นคำร้องทั่วไป</h4>
+            <p class="text-xs text-slate-600">ยื่นคำร้องต่อคณะฯ ตามแบบฟอร์มมหาวิทยาลัยศิลปากร พร้อมระบุเหตุผลและรายละเอียดให้ครบถ้วน</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-su-amberBg/60 border border-amber-300">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-su-amber text-white text-xs font-heading font-bold mb-2">ขั้นที่ 2</span>
+            <h4 class="font-heading font-bold text-slate-800 mb-1">เจ้าหน้าที่ตรวจสอบเอกสาร</h4>
+            <p class="text-xs text-slate-700">หาก <strong>ไม่สมบูรณ์</strong> ส่งคืนนักศึกษาแก้ไขแล้วกลับมายื่นใหม่ / หาก <strong>สมบูรณ์</strong> ดำเนินการต่อ</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-su-bg border border-su-border">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-su-primary text-white text-xs font-heading font-bold mb-2">ขั้นที่ 3</span>
+            <h4 class="font-heading font-bold text-slate-800 mb-1">คณะวิชารับทราบคำร้อง</h4>
+            <p class="text-xs text-slate-600">คณะวิชารับทราบคำร้องและพิจารณาข้อคิดเห็นเบื้องต้น</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-su-bg border border-su-border">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-su-primary text-white text-xs font-heading font-bold mb-2">ขั้นที่ 4</span>
+            <h4 class="font-heading font-bold text-slate-800 mb-1">ติดต่อผู้รับผิดชอบรายวิชา</h4>
+            <p class="text-xs text-slate-600">ขอข้อมูลประกอบการตรวจสอบ <strong>(ผู้รับผิดชอบรายวิชาจะไม่ทราบรายชื่อนักศึกษาที่ยื่นคำร้อง)</strong></p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-su-bg border border-su-border">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-su-teal text-white text-xs font-heading font-bold mb-2">ขั้นที่ 5</span>
+            <h4 class="font-heading font-bold text-slate-800 mb-1">แต่งตั้งกรรมการพิจารณา</h4>
+            <p class="text-xs text-slate-600">คณะวิชาแต่งตั้งคณะกรรมการเพื่อพิจารณาข้อร้องเรียนอย่างเป็นกลาง</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-su-bg border border-su-border">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-su-teal text-white text-xs font-heading font-bold mb-2">ขั้นที่ 6</span>
+            <h4 class="font-heading font-bold text-slate-800 mb-1">ประชุมตรวจสอบข้อเท็จจริง</h4>
+            <p class="text-xs text-slate-600">คณะกรรมการพิจารณาข้อร้องเรียนประชุมหารือและตรวจสอบข้อเท็จจริงอย่างละเอียด</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-su-bg border border-su-border">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-su-teal text-white text-xs font-heading font-bold mb-2">ขั้นที่ 7</span>
+            <h4 class="font-heading font-bold text-slate-800 mb-1">เสนอคณะกรรมการประจำคณะฯ</h4>
+            <p class="text-xs text-slate-600">นำเสนอผลการตรวจสอบต่อที่ประชุมคณะกรรมการประจำคณะวิชาเพื่อพิจารณาอนุมัติ</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-gradient-to-br from-su-primary to-su-dark text-white">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-su-amber text-white text-xs font-heading font-bold mb-2">ขั้นที่ 8 • เสร็จสิ้น</span>
+            <h4 class="font-heading font-bold mb-1">แจ้งผลการพิจารณา</h4>
+            <p class="text-xs text-emerald-100">แจ้งผลการพิจารณาให้นักศึกษาทราบ <strong>ภายใน 21 วัน</strong> นับแต่วันที่ได้รับคำร้อง</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="mt-12 pt-6 border-t border-su-border text-xs sm:text-sm text-slate-500 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
+      <div>
+        <div class="font-heading font-semibold text-su-dark">713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ • มหาวิทยาลัยศิลปากร</div>
+        <div>ผู้สอน: อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์</div>
+      </div>
+      <div class="sm:text-right">
+        <div>รับรองรายละเอียดรายวิชาโดย: <strong>ผู้ช่วยศาสตราจารย์ ดร.กฤษณะ เรืองฤทธ์</strong></div>
+        <div>ประธานหลักสูตร • วันที่ 27 พฤศจิกายน 2569</div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== MOBILE BOTTOM NAVIGATION ==================== -->
+  <nav class="lg:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-su-border shadow-[0_-4px_12px_rgba(0,0,0,0.05)]" aria-label="เมนูนำทางมือถือ">
+    <div class="grid grid-cols-5 h-16">
+      <button onclick="switchTab('overview')" data-tab="overview" class="mobile-tab flex flex-col items-center justify-center gap-0.5 text-[11px] font-heading font-medium transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" /></svg>
+        <span>ภาพรวม</span>
+      </button>
+      <button onclick="switchTab('weekly')" data-tab="weekly" class="mobile-tab flex flex-col items-center justify-center gap-0.5 text-[11px] font-heading font-medium transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+        <span>16 สัปดาห์</span>
+      </button>
+      <button onclick="switchTab('assessment')" data-tab="assessment" class="mobile-tab flex flex-col items-center justify-center gap-0.5 text-[11px] font-heading font-medium transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+        <span>คะแนน</span>
+      </button>
+      <button onclick="switchTab('practice')" data-tab="practice" class="mobile-tab flex flex-col items-center justify-center gap-0.5 text-[11px] font-heading font-medium transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" /></svg>
+        <span>ฝึกพูด</span>
+      </button>
+      <button onclick="switchTab('contact')" data-tab="contact" class="mobile-tab flex flex-col items-center justify-center gap-0.5 text-[11px] font-heading font-medium transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" /></svg>
+        <span>ติดต่อ</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // ---------- 1. TAB NAVIGATION ----------
+    const tabIds = ['overview', 'weekly', 'assessment', 'practice', 'contact'];
+    function switchTab(activeId) {
+      tabIds.forEach(id => {
+        const panel = document.getElementById(`tab-${id}`);
+        if (panel) panel.classList.toggle('hidden', id !== activeId);
+      });
+
+      document.querySelectorAll('.desktop-tab').forEach(btn => {
+        const isActive = btn.dataset.tab === activeId;
+        btn.className = isActive
+          ? 'desktop-tab px-3.5 py-2 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all'
+          : 'desktop-tab px-3.5 py-2 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all';
+      });
+
+      document.querySelectorAll('.mobile-tab').forEach(btn => {
+        const isActive = btn.dataset.tab === activeId;
+        btn.className = isActive
+          ? 'mobile-tab flex flex-col items-center justify-center gap-0.5 text-[11px] font-heading font-bold text-su-primary bg-su-soft/70 transition-colors'
+          : 'mobile-tab flex flex-col items-center justify-center gap-0.5 text-[11px] font-heading font-medium text-slate-500 hover:text-su-primary transition-colors';
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ---------- 2. FONT SIZE TOGGLE ----------
+    function setFontSize(size) {
+      const html = document.documentElement;
+      const btnNormal = document.getElementById('font-normal-btn');
+      const btnLarge = document.getElementById('font-large-btn');
+      if (size === 'large') {
+        html.classList.add('font-large');
+        btnLarge.className = 'px-2.5 py-1 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all';
+        btnNormal.className = 'px-2.5 py-1 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all';
+      } else {
+        html.classList.remove('font-large');
+        btnNormal.className = 'px-2.5 py-1 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all';
+        btnLarge.className = 'px-2.5 py-1 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all';
+      }
+      try { localStorage.setItem('su_713221_fontsize', size); } catch (e) {}
+    }
+
+    // ---------- 3. COURSE DESCRIPTION LANG TOGGLE ----------
+    function toggleDescLang(lang) {
+      const th = document.getElementById('desc-th');
+      const en = document.getElementById('desc-en');
+      const bTh = document.getElementById('btn-lang-th');
+      const bEn = document.getElementById('btn-lang-en');
+      if (lang === 'th') {
+        th.classList.remove('hidden'); en.classList.add('hidden');
+        bTh.className = 'px-3.5 py-1.5 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all';
+        bEn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all';
+      } else {
+        en.classList.remove('hidden'); th.classList.add('hidden');
+        bEn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all';
+        bTh.className = 'px-3.5 py-1.5 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all';
+      }
+    }
+
+    // ---------- 4. 16-WEEK SYLLABUS & PROGRESS TRACKER ----------
+    const weeklyData = [
+      { w: 1, h: 5, clo: 'CLO 1, 2', topic: 'ปฐมนิเทศรายวิชา ชี้แจงแผนการเรียน การประเมินผล และทดสอบประเมินทักษะพื้นฐานก่อนเรียน (Pre-assessment)', ta: 'TA1 การบรรยาย, TA36 กิจกรรม', la: 'LA1 การฟังและจดบันทึก, LA36 การเข้าร่วมกิจกรรมและปฏิบัติจริง', tag: '', type: 'normal' },
+      { w: 2, h: 5, clo: 'CLO 1', topic: 'ความหมาย ความสำคัญ และทฤษฎีเกี่ยวกับบุคลิกภาพ การวิเคราะห์บุคลิกภาพของตนเองเพื่อการพัฒนา', ta: 'TA1 การบรรยาย, TA21 การสะท้อนความคิด', la: 'LA1 การฟังและจดบันทึก, LA21 การเขียนบันทึกสะท้อนความคิด', tag: '', type: 'normal' },
+      { w: 3, h: 5, clo: 'CLO 1', topic: 'การปรับปรุงบุคลิกภาพภายนอก: กิริยาท่าทาง การยืน เดิน นั่ง การแต่งกายให้เหมาะสมกับกาลเทศะและวัฒนธรรม', ta: 'TA12 การสาธิต, TA17 การฝึกปฏิบัติ', la: 'LA12 การสังเกตและเลียนแบบ, LA17 การฝึกฝนและทำซ้ำ', tag: '', type: 'normal' },
+      { w: 4, h: 5, clo: 'CLO 1', topic: 'มารยาททางสังคม มารยาทการสื่อสาร และการสร้างสัมพันธภาพในงานส่งเสริมการเกษตรและการทำงานร่วมกับชุมชน', ta: 'TA6 การใช้กรณีศึกษา, TA7 การแสดงบทบาทสมมติ', la: 'LA6 การวิเคราะห์และแก้ปัญหาจากสถานการณ์จริง, LA7 การจำลองสถานการณ์และฝึกปฏิบัติ', tag: '', type: 'normal' },
+      { w: 5, h: 5, clo: 'CLO 1', topic: 'จิตวิทยาการสื่อสาร การเข้าใจผู้รับสาร และการใช้ภาษาพูดและภาษากาย (Verbal & Nonverbal Language) อย่างเหมาะสม', ta: 'TA1 การบรรยาย, TA17 การฝึกปฏิบัติ', la: 'LA1 การฟังและจดบันทึก, LA17 การฝึกฝนและทำซ้ำ', tag: '', type: 'normal' },
+      { w: 6, h: 5, clo: 'CLO 1, 2', topic: 'หลักการพูดในที่สาธารณะ การเตรียมบทพูด การใช้ภาษาไทยอย่างถูกต้องเหมาะสม การจัดการความประหม่า และการฝึกพูดในโอกาสต่าง ๆ', ta: 'TA12 การสาธิต, TA17 การฝึกปฏิบัติ', la: 'LA12 การสังเกตและเลียนแบบ, LA17 การฝึกฝนและทำซ้ำ', tag: '', type: 'normal' },
+      { w: 7, h: 5, clo: 'CLO 1, 2', topic: 'การพูดโดยไม่เตรียมตัวล่วงหน้า (Impromptu Speaking) และการแก้ไขปัญหาเฉพาะหน้าในการพูดต่อสาธารณชน', ta: 'TA10 การใช้สถานการณ์จำลอง, TA17 การฝึกปฏิบัติ', la: 'LA10 การมีส่วนร่วมในสถานการณ์จำลอง, LA17 การฝึกฝนและทำซ้ำ', tag: '', type: 'normal' },
+      { w: 8, h: 5, clo: 'CLO 1, 2', topic: 'การให้เหตุผลและการอภิปรายกลุ่มอย่างสร้างสรรค์ บทบาทผู้นำและผู้ตามในการสื่อสาร', ta: 'TA2 การอภิปราย, TA29 การเรียนรู้แบบร่วมมือ', la: 'LA2 การแลกเปลี่ยนความคิดเห็น, LA29 การทำงานเป็นกลุ่มและแบ่งปันความรู้', tag: 'ทดสอบย่อยครั้งที่ 1', type: 'quiz' },
+      { w: 9, h: 0, clo: '-', topic: 'การสอบกลางภาคของคณะวิชา (รายวิชานี้ไม่มีการจัดสอบกลางภาค)', ta: '', la: '', tag: 'ไม่มีสอบกลางภาค', type: 'noexam' },
+      { w: 10, h: 5, clo: 'CLO 1, 2', topic: 'ศิลปะการเจรจาต่อรองและการพูดโน้มน้าวชักชวนในบริบทงานส่งเสริมการเกษตรและการทำงานกับชุมชน', ta: 'TA6 การใช้กรณีศึกษา, TA7 การแสดงบทบาทสมมติ', la: 'LA6 การวิเคราะห์และแก้ปัญหาจากสถานการณ์จริง, LA7 การจำลองสถานการณ์และฝึกปฏิบัติ', tag: '', type: 'normal' },
+      { w: 11, h: 5, clo: 'CLO 2', topic: 'การวางแผนและออกแบบการนำเสนอเพื่อถ่ายทอดความรู้ด้านการเกษตร และการใช้ภาษาไทยเพื่อการสื่อสารทางการเกษตรอย่างมีประสิทธิภาพ', ta: 'TA1 การบรรยาย, TA31 Tutorial Group', la: 'LA1 การฟังและจดบันทึก, LA31 การเรียนแบบกลุ่มย่อยและอภิปราย', tag: '', type: 'normal' },
+      { w: 12, h: 5, clo: 'CLO 2', topic: 'การประยุกต์ใช้เทคโนโลยีและสื่อดิจิทัลเพื่อการนำเสนอและสื่อสารในที่สาธารณะอย่างมีประสิทธิภาพ', ta: 'TA12 การสาธิต, TA17 การฝึกปฏิบัติ', la: 'LA12 การสังเกตและเลียนแบบ, LA17 การฝึกฝนและทำซ้ำ', tag: '', type: 'normal' },
+      { w: 13, h: 5, clo: 'CLO 1, 2', topic: 'แนวทางการจัดทำรายงานการศึกษาค้นคว้าและวิเคราะห์ด้านบุคลิกภาพและการสื่อสารทางการเกษตร การวางโครงร่างรายงาน และให้คำปรึกษาพัฒนาชิ้นงาน', ta: 'TA23 การศึกษาค้นคว้าโดยอิสระ, TA30 การให้คำปรึกษารายบุคคล', la: 'LA23 การศึกษาด้วยตนเอง, LA30 การพูดคุยและรับคำแนะนำเฉพาะบุคคล', tag: '', type: 'normal' },
+      { w: 14, h: 5, clo: 'CLO 1, 2', topic: 'ฝึกซ้อมการนำเสนอรายงาน การวิพากษ์อย่างสร้างสรรค์ และการปรับปรุงเทคนิคการพูดและสื่อนำเสนอ', ta: 'TA3 การสอนแบบสัมมนา, TA17 การฝึกปฏิบัติ', la: 'LA3 การเตรียมข้อมูลและนำเสนอ, LA17 การฝึกฝนและทำซ้ำ', tag: 'ทดสอบย่อยครั้งที่ 2', type: 'quiz' },
+      { w: 15, h: 5, clo: 'CLO 1, 2', topic: 'การนำเสนอรายงานหน้าชั้นเรียน (Oral Presentation) ส่งรูปเล่มรายงานฉบับสมบูรณ์ และสรุปสะท้อนการเรียนรู้ตลอดภาคการศึกษา', ta: 'TA3 การสอนแบบสัมมนา, TA33 การสรุปประเด็นสำคัญ', la: 'LA3 การเตรียมข้อมูลและนำเสนอ, LA33 การนำเสนอและอภิปรายผลสรุป', tag: 'นำเสนอ & ส่งรายงาน', type: 'quiz' },
+      { w: 16, h: 0, clo: '-', topic: 'การสอบปลายภาคของคณะวิชา (รายวิชานี้ไม่มีการจัดสอบปลายภาค)', ta: '', la: '', tag: 'ไม่มีสอบปลายภาค', type: 'noexam' }
+    ];
+
+    const PROG_KEY = 'su_713221_v2_done';
+    let doneWeeks = [];
+    try { doneWeeks = JSON.parse(localStorage.getItem(PROG_KEY) || '[]'); } catch (e) { doneWeeks = []; }
+    let wFilter = 'all';
+    let wSearch = '';
+
+    function updateWeeklyProgress() {
+      const count = doneWeeks.length;
+      const pct = Math.round((count / 14) * 100);
+      document.getElementById('weekly-progress-text').textContent = `${count} / 14 สัปดาห์เรียน (${pct}%)`;
+      document.getElementById('weekly-progress-bar').style.width = `${pct}%`;
+    }
+
+    function toggleWeek(w) {
+      if (doneWeeks.includes(w)) doneWeeks = doneWeeks.filter(x => x !== w);
+      else doneWeeks.push(w);
+      try { localStorage.setItem(PROG_KEY, JSON.stringify(doneWeeks)); } catch (e) {}
+      updateWeeklyProgress();
+      renderWeeklyList();
+    }
+
+    function setWeeklyFilter(f) {
+      wFilter = f;
+      document.querySelectorAll('.wfilter-btn').forEach(btn => {
+        btn.className = btn.dataset.wfilter === f
+          ? 'wfilter-btn px-3.5 py-2 rounded-xl text-xs font-heading font-semibold bg-su-primary text-white transition-colors'
+          : 'wfilter-btn px-3.5 py-2 rounded-xl text-xs font-heading font-semibold bg-su-soft text-slate-700 hover:bg-su-border transition-colors';
+      });
+      renderWeeklyList();
+    }
+
+    function renderWeeklyList() {
+      const container = document.getElementById('weekly-list');
+      const list = weeklyData.filter(item => {
+        if (wFilter === 'quiz' && item.type !== 'quiz') return false;
+        if (wFilter === 'noexam' && item.type !== 'noexam') return false;
+        if (wSearch) {
+          const q = wSearch.toLowerCase();
+          return item.topic.toLowerCase().includes(q) || item.ta.toLowerCase().includes(q) || item.la.toLowerCase().includes(q) || (`สัปดาห์ ${item.w}`).includes(q);
+        }
+        return true;
+      });
+
+      if (!list.length) {
+        container.innerHTML = `<div class="bg-white rounded-2xl p-8 text-center text-slate-500 border border-su-border">ไม่พบข้อมูลสัปดาห์ที่ค้นหา</div>`;
+        return;
+      }
+
+      container.innerHTML = list.map(item => {
+        const isDone = doneWeeks.includes(item.w);
+        const isNoExam = item.type === 'noexam';
+        const cardBg = isNoExam ? 'bg-slate-50 border-dashed border-slate-300' : isDone ? 'bg-su-soft/60 border-su-primary/40' : 'bg-white border-su-border';
+
+        const checkBtn = isNoExam
+          ? `<div class="w-11 h-11 rounded-2xl bg-slate-200 text-slate-600 flex flex-col items-center justify-center shrink-0 font-heading"><span class="text-[10px]">W</span><span class="font-bold leading-none">${item.w}</span></div>`
+          : `<button onclick="toggleWeek(${item.w})" class="w-11 h-11 rounded-2xl flex flex-col items-center justify-center shrink-0 font-heading transition-all ${isDone ? 'bg-su-primary text-white shadow-sm' : 'bg-su-soft text-su-primary border border-su-border hover:bg-su-primary hover:text-white'}" aria-label="เช็กสัปดาห์ที่ ${item.w}">
+              ${isDone ? '<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>' : `<span class="text-[10px]">W</span><span class="font-bold leading-none">${item.w}</span>`}
+            </button>`;
+
+        const tagHtml = item.tag
+          ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-heading font-bold ${isNoExam ? 'bg-slate-200 text-slate-700' : 'bg-su-amber text-white'}">${item.tag}</span>`
+          : '';
+
+        const cloHtml = !isNoExam
+          ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-heading font-semibold bg-su-soft text-su-primary border border-su-border">${item.clo}</span>`
+          : '';
+
+        return `
+          <div class="rounded-2xl p-4 sm:p-5 border shadow-sm transition-all ${cardBg}">
+            <div class="flex items-start gap-3.5">
+              ${checkBtn}
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-2 mb-1">
+                  <span class="text-xs font-heading font-bold text-slate-500">สัปดาห์ที่ ${item.w} • ${item.h} ชม.</span>
+                  ${cloHtml}
+                  ${tagHtml}
+                </div>
+                <h3 class="font-heading font-semibold text-slate-800 text-sm sm:text-base leading-snug ${isDone ? 'line-through text-slate-500' : ''}">${item.topic}</h3>
+                ${!isNoExam ? `
+                  <details class="mt-2.5 group">
+                    <summary class="text-xs font-heading font-semibold text-su-teal cursor-pointer select-none hover:underline list-none inline-flex items-center gap-1">
+                      <span>ดูรายละเอียดกิจกรรมการสอน (TA) และเรียนรู้ (LA)</span>
+                      <svg class="w-3.5 h-3.5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+                    </summary>
+                    <div class="mt-2 p-3 rounded-xl bg-white/90 border border-su-border text-xs text-slate-600 grid sm:grid-cols-2 gap-2">
+                      <div><strong class="text-su-dark">กิจกรรมการสอน (TA):</strong> ${item.ta}</div>
+                      <div><strong class="text-su-dark">กิจกรรมการเรียนรู้ (LA):</strong> ${item.la}</div>
+                    </div>
+                  </details>
+                ` : ''}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('weekly-search').addEventListener('input', e => {
+      wSearch = e.target.value.trim();
+      renderWeeklyList();
+    });
+
+    // ---------- 5. GRADE CALCULATOR (6 ITEMS) ----------
+    const gradeItems = [
+      { id: 'g1', name: '1. แบบทดสอบย่อยวัดความรู้ความเข้าใจระหว่างเรียน (ครั้งที่ 1–2)', clo: 'CLO1', max: 15, val: 12 },
+      { id: 'g2', name: '2. ใบงาน แบบฝึกหัด และบันทึกสะท้อนการเรียนรู้', clo: 'CLO1', max: 10, val: 8 },
+      { id: 'g3', name: '3. การฝึกปฏิบัติทักษะบุคลิกภาพ กิริยาท่าทาง และการพูดในที่สาธารณะรายบุคคล', clo: 'CLO1, CLO2', max: 25, val: 20 },
+      { id: 'g4', name: '4. การฝึกปฏิบัติการอภิปราย การให้เหตุผล การเจรจา และการชักชวนแบบกลุ่ม', clo: 'CLO1, CLO2', max: 15, val: 12 },
+      { id: 'g5', name: '5. การจัดทำรายงานการศึกษาค้นคว้าและวิเคราะห์ (รูปเล่ม 15% + นำเสนอ 10%)', clo: 'CLO1, CLO2', max: 25, val: 20 },
+      { id: 'g6', name: '6. การเข้าชั้นเรียน พฤติกรรม และมารยาทการมีส่วนร่วมในชั้นเรียน', clo: 'CLO1, CLO2', max: 10, val: 8 }
+    ];
+
+    function renderGradeCalc() {
+      const container = document.getElementById('grade-sliders');
+      container.innerHTML = gradeItems.map((item, i) => `
+        <div class="space-y-1.5">
+          <div class="flex justify-between items-start gap-2 text-xs sm:text-sm">
+            <label for="sl-${item.id}" class="font-medium text-slate-700 leading-snug">
+              ${item.name} <span class="text-[11px] font-heading text-su-primary bg-su-soft px-1.5 py-0.5 rounded ml-1">${item.clo}</span>
+            </label>
+            <div class="font-heading font-bold text-su-dark shrink-0">
+              <span id="val-${item.id}">${item.val}</span><span class="text-xs text-slate-400 font-normal"> / ${item.max}%</span>
+            </div>
+          </div>
+          <input id="sl-${item.id}" type="range" min="0" max="${item.max}" step="0.5" value="${item.val}" oninput="onSlideGrade(${i}, this.value)" class="w-full" />
+        </div>
+      `).join('');
+      updateGradeTotal();
+    }
+
+    function onSlideGrade(i, val) {
+      gradeItems[i].val = parseFloat(val);
+      document.getElementById(`val-${gradeItems[i].id}`).textContent = gradeItems[i].val;
+      updateGradeTotal();
+    }
+
+    function updateGradeTotal() {
+      const total = gradeItems.reduce((s, x) => s + x.val, 0);
+      document.getElementById('calc-total').textContent = Math.round(total * 10) / 10;
+      let g = 'F', bg = 'bg-rose-600';
+      if (total >= 80) { g = 'A'; bg = 'bg-su-primary'; }
+      else if (total >= 75) { g = 'B+'; bg = 'bg-su-teal'; }
+      else if (total >= 70) { g = 'B'; bg = 'bg-emerald-600'; }
+      else if (total >= 65) { g = 'C+'; bg = 'bg-sky-600'; }
+      else if (total >= 60) { g = 'C'; bg = 'bg-blue-600'; }
+      else if (total >= 55) { g = 'D+'; bg = 'bg-su-amber'; }
+      else if (total >= 50) { g = 'D'; bg = 'bg-orange-600'; }
+      document.getElementById('calc-grade').textContent = g;
+      document.getElementById('calc-badge').className = `w-14 h-14 rounded-2xl ${bg} text-white flex flex-col items-center justify-center shadow-md transition-colors`;
+    }
+
+    function resetGradeCalc() {
+      const def = [12, 8, 20, 12, 20, 8];
+      gradeItems.forEach((item, i) => item.val = def[i]);
+      renderGradeCalc();
+    }
+
+    // ---------- 6. SCORING RUBRICS (CLO1 & CLO2) ----------
+    const rubrics = {
+      clo1: [
+        { c: '1. ความถูกต้องของความรู้และหลักการด้านบุคลิกภาพและการสื่อสาร', weak: 'อธิบายผิด มีข้อผิดพลาดเกือบทั้งหมด', fair: 'อธิบายถูกบางส่วน ขาดรายละเอียดสำคัญ', good: 'อธิบายถูกต้องโดยรวม มีรายละเอียดส่วนใหญ่ครบถ้วน', exc: 'อธิบายถูกต้อง ครบถ้วน ละเอียด ชัดเจน' },
+        { c: '2. การเชื่อมโยงเหตุผล ทฤษฎี และบริบทงานส่งเสริมการเกษตร', weak: 'ไม่เชื่อมโยง หรือยกตัวอย่างไม่สอดคล้อง', fair: 'เชื่อมโยงได้บ้าง หรือยกตัวอย่างเหมาะสมบางส่วน', good: 'เชื่อมโยงเหตุผลกับทฤษฎีและกรณีตัวอย่างได้ถูกต้อง', exc: 'เชื่อมโยงหลักการ ทฤษฎี และบริบทชุมชนได้อย่างลึกซึ้ง มีการวิเคราะห์ชัดเจน' },
+        { c: '3. การประยุกต์ใช้บุคลิกภาพ กิริยาท่าทาง และมารยาททางสังคม', weak: 'กิริยาท่าทาง การแต่งกาย และมารยาทไม่เหมาะสม', fair: 'ปฏิบัติได้เหมาะสมบางส่วน ขาดความสม่ำเสมอ', good: 'ปฏิบัติได้เหมาะสม สุภาพ เป็นธรรมชาติโดยรวม', exc: 'บุคลิกภาพสง่างาม กิริยาท่าทาง การแต่งกาย และมารยาทเหมาะสมดีเยี่ยม' },
+        { c: '4. การใช้ภาษาพูด ภาษากาย และการแก้ไขปัญหาเฉพาะหน้า', weak: 'ใช้ภาษาและภาษากายไม่เหมาะสม ไม่สามารถแก้ปัญหาเฉพาะหน้าได้', fair: 'ใช้ภาษาสื่อสารได้บ้าง แต่ยังประหม่าหรือแก้ไขเฉพาะหน้าได้จำกัด', good: 'ใช้ภาษาถูกต้อง ภาษากายสอดคล้อง แก้ไขสถานการณ์ได้ดี', exc: 'ใช้ภาษาและภาษากายอย่างมั่นใจ น่าเชื่อถือ และแก้ไขปัญหาเฉพาะหน้าได้อย่างคล่องแคล่ว' }
+      ],
+      clo2: [
+        { c: '1. ความสมบูรณ์และการจัดโครงสร้างรายงานการศึกษาค้นคว้า', weak: 'ไม่มีโครงสร้างรายงาน เนื้อหาไม่ครบถ้วน และขาดความถูกต้อง', fair: 'มีโครงสร้างรายงาน แต่ขาดลำดับขั้น หรือรายละเอียดสำคัญบางส่วน', good: 'รายงานมีโครงสร้างชัดเจน เนื้อหาถูกต้อง และอ้างอิงเหมาะสม', exc: 'รายงานครบถ้วน ลำดับขั้นดีเยี่ยม วิเคราะห์ชัดเจน และอ้างอิงถูกต้องตามหลักวิชาการ' },
+        { c: '2. การวางแผนการนำเสนอและการใช้สื่อเทคโนโลยี', weak: 'ไม่วางแผนหรือใช้สื่อเทคโนโลยีไม่เหมาะสมกับเนื้อหา', fair: 'มีการวางแผนบางส่วน ใช้สื่อเทคโนโลยีได้ในระดับพื้นฐาน', good: 'วางแผนชัดเจน ใช้สื่อเทคโนโลยีเหมาะสมและเข้าใจง่าย', exc: 'วางแผนอย่างเป็นระบบ สื่อเทคโนโลยีทันสมัย น่าสนใจ และส่งเสริมการถ่ายทอดความรู้ได้ดีเยี่ยม' },
+        { c: '3. ทักษะการนำเสนอ การให้เหตุผล การอภิปราย และปฏิสัมพันธ์กับผู้ฟัง', weak: 'นำเสนอไม่เข้าใจ ขาดเหตุผลและไม่มีปฏิสัมพันธ์กับผู้ฟัง', fair: 'นำเสนอเข้าใจบางส่วน ให้เหตุผลและมีปฏิสัมพันธ์บ้าง', good: 'นำเสนอเข้าใจง่าย ให้เหตุผลชัดเจน และมีปฏิสัมพันธ์ดี', exc: 'นำเสนอชัดเจน น่าเชื่อถือ โน้มน้าวด้วยเหตุผลได้ดี มีปฏิสัมพันธ์กับผู้ฟังดีเยี่ยม' },
+        { c: '4. การบริหารเวลาและการทำงานร่วมกันในบทบาทผู้นำและผู้ตาม', weak: 'ใช้เวลาไม่เหมาะสม ขาดความร่วมมือในกลุ่ม', fair: 'บริหารเวลาได้บางส่วน มีส่วนร่วมในกลุ่มในระดับพื้นฐาน', good: 'บริหารเวลาเหมาะสม และทำงานร่วมกันตามบทบาทได้ดี', exc: 'บริหารเวลานำเสนอครบถ้วนแม่นยำ และแสดงบทบาทผู้นำและผู้ตามได้อย่างสร้างสรรค์' }
+      ]
+    };
+
+    function switchRubric(key) {
+      const b1 = document.getElementById('rubric-btn-clo1');
+      const b2 = document.getElementById('rubric-btn-clo2');
+      if (key === 'clo1') {
+        b1.className = 'px-4 py-1.5 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all';
+        b2.className = 'px-4 py-1.5 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all';
+      } else {
+        b2.className = 'px-4 py-1.5 rounded-lg text-xs font-heading font-semibold bg-su-primary text-white shadow-sm transition-all';
+        b1.className = 'px-4 py-1.5 rounded-lg text-xs font-heading font-semibold text-slate-600 hover:text-su-primary transition-all';
+      }
+
+      const container = document.getElementById('rubric-content');
+      container.innerHTML = rubrics[key].map(row => `
+        <div class="rounded-2xl border border-su-border overflow-hidden">
+          <div class="bg-su-soft px-4 py-3 font-heading font-bold text-su-dark text-sm">${row.c}</div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-100 text-xs sm:text-sm">
+            <div class="p-3.5 bg-rose-50/40"><div class="font-heading font-bold text-rose-700 mb-1">อ่อน (0–4.9)</div><p class="text-slate-600">${row.weak}</p></div>
+            <div class="p-3.5 bg-amber-50/50"><div class="font-heading font-bold text-amber-800 mb-1">พอใช้ [ผ่านขั้นต่ำ] (5.0–6.9)</div><p class="text-slate-700">${row.fair}</p></div>
+            <div class="p-3.5 bg-emerald-50/40"><div class="font-heading font-bold text-su-teal mb-1">ดี (7.0–8.4)</div><p class="text-slate-700">${row.good}</p></div>
+            <div class="p-3.5 bg-su-soft/60"><div class="font-heading font-bold text-su-primary mb-1">ดีมาก (8.5–10)</div><p class="text-slate-800">${row.exc}</p></div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // ---------- 7. IMPROMPTU SPEAKING LAB (15 TOPICS & TIMER) ----------
+    const topics15 = [
+      'แนะนำนวัตกรรมเกษตรปลอดภัยให้เกษตรกรรุ่นใหม่สนใจภายใน 2 นาที',
+      'การแก้ไขปัญหาเฉพาะหน้าเมื่อไมโครโฟนดับระหว่างการอบรมชาวบ้านในชุมชน',
+      'โน้มน้าวเกษตรกรในชุมชนให้ลดการเผาในพื้นที่เกษตรอย่างสร้างสรรค์',
+      'อธิบายประโยชน์ของการทำบัญชีครัวเรือนเกษตรให้ผู้สูงอายุเข้าใจง่าย',
+      'กล่าวเปิดงานวันถ่ายทอดเทคโนโลยีการเกษตร (Field Day) ต่อหน้าผู้นำชุมชน',
+      'ชี้แจงเมื่อเกิดความเข้าใจคลาดเคลื่อนเรื่องการใช้สารชีวภัณฑ์ในกลุ่มเกษตรกร',
+      'นำเสนอจุดเด่นของสินค้าเกษตรอัตลักษณ์จังหวัดเพชรบุรีเพื่อดึงดูดผู้ซื้อ',
+      'รับมือกับคำถามที่ท้าทายจากชาวบ้านที่ไม่เชื่อมั่นในเทคโนโลยีการเกษตรสมัยใหม่',
+      'พูดสร้างแรงบันดาลใจให้เยาวชนเห็นคุณค่าของอาชีพเกษตรกรรุ่นใหม่',
+      'สรุปผลการประชุมกลุ่มวิสาหกิจชุมชนให้กระชับ ชัดเจน และสร้างพลังความร่วมมือ',
+      'แนะนำตนเองในฐานะนักส่งเสริมการเกษตรฝึกหัดต่อหน้าผู้ใหญ่บ้านและชาวบ้านครั้งแรก',
+      'อธิบายแนวทางการปรับตัวของเกษตรกรต่อสภาพภูมิอากาศที่เปลี่ยนแปลงอย่างเข้าใจง่าย',
+      'บุคลิกภาพที่ดีมีผลต่อความน่าเชื่อถือของนักส่งเสริมการเกษตรอย่างไร',
+      'เทคนิคการเอาชนะความประหม่าเมื่อต้องพูดต่อหน้าคนจำนวนมากในชีวิตนักศึกษา',
+      'มารยาทการสื่อสารและการทำงานเป็นทีมที่ทำให้เพื่อนร่วมงานประทับใจ'
+    ];
+    let lastTopicIdx = -1;
+
+    function randomTopic() {
+      let idx;
+      do { idx = Math.floor(Math.random() * topics15.length); } while (idx === lastTopicIdx);
+      lastTopicIdx = idx;
+      const el = document.getElementById('practice-topic');
+      el.classList.add('opacity-0');
+      setTimeout(() => {
+        el.textContent = `“${topics15[idx]}”`;
+        document.getElementById('topic-counter').textContent = `โจทย์ข้อที่ ${idx + 1} / 15`;
+        el.classList.remove('opacity-0');
+      }, 150);
+    }
+
+    let tTotal = 120, tRem = 120, tInt = null;
+    function fmtTime(s) {
+      return `${Math.floor(s / 60).toString().padStart(2, '0')}:${(s % 60).toString().padStart(2, '0')}`;
+    }
+    function renderTimer() {
+      document.getElementById('timer-text').textContent = fmtTime(tRem);
+      const pct = tTotal > 0 ? (tRem / tTotal) * 100 : 0;
+      const bar = document.getElementById('timer-bar');
+      bar.style.width = `${pct}%`;
+      bar.className = tRem <= 10 && tRem > 0 ? 'h-full bg-rose-600 rounded-full transition-all duration-500' : 'h-full bg-su-primary rounded-full transition-all duration-500';
+    }
+    function setTimer(sec) {
+      stopTimer();
+      tTotal = sec; tRem = sec;
+      document.getElementById('timer-label').textContent = 'พร้อมเริ่มจับเวลา';
+      document.querySelectorAll('.timer-btn').forEach(b => {
+        b.className = parseInt(b.dataset.sec) === sec
+          ? 'timer-btn px-3 py-2 rounded-xl text-xs font-heading font-semibold bg-su-primary text-white transition-colors'
+          : 'timer-btn px-3 py-2 rounded-xl text-xs font-heading font-semibold bg-su-soft text-su-primary hover:bg-su-primary hover:text-white transition-colors';
+      });
+      renderTimer();
+    }
+    function toggleTimer() {
+      if (tInt) {
+        stopTimer();
+        document.getElementById('timer-label').textContent = 'หยุดชั่วคราว';
+      } else {
+        if (tRem <= 0) tRem = tTotal;
+        document.getElementById('timer-toggle-btn').textContent = 'หยุดชั่วคราว';
+        document.getElementById('timer-label').textContent = 'กำลังจับเวลา...';
+        tInt = setInterval(() => {
+          tRem--;
+          renderTimer();
+          if (tRem <= 0) {
+            stopTimer();
+            document.getElementById('timer-label').textContent = 'หมดเวลาแล้ว!';
+          }
+        }, 1000);
+      }
+    }
+    function stopTimer() {
+      if (tInt) { clearInterval(tInt); tInt = null; }
+      document.getElementById('timer-toggle-btn').textContent = 'เริ่ม';
+    }
+    function resetTimer() {
+      stopTimer();
+      tRem = tTotal;
+      document.getElementById('timer-label').textContent = 'พร้อมเริ่มจับเวลา';
+      renderTimer();
+    }
+    function clearChecklist() {
+      document.querySelectorAll('.speak-check').forEach(c => c.checked = false);
+    }
+
+    // ---------- INITIALIZE ----------
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        const savedSize = localStorage.getItem('su_713221_fontsize');
+        if (savedSize === 'large') setFontSize('large');
+      } catch (e) {}
+      switchTab('overview');
+      updateWeeklyProgress();
+      renderWeeklyList();
+      renderGradeCalc();
+      switchRubric('clo1');
+      renderTimer();
+    });
+  </script>
+</body>
+</html>
