@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>บทที่ 2 ความหมาย ความสำคัญ และทฤษฎีเกี่ยวกับบุคลิกภาพ | รายวิชา 713221-167</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1b4d3e;
+      --primary-light: #2b6b57;
+      --primary-soft: #eaf4f0;
+      --accent: #c59638;
+      --accent-soft: #fdf7eb;
+      --bg: #f3f6f4;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #52635d;
+      --border: #d5e2dc;
+      --danger: #b91c1c;
+      --success: #15803d;
+      --radius: 14px;
+      --shadow: 0 6px 20px rgba(27, 77, 62, 0.07);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      padding: 0 0 60px 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Sarabun", "TH SarabunPSK", "TH Sarabun New", sans-serif;
+      font-size: 16.5px;
+      line-height: 1.78;
+    }
+
+    /* แถบนำทางด้านบน */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+    }
+    .topbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .nav-pill {
+      text-decoration: none;
+      color: var(--primary);
+      background: var(--primary-soft);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      transition: all 0.2s;
+    }
+    .nav-pill:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-print {
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--primary);
+      background: #ffffff;
+      color: var(--primary);
+      cursor: pointer;
+    }
+    .btn-print:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* คอนเทนเนอร์หลัก */
+    .container {
+      max-width: 980px;
+      margin: 22px auto 0 auto;
+      padding: 0 16px;
+    }
+
+    /* ส่วนหัวแบบ Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #153e32 0%, #1b4d3e 55%, #2a6a56 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 28px rgba(27, 77, 62, 0.18);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(197, 150, 56, 0.25);
+      border: 1px solid rgba(255, 224, 150, 0.55);
+      color: #ffefc7;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      margin: 0 0 10px 0;
+      font-size: 26px;
+      line-height: 1.38;
+      font-weight: 700;
+    }
+    .hero-sub {
+      margin: 0 0 14px 0;
+      font-size: 15.5px;
+      color: #dcebe5;
+    }
+    .hero-meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 14px;
+      color: #e6f2ed;
+    }
+
+    /* การ์ดแต่ละหัวข้อ */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 26px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    h2.sec-title {
+      margin: 0 0 14px 0;
+      font-size: 21px;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--primary-soft);
+    }
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 38px;
+      height: 32px;
+      padding: 0 8px;
+      background: var(--primary);
+      color: #ffffff;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    h3.sub-title {
+      margin: 22px 0 10px 0;
+      font-size: 18px;
+      color: #153e32;
+      border-left: 4px solid var(--accent);
+      padding-left: 10px;
+    }
+
+    p { margin: 0 0 10px 0; }
+    p.indent { text-indent: 1.1cm; }
+
+    /* กรอบภาพประกอบ SVG */
+    .visual-box {
+      background: #f9fbfa;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 16px 0 18px 0;
+      text-align: center;
+    }
+    .visual-box svg {
+      width: 100%;
+      max-width: 820px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .visual-cap {
+      margin: 10px 0 0 0;
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* กล่องตัวอย่างและกล่องไฮไลต์ */
+    .story-box {
+      background: var(--accent-soft);
+      border: 1px solid #ead4a3;
+      border-left: 5px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0 16px 0;
+    }
+    .story-title {
+      font-weight: 700;
+      color: #7a5713;
+      margin-bottom: 6px;
+      font-size: 16px;
+    }
+
+    .tip-box {
+      background: var(--primary-soft);
+      border: 1px solid #bfd9ce;
+      border-left: 5px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0 16px 0;
+      font-size: 15.5px;
+    }
+
+    /* การ์ด 4 ข้อสำคัญ */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 12px;
+      margin: 12px 0 16px 0;
+    }
+    .mini-card {
+      background: #fafcfb;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+    }
+    .mini-card strong {
+      color: var(--primary);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* ตารางมาตรฐานอ่านง่าย */
+    .tbl-cap {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--primary);
+      margin: 14px 0 6px 0;
+    }
+    .tbl-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-bottom: 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    table.styled-tbl {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      background: #ffffff;
+    }
+    table.styled-tbl th, table.styled-tbl td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid #e6efeb;
+      vertical-align: top;
+      text-align: left;
+    }
+    table.styled-tbl th:last-child, table.styled-tbl td:last-child { border-right: none; }
+    table.styled-tbl tr:last-child td { border-bottom: none; }
+    table.styled-tbl th {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+      text-align: center;
+      vertical-align: middle;
+    }
+    table.styled-tbl td.center { text-align: center; vertical-align: middle; }
+    table.styled-tbl tr.highlight-row td { background: #eef7f3; }
+
+    /* กรอบข้อมูลนักศึกษา + ปุ่มเช็กสถานะ */
+    .student-box {
+      background: linear-gradient(180deg, #edf6f2 0%, #f8fbf9 100%);
+      border: 2px solid var(--primary);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 22px;
+    }
+    .student-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .field-group label {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .text-input, .write-box {
+      width: 100%;
+      font-family: inherit;
+      font-size: 15.5px;
+      padding: 9px 12px;
+      border: 1.5px solid #bdd0c8;
+      border-radius: 8px;
+      background: #ffffff;
+      color: var(--text);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .text-input:focus, .write-box:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(27, 77, 62, 0.14);
+    }
+    .write-box {
+      min-height: 76px;
+      resize: vertical;
+      line-height: 1.68;
+    }
+    .write-box.tall { min-height: 105px; }
+
+    .status-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn-secondary {
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1.5px solid var(--primary);
+      background: #ffffff;
+      color: var(--primary);
+      cursor: pointer;
+    }
+    .btn-secondary:hover { background: var(--primary-soft); }
+    .status-msg {
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+
+    /* แถบกราฟคะแนน Big Five */
+    .bf-radio {
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+      accent-color: var(--primary);
+    }
+    .bf-bars {
+      background: #f8fbf9;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 14px 0 18px 0;
+    }
+    .bf-bar-item {
+      margin-bottom: 10px;
+    }
+    .bf-bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14.5px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .bf-track {
+      height: 12px;
+      background: #dce7e2;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bf-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #2b6b57, #1b4d3e);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+    .bf-fill.n-bar { background: linear-gradient(90deg, #d99b38, #b7791f); }
+
+    /* ข้อสอบปรนัยและอัตนัย */
+    .q-card {
+      background: #fafcfb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+    }
+    .q-stem {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #123329;
+    }
+    .q-options {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 7px;
+    }
+    .q-options label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 12px;
+      border: 1px solid #dbe6e1;
+      border-radius: 8px;
+      background: #ffffff;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .q-options label:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .q-options input[type="radio"] {
+      margin-top: 5px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    /* กล่องส่งใบงานและแสดงผลคะแนน */
+    .submit-panel {
+      background: linear-gradient(135deg, #1b4d3e 0%, #143b2f 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      margin-top: 24px;
+    }
+    .submit-panel h3 {
+      margin: 0 0 8px 0;
+      font-size: 20px;
+    }
+    .submit-progress {
+      font-size: 14.5px;
+      color: #d6ebe2;
+      margin-bottom: 16px;
+    }
+    .btn-submit {
+      font-family: inherit;
+      font-size: 17px;
+      font-weight: 700;
+      padding: 13px 32px;
+      border-radius: 999px;
+      border: none;
+      background: var(--accent);
+      color: #1b241f;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+      transition: transform 0.15s, background 0.2s;
+    }
+    .btn-submit:hover {
+      background: #d8a745;
+      transform: translateY(-1px);
+    }
+    .btn-submit:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .result-banner {
+      display: none;
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 12px;
+      text-align: left;
+      font-size: 15.5px;
+      line-height: 1.7;
+    }
+    .result-banner.success {
+      display: block;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1.5px solid #34d399;
+    }
+    .result-banner.error {
+      display: block;
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1.5px solid #f87171;
+    }
+
+    /* อ้างอิงและส่วนท้าย */
+    .ref-list {
+      margin: 8px 0 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .ref-list li {
+      padding-left: 1.1cm;
+      text-indent: -1.1cm;
+      font-size: 14px;
+      margin-bottom: 6px;
+      color: #334155;
+    }
+    .doc-foot {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 680px) {
+      .hero { padding: 22px 18px; }
+      .hero h1 { font-size: 21px; }
+      .card { padding: 18px 14px; }
+      table.styled-tbl { min-width: 520px; }
+    }
+
+    @media print {
+      body { background: #ffffff; padding: 0; font-size: 11pt; }
+      .topbar, .submit-panel, .status-row, .no-print { display: none !important; }
+      .container { max-width: 100%; margin: 0; padding: 0; }
+      .card, .hero, .student-box { box-shadow: none; break-inside: avoid; }
+      .hero { background: #1b4d3e !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      table.styled-tbl { min-width: 0; font-size: 10pt; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- แถบนำทาง -->
+  <nav class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="nav-links">
+        <a class="nav-pill" href="#overview">ภาพรวม</a>
+        <a class="nav-pill" href="#sec21">2.1 ความหมาย</a>
+        <a class="nav-pill" href="#sec22">2.2 ปัจจัย 4 ด้าน</a>
+        <a class="nav-pill" href="#sec23">2.3 ทฤษฎี 4 แนวคิด</a>
+        <a class="nav-pill" href="#sec24">2.4 โจฮารี &amp; Gibbs</a>
+        <a class="nav-pill" href="#workshop">ใบกิจกรรม 2.1–2.3</a>
+        <a class="nav-pill" href="#posttest">แบบทดสอบ &amp; ส่งงาน</a>
+      </div>
+      <button type="button" class="btn-print" onclick="window.print()">พิมพ์ / PDF</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- ส่วนหัว -->
+    <header class="hero">
+      <span class="hero-badge">รายวิชา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ</span>
+      <h1>บทที่ 2 (สัปดาห์ที่ 2) ความหมาย ความสำคัญ และทฤษฎีเกี่ยวกับบุคลิกภาพ</h1>
+      <p class="hero-sub">หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาส่งเสริมการเกษตร คณะสัตวศาสตร์และเทคโนโลยีการเกษตร มหาวิทยาลัยศิลปากร วิทยาเขตสารสนเทศเพชรบุรี</p>
+      <div class="hero-meta-grid">
+        <span>หน่วยกิต 3 (2-3-4)</span>
+        <span>ผู้สอน อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์</span>
+        <span>วันพุธที่ 9 ธันวาคม 2569 เวลา 13.00–17.30 น. ห้องเรียน 2205 อาคารเรียนรวม 2</span>
+      </div>
+    </header>
+
+    <!-- ภาพรวม มคอ.3 -->
+    <section class="card" id="overview">
+      <h2 class="sec-title"><span class="sec-num">มคอ.3</span> ภาพรวมการเรียนรู้ประจำสัปดาห์ที่ 2</h2>
+      <div class="tbl-wrap">
+        <table class="styled-tbl">
+          <tbody>
+            <tr>
+              <th style="width: 24%; text-align: left;">ผลลัพธ์การเรียนรู้ (CLO1)</th>
+              <td>อธิบายและประยุกต์ใช้บุคลิกภาพ ทักษะการพูด และมารยาททางสังคมที่เหมาะสมสำหรับงานส่งเสริมการเกษตรและการทำงานกับชุมชน</td>
+            </tr>
+            <tr>
+              <th style="text-align: left;">เป้าหมายเมื่อจบคาบนี้</th>
+              <td>
+                1. อธิบายความหมาย ความสำคัญ และปัจจัย 4 ประการที่ส่งผลต่อบุคลิกภาพได้<br>
+                2. เปรียบเทียบทฤษฎีบุคลิกภาพ 4 แนวคิดหลัก และยกตัวอย่างการนำไปใช้ในงานส่งเสริมการเกษตรได้<br>
+                3. วิเคราะห์จุดแข็งและจุดบอดของตนเองผ่านแบบสำรวจ Big Five และหน้าต่างโจฮารีได้<br>
+                4. เขียนบันทึกสะท้อนความคิดตามวงจร 6 ขั้นตอนของ Gibbs พร้อมวางแผนพัฒนาตนเองได้
+              </td>
+            </tr>
+            <tr>
+              <th style="text-align: left;">รูปแบบการเรียน (5 ชม.)</th>
+              <td>บรรยายเชิงโต้ตอบ 2 ชั่วโมง (13.00–14.45 น. — TA1/LA1) และฝึกปฏิบัติสะท้อนคิด 3 ชั่วโมง (14.50–17.30 น. — TA21/LA21)</td>
+            </tr>
+            <tr>
+              <th style="text-align: left;">การวัดและประเมินผล</th>
+              <td>ใบกิจกรรมที่ 2.1–2.2 บันทึกสะท้อนความคิดใบกิจกรรมที่ 2.3 (ประเมินด้วยรูบิค เป็นส่วนหนึ่งของคะแนนใบงานร้อยละ 10) การมีส่วนร่วมในชั้นเรียน และแบบทดสอบหลังเรียน 18 คะแนน</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="indent">ในสัปดาห์ที่ 1 นักศึกษาได้ฝึกพูดแนะนำตนเอง 60 วินาทีและสำรวจระดับความประหม่าเบื้องต้นไปแล้ว สำหรับสัปดาห์ที่ 2 นี้เราจะมาทำความเข้าใจ “เบื้องหลังบุคลิกภาพ” ว่าเหตุใดคนเราจึงคิดและสื่อสารต่างกัน เพื่อให้นักศึกษาเห็นภาพจุดแข็งของตนเองและสามารถพัฒนาบุคลิกภาพให้เหมาะกับการทำงานร่วมกับเกษตรกรและชุมชนได้อย่างเป็นระบบ (ปราณี สุรสิทธิ์, 2556; Feist et al., 2018)</p>
+    </section>
+
+    <!-- 2.1 -->
+    <section class="card" id="sec21">
+      <h2 class="sec-title"><span class="sec-num">2.1</span> ความหมายและความสำคัญของบุคลิกภาพต่องานส่งเสริมการเกษตร</h2>
+      <p class="indent">คำว่า “บุคลิกภาพ” (Personality) มีรากศัพท์มาจากภาษาละตินว่า <em>Persona</em> ซึ่งเดิมหมายถึง “หน้ากาก” ที่นักแสดงละครโรมันสวมใส่เพื่อให้ผู้ชมมองออกทันทีว่าตัวละครนั้นมีนิสัยและบทบาทอย่างไร ต่อมาทางจิตวิทยาได้ขยายความหมายให้ลึกซึ้งกว่าภายนอก โดย Allport (1961) อธิบายว่าบุคลิกภาพคือ <strong>การจัดระเบียบเชิงพลวัต (Dynamic Organization)</strong> ของระบบจิตและกายภายในตัวบุคคลที่เป็นตัวกำหนดแบบแผนความคิดและพฤติกรรมเฉพาะตัว คำว่า “เชิงพลวัต” มีความหมายสำคัญมากสำหรับนักศึกษา นั่นคือ <strong>บุคลิกภาพไม่ใช่สิ่งที่หยุดนิ่งตายตัว แต่สามารถเรียนรู้และปรับปรุงให้ดีขึ้นได้ตลอดชีวิต</strong> ขณะที่ ปราณี สุรสิทธิ์ (2556) สรุปในมุมการสื่อสารว่าบุคลิกภาพคือภาพรวมทั้งหมดของบุคคล ทั้งรูปลักษณ์ กิริยาท่าทาง น้ำเสียง อารมณ์ สติปัญญา และคุณธรรมที่ปรากฏต่อผู้อื่น</p>
+
+      <!-- ภาพประกอบที่ 1: เปรียบเทียบสถานการณ์ในศาลาหมู่บ้าน -->
+      <div class="visual-box">
+        <svg viewBox="0 0 820 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ภาพเปรียบเทียบบุคลิกภาพนักส่งเสริมการเกษตรในศาลาหมู่บ้าน">
+          <rect x="8" y="8" width="388" height="234" rx="14" fill="#fff5f5" stroke="#e5b4b4" stroke-width="2"/>
+          <rect x="424" y="8" width="388" height="234" rx="14" fill="#eef8f3" stroke="#9ecbb7" stroke-width="2"/>
+          <!-- ฝั่งซ้าย -->
+          <rect x="24" y="22" width="140" height="28" rx="14" fill="#c53030"/>
+          <text x="94" y="41" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">แบบที่ 1 ปิดกั้นผู้ฟัง</text>
+          <circle cx="95" cy="108" r="24" fill="#fbd38d" stroke="#744210" stroke-width="2"/>
+          <path d="M84 102 L91 105 M106 102 L99 105" stroke="#744210" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M86 118 Q95 112 104 118" fill="none" stroke="#744210" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M62 178 C62 145 128 145 128 178 Z" fill="#9b2c2c"/>
+          <path d="M72 158 L118 166 M118 158 L72 166" stroke="#fbd38d" stroke-width="6" stroke-linecap="round"/>
+          <text x="155" y="92" fill="#742a2a" font-size="15" font-weight="700">ความรู้แม่น แต่สื่อสารแข็งกระด้าง</text>
+          <text x="155" y="118" fill="#4a5568" font-size="13.5">• ยืนกอดอก สีหน้าตึงเครียด</text>
+          <text x="155" y="140" fill="#4a5568" font-size="13.5">• พูดเร็ว ใช้ศัพท์เทคนิคล้วน</text>
+          <text x="155" y="162" fill="#4a5568" font-size="13.5">• หงุดหงิดเมื่อเกษตรกรถามซ้ำ</text>
+          <rect x="24" y="196" width="356" height="32" rx="8" fill="#fed7d7"/>
+          <text x="202" y="217" text-anchor="middle" fill="#9b2c2c" font-size="13.5" font-weight="700">ผลลัพธ์ ชาวบ้านไม่กล้าถามและไม่ทดลองทำตาม</text>
+
+          <!-- ฝั่งขวา -->
+          <rect x="440" y="22" width="168" height="28" rx="14" fill="#1b4d3e"/>
+          <text x="524" y="41" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">แบบที่ 2 สร้างความไว้วางใจ</text>
+          <circle cx="511" cy="108" r="24" fill="#fbd38d" stroke="#744210" stroke-width="2"/>
+          <circle cx="503" cy="103" r="2.5" fill="#1b4d3e"/>
+          <circle cx="519" cy="103" r="2.5" fill="#1b4d3e"/>
+          <path d="M501 114 Q511 124 521 114" fill="none" stroke="#1b4d3e" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M478 178 C478 145 544 145 544 178 Z" fill="#1b4d3e"/>
+          <path d="M538 156 L558 142" stroke="#fbd38d" stroke-width="6" stroke-linecap="round"/>
+          <text x="572" y="92" fill="#1b4d3e" font-size="15" font-weight="700">ความรู้ดี ควบคู่บุคลิกภาพเปิดกว้าง</text>
+          <text x="572" y="118" fill="#2d3748" font-size="13.5">• แต่งกายสุภาพ ยิ้มแย้มเป็นมิตร</text>
+          <text x="572" y="140" fill="#2d3748" font-size="13.5">• ตั้งใจรับฟังปัญหาของชุมชน</text>
+          <text x="572" y="162" fill="#2d3748" font-size="13.5">• อธิบายปุ๋ยหมักด้วยภาษาเข้าใจง่าย</text>
+          <rect x="440" y="196" width="356" height="32" rx="8" fill="#c6f6d5"/>
+          <text x="618" y="217" text-anchor="middle" fill="#1b4d3e" font-size="13.5" font-weight="700">ผลลัพธ์ เกษตรกรศรัทธาและพร้อมร่วมมือจริง</text>
+        </svg>
+        <p class="visual-cap">ภาพที่ 2.1 บุคลิกภาพคือ “สะพานสร้างความไว้วางใจ” ที่เปลี่ยนความรู้วิชาการให้เกิดการยอมรับจริงในศาลาหมู่บ้าน</p>
+      </div>
+
+      <div class="story-box">
+        <div class="story-title">ลองนึกภาพตาม สถานการณ์ในศาลาหมู่บ้าน</div>
+        สมมติมีนักวิชาการเกษตร 2 คนลงไปแนะนำวิธีการทำปุ๋ยหมักชีวภาพ ทั้งคู่เรียนจบเกียรตินิยมและรู้หลักวิชาการแม่นยำเท่ากัน คนแรกยืนกอดอก สีหน้าตึง พูดเร็ว ใช้ศัพท์เทคนิคล้วน และทำเสียงหงุดหงิดเมื่อชาวบ้านถามซ้ำ ส่วนคนที่สองแต่งกายสุภาพทะมัดทะแมง ยิ้มแย้ม รับฟังปัญหาของเกษตรกรอย่างตั้งใจ และอธิบายด้วยภาษาเข้าใจง่าย นักศึกษาคงนึกภาพออกทันทีว่าชาวบ้านจะอยากทดลองทำตามใครมากกว่ากัน
+      </div>
+
+      <p><strong>ความสำคัญ 4 ประการของบุคลิกภาพสำหรับนักศึกษาส่งเสริมการเกษตร</strong></p>
+      <div class="grid-2">
+        <div class="mini-card"><strong>1. สร้างศรัทธาและความน่าเชื่อถือในชุมชน</strong>เกษตรกรมักเปิดใจรับฟังและทดลองนำนวัตกรรมไปใช้เมื่อเชื่อมั่นในความสุภาพ จริงใจ และน่าเชื่อถือของผู้ถ่ายทอดความรู้</div>
+        <div class="mini-card"><strong>2. ช่วยให้การสื่อสารและโน้มน้าวใจได้ผลจริง</strong>เมื่อคำพูด น้ำเสียง สีหน้า และท่าทางสอดคล้องกัน ผู้ฟังจะเข้าใจง่าย จดจำได้นาน และเกิดทัศนคติที่ดีต่อเรื่องที่นำเสนอ</div>
+        <div class="mini-card"><strong>3. เสริมสร้างการทำงานเป็นทีม (PLO13)</strong>ความเข้าใจความแตกต่างด้านบุคลิกภาพช่วยให้รับฟังผู้อื่นอย่างเคารพ ลดความขัดแย้ง และทำหน้าที่ได้ทั้งผู้นำและผู้ตามที่ดี</div>
+        <div class="mini-card"><strong>4. เพิ่มความพร้อมในการสมัครงานและอาชีพ</strong>หน่วยงานภาครัฐและเอกชนด้านการเกษตรประเมินบุคลิกภาพ วุฒิภาวะทางอารมณ์ และทักษะการสื่อสารควบคู่กับความรู้วิชาการเสมอ</div>
+      </div>
+    </section>
+
+    <!-- 2.2 -->
+    <section class="card" id="sec22">
+      <h2 class="sec-title"><span class="sec-num">2.2</span> ปัจจัย 4 ประการที่หล่อหลอมบุคลิกภาพของเรา</h2>
+      <p class="indent">บุคลิกภาพของคนเราไม่ได้เกิดจากพันธุกรรมหรือดวงชะตาเพียงอย่างเดียว แต่เกิดจากปฏิสัมพันธ์ร่วมกันระหว่างปัจจัยทางชีวภาพกับสิ่งแวดล้อมตลอดช่วงชีวิต (ปราณี สุรสิทธิ์, 2556; Feist et al., 2018)</p>
+
+      <!-- ภาพประกอบที่ 2: 4 ปัจจัยหล่อหลอมบุคลิกภาพ -->
+      <div class="visual-box">
+        <svg viewBox="0 0 820 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="แผนภาพปัจจัย 4 ประการที่หล่อหลอมบุคลิกภาพ">
+          <rect x="10" y="18" width="185" height="154" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+          <text x="102" y="48" text-anchor="middle" fill="#334155" font-size="14.5" font-weight="700">1. พันธุกรรมและชีวภาพ</text>
+          <text x="102" y="76" text-anchor="middle" fill="#475569" font-size="12.5">รูปร่าง พื้นฐานอารมณ์</text>
+          <text x="102" y="96" text-anchor="middle" fill="#475569" font-size="12.5">และระบบประสาท</text>
+          <rect x="26" y="128" width="153" height="28" rx="6" fill="#e2e8f0"/>
+          <text x="102" y="147" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">ต้นทุนเริ่มต้น (เปลี่ยนยาก)</text>
+
+          <rect x="215" y="18" width="185" height="154" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+          <text x="307" y="48" text-anchor="middle" fill="#334155" font-size="14.5" font-weight="700">2. ครอบครัวและการเลี้ยงดู</text>
+          <text x="307" y="76" text-anchor="middle" fill="#475569" font-size="12.5">ความอบอุ่น การอบรม</text>
+          <text x="307" y="96" text-anchor="middle" fill="#475569" font-size="12.5">และแบบอย่างวัยเด็ก</text>
+          <rect x="231" y="128" width="153" height="28" rx="6" fill="#e2e8f0"/>
+          <text x="307" y="147" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">รากฐาน (ต่อยอดได้)</text>
+
+          <rect x="420" y="18" width="185" height="154" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+          <text x="512" y="48" text-anchor="middle" fill="#334155" font-size="14.5" font-weight="700">3. วัฒนธรรมและสังคม</text>
+          <text x="512" y="76" text-anchor="middle" fill="#475569" font-size="12.5">มารยาทไทย ค่านิยม</text>
+          <text x="512" y="96" text-anchor="middle" fill="#475569" font-size="12.5">กลุ่มเพื่อน และชุมชน</text>
+          <rect x="436" y="128" width="153" height="28" rx="6" fill="#e2e8f0"/>
+          <text x="512" y="147" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">กรอบความเหมาะสม</text>
+
+          <rect x="625" y="10" width="185" height="170" rx="12" fill="#e6f4ee" stroke="#1b4d3e" stroke-width="2.5"/>
+          <text x="717" y="42" text-anchor="middle" fill="#1b4d3e" font-size="14.5" font-weight="700">4. ประสบการณ์และ</text>
+          <text x="717" y="62" text-anchor="middle" fill="#1b4d3e" font-size="14.5" font-weight="700">การเรียนรู้ตลอดชีวิต</text>
+          <text x="717" y="90" text-anchor="middle" fill="#1e293b" font-size="12.5">ฝึกปฏิบัติ รับ Feedback</text>
+          <text x="717" y="110" text-anchor="middle" fill="#1e293b" font-size="12.5">และสะท้อนคิดด้วยตนเอง</text>
+          <rect x="639" y="132" width="157" height="32" rx="6" fill="#1b4d3e"/>
+          <text x="717" y="152" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">พื้นที่พัฒนาได้จริงสูงสุด!</text>
+        </svg>
+        <p class="visual-cap">ภาพที่ 2.2 ปัจจัยทั้ง 4 ประการที่หล่อหลอมบุคลิกภาพ โดยเน้นปัจจัยที่ 4 ซึ่งเป็นพื้นที่ที่นักศึกษาลงมือฝึกฝนและพัฒนาได้จริง</p>
+      </div>
+
+      <p class="tbl-cap">ตารางที่ 2.1 ปัจจัย 4 ประการที่มีอิทธิพลต่อบุคลิกภาพ และขอบเขตที่เราสามารถพัฒนาได้</p>
+      <div class="tbl-wrap">
+        <table class="styled-tbl">
+          <thead>
+            <tr>
+              <th style="width: 24%;">ปัจจัย</th>
+              <th style="width: 44%;">สิ่งที่มีอิทธิพลต่อตัวเรา</th>
+              <th style="width: 32%;">ระดับความสามารถในการปรับพัฒนา</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. พันธุกรรมและชีวภาพ</strong></td>
+              <td>รูปร่าง โครงสร้างร่างกาย พื้นฐานอารมณ์ (Temperament) ระดับพลังงาน และการทำงานของระบบประสาท</td>
+              <td>เป็นต้นทุนเริ่มต้นที่เปลี่ยนได้ยาก แต่ไม่ได้กำหนดพฤติกรรมทั้งหมดของเรา</td>
+            </tr>
+            <tr>
+              <td><strong>2. ครอบครัวและการเลี้ยงดู</strong></td>
+              <td>ความอบอุ่น รูปแบบการอบรม ความคาดหวัง และแบบอย่างจากพ่อแม่ผู้ปกครองตั้งแต่วัยเด็ก</td>
+              <td>วางรากฐานความมั่นใจและการมองโลก แต่เมื่อโตขึ้นเราเรียนรู้เพิ่มเติมได้</td>
+            </tr>
+            <tr>
+              <td><strong>3. วัฒนธรรมและสังคม</strong></td>
+              <td>ค่านิยม ศาสนา มารยาทไทย กลุ่มเพื่อน และวิถีชีวิตของชุมชนที่เราเติบโต</td>
+              <td>เป็นกรอบกำหนดความเหมาะสมของการแสดงออกและมารยาททางสังคม</td>
+            </tr>
+            <tr class="highlight-row">
+              <td><strong>4. ประสบการณ์และการเรียนรู้ตลอดชีวิต</strong></td>
+              <td>การศึกษาในมหาวิทยาลัย การฝึกปฏิบัติในชั้นเรียน การรับฟังข้อเสนอแนะ และการสะท้อนคิดด้วยตนเอง</td>
+              <td><strong>พื้นที่สำคัญที่สุด</strong> ที่นักศึกษาเลือกฝึกฝนและพัฒนาบุคลิกภาพของตนเองได้จริง</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 2.3 -->
+    <section class="card" id="sec23">
+      <h2 class="sec-title"><span class="sec-num">2.3</span> ทฤษฎีเกี่ยวกับบุคลิกภาพ 4 แนวคิดหลักและการนำไปใช้จริง</h2>
+      <p class="indent">เพื่อไม่ให้การเรียนทฤษฎีเป็นเพียงการท่องจำชื่อนักจิตวิทยา ขอให้นักศึกษามองว่าทฤษฎีบุคลิกภาพทั้ง 4 กลุ่มเปรียบเสมือน “กรอบมุมมอง 4 แบบ” ที่ช่วยให้เราเข้าใจตนเองและเข้าใจคนที่เราต้องทำงานด้วยในอนาคต (Feist et al., 2018)</p>
+
+      <h3 class="sub-title">2.3.1 ทฤษฎีจิตวิเคราะห์ (Psychoanalytic Theory — Freud, 1923/1961)</h3>
+      <p class="indent">ซิกมันด์ ฟรอยด์ อธิบายว่าจิตใจมนุษย์มีพลัง 3 ส่วนทำงานถ่วงดุลกันอยู่ตลอดเวลา ได้แก่ <strong>อิด (Id)</strong> คือความต้องการและอารมณ์ชั่ววูบที่ยึดหลักความพึงพอใจ <strong>ซุปเปอร์อีโก้ (Superego)</strong> คือมโนธรรมและกฎความถูกต้องที่ยึดหลักความสมบูรณ์แบบ และ <strong>อีโก้ (Ego)</strong> คือเหตุผลและสติที่ยึดหลักความเป็นจริง ทำหน้าที่ประสานให้เราตอบสนองได้พอดีกับสถานการณ์</p>
+
+      <!-- ภาพประกอบที่ 3: สมดุลพลังจิต Id Ego Superego -->
+      <div class="visual-box">
+        <svg viewBox="0 0 820 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="แผนภาพสมดุลระหว่าง Id Ego และ Superego">
+          <rect x="24" y="54" width="215" height="122" rx="14" fill="#fff5f5" stroke="#e53e3e" stroke-width="2"/>
+          <text x="131" y="84" text-anchor="middle" fill="#c53030" font-size="16" font-weight="700">อิด (Id)</text>
+          <text x="131" y="106" text-anchor="middle" fill="#742a2a" font-size="13" font-weight="600">หลักความพึงพอใจ / อารมณ์ชั่ววูบ</text>
+          <text x="131" y="132" text-anchor="middle" fill="#4a5568" font-size="12.5">“โกรธแล้ว! เถียงกลับทันที</text>
+          <text x="131" y="150" text-anchor="middle" fill="#4a5568" font-size="12.5">หรือเดินหนีออกจากห้อง”</text>
+
+          <rect x="292" y="18" width="236" height="168" rx="16" fill="#e8f5ef" stroke="#1b4d3e" stroke-width="3"/>
+          <rect x="338" y="30" width="144" height="24" rx="12" fill="#1b4d3e"/>
+          <text x="410" y="46" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">ผู้ประสานสมดุล</text>
+          <text x="410" y="82" text-anchor="middle" fill="#1b4d3e" font-size="18" font-weight="700">อีโก้ (Ego)</text>
+          <text x="410" y="104" text-anchor="middle" fill="#153e32" font-size="13.5" font-weight="600">หลักความเป็นจริงและสติเหตุผล</text>
+          <text x="410" y="134" text-anchor="middle" fill="#1e293b" font-size="13">“หายใจลึก ๆ ฟังชาวบ้านให้จบ</text>
+          <text x="410" y="154" text-anchor="middle" fill="#1e293b" font-size="13">ขอบคุณแล้วชี้แจงด้วยข้อมูลสุภาพ”</text>
+
+          <rect x="581" y="54" width="215" height="122" rx="14" fill="#fefce8" stroke="#c59638" stroke-width="2"/>
+          <text x="688" y="84" text-anchor="middle" fill="#975a16" font-size="16" font-weight="700">ซุปเปอร์อีโก้ (Superego)</text>
+          <text x="688" y="106" text-anchor="middle" fill="#744210" font-size="13" font-weight="600">หลักศีลธรรมสมบูรณ์แบบ</text>
+          <text x="688" y="132" text-anchor="middle" fill="#4a5568" font-size="12.5">“ห้ามโกรธเด็ดขาด ถ้าโดนติ</text>
+          <text x="688" y="150" text-anchor="middle" fill="#4a5568" font-size="12.5">แปลว่าเราล้มเหลวทั้งหมด”</text>
+
+          <line x1="239" y1="115" x2="292" y2="115" stroke="#1b4d3e" stroke-width="3" stroke-dasharray="5,4"/>
+          <line x1="528" y1="115" x2="581" y2="115" stroke="#1b4d3e" stroke-width="3" stroke-dasharray="5,4"/>
+        </svg>
+        <p class="visual-cap">ภาพที่ 2.3 การทำงานของ Ego ในฐานะผู้รักษาสมดุลระหว่างแรงขับอารมณ์ของ Id และความคาดหวังสมบูรณ์แบบของ Superego</p>
+      </div>
+
+      <p class="tbl-cap">ตารางที่ 2.2 ตัวอย่างเสียงความคิดของ Id, Ego และ Superego เมื่อถูกเกษตรกรตำหนิโครงการกลางศาลาหมู่บ้าน</p>
+      <div class="tbl-wrap">
+        <table class="styled-tbl">
+          <thead>
+            <tr>
+              <th style="width: 24%;">โครงสร้างทางจิต</th>
+              <th style="width: 44%;">ตัวอย่างเสียงความคิดและพฤติกรรมที่อาจเกิดขึ้น</th>
+              <th style="width: 32%;">ผลลัพธ์ต่อการทำงานกับชุมชน</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>อิด (Id)</strong><br>หลักความพึงพอใจ</td>
+              <td>“โกรธแล้วนะ พูดสวนกลับไปเลยว่าชาวบ้านไม่เข้าใจเอง หรือไม่ก็รีบปิดประชุมหนีดีกว่า”</td>
+              <td>เกิดความขัดแย้ง สูญเสียความไว้วางใจจากชุมชน</td>
+            </tr>
+            <tr class="highlight-row">
+              <td><strong>อีโก้ (Ego)</strong><br>หลักความเป็นจริงและเหตุผล</td>
+              <td>“หายใจลึก ๆ ฟังเกษตรกรพูดให้จบก่อน ขอบคุณที่สะท้อนปัญหา แล้วค่อยชี้แจงด้วยข้อมูลอย่างสุภาพ”</td>
+              <td><strong>ควบคุมสถานการณ์ได้</strong> เกษตรกรยอมรับและร่วมกันหาทางออก</td>
+            </tr>
+            <tr>
+              <td><strong>ซุปเปอร์อีโก้ (Superego)</strong><br>หลักศีลธรรมสมบูรณ์แบบ</td>
+              <td>“เราต้องห้ามรู้สึกโกรธเลยแม้แต่นิดเดียว ถ้ามีคนตำหนิแปลว่าเราเป็นเจ้าหน้าที่ที่ล้มเหลว”</td>
+              <td>หากตึงเครียดเกินไปจะกดดันและบั่นทอนกำลังใจตนเอง</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">2.3.2 ทฤษฎีลักษณะนิสัยและแบบจำลองบุคลิกภาพ 5 องค์ประกอบ (Big Five: OCEAN)</h3>
+      <p class="indent">นักจิตวิทยากลุ่มลักษณะนิสัยเริ่มจาก Allport (1961) เชื่อว่าแต่ละคนมีคุณลักษณะเฉพาะตัวที่สังเกตและประเมินระดับได้ ต่อมา Costa และ McCrae (1992) ได้พัฒนาแบบจำลองบุคลิกภาพ 5 องค์ประกอบ เรียกย่อว่า <strong>OCEAN</strong> และ Gosling และคณะ (2003) พัฒนาแบบสำรวจอย่างย่อไว้ใช้ในการเรียนการสอน สิ่งสำคัญที่ต้องทำความเข้าใจคือ <strong>แต่ละมิติเป็นเหมือนแถบระดับจากต่ำไปสูง ไม่ใช่การตัดสินว่าคนฝั่งไหนดีหรือแย่กว่ากัน</strong></p>
+
+      <p class="tbl-cap">ตารางที่ 2.3 ลักษณะและจุดแข็งของทั้งฝั่งคะแนนต่ำและฝั่งคะแนนสูงในแบบจำลอง Big Five (OCEAN)</p>
+      <div class="tbl-wrap">
+        <table class="styled-tbl">
+          <thead>
+            <tr>
+              <th style="width: 22%;">มิติ OCEAN</th>
+              <th style="width: 26%;">ลักษณะฝั่งคะแนนต่ำ</th>
+              <th style="width: 26%;">ลักษณะฝั่งคะแนนสูง</th>
+              <th style="width: 26%;">การนำไปใช้ในงานส่งเสริมเกษตร</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>O — Openness</strong><br>การเปิดรับประสบการณ์</td>
+              <td>ชอบแนวทางที่พิสูจน์แล้ว ปฏิบัติตามขั้นตอนได้แม่นยำ</td>
+              <td>ใฝ่รู้ ชอบทดลองนวัตกรรมและแนวคิดใหม่ ๆ</td>
+              <td>เปิดใจรับฟังทั้งภูมิปัญญาชาวบ้านและเทคโนโลยีเกษตรสมัยใหม่</td>
+            </tr>
+            <tr>
+              <td><strong>C — Conscientiousness</strong><br>ความมีมโนธรรมและวินัย</td>
+              <td>ยืดหยุ่น ปรับตัวตามสถานการณ์เฉพาะหน้าได้ดี</td>
+              <td>รอบคอบ มีแผนงาน ตรงต่อเวลา และรับผิดชอบสูง</td>
+              <td>เตรียมข้อมูลอบรมครบถ้วน รักษาคำสัญญา และติดตามผลเกษตรกร</td>
+            </tr>
+            <tr>
+              <td><strong>E — Extraversion</strong><br>การแสดงตัวและเข้าสังคม</td>
+              <td>เก็บตัว (Introvert) ฟังอย่างลึกซึ้ง คิดก่อนพูด และเตรียมข้อมูลละเอียด</td>
+              <td>กระตือรือร้น ชวนคุยเก่ง มีพลังสร้างบรรยากาศคึกคัก</td>
+              <td>คน E สูงชวนคุยเปิดเวทีเก่ง ส่วนคน E ต่ำเป็นนักฟังและนักอธิบายที่นุ่มนวลได้เยี่ยม</td>
+            </tr>
+            <tr>
+              <td><strong>A — Agreeableness</strong><br>ความเอื้ออาทรและร่วมมือ</td>
+              <td>ตรงไปตรงมา กล้าตั้งคำถามและวิเคราะห์เชิงวิพากษ์</td>
+              <td>เห็นอกเห็นใจ สุภาพ เป็นมิตร และพร้อมร่วมมือ</td>
+              <td>ทำงานร่วมกับเกษตรกรด้วยความเคารพและประสานความร่วมมือได้ดี</td>
+            </tr>
+            <tr>
+              <td><strong>N — Neuroticism</strong><br>ความอ่อนไหวทางอารมณ์</td>
+              <td>ใจเย็น มั่นคงทางอารมณ์ ควบคุมสติในยามกดดันได้ดี</td>
+              <td>ใส่ใจรายละเอียดและความรู้สึกผู้ฟัง แต่วิตกกังวลง่าย</td>
+              <td>ผู้ที่คะแนน N สูงควรฝึกหายใจลึกและซ้อมพูดบ่อย ๆ เพื่อลดความประหม่า</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">2.3.3 ทฤษฎีมนุษยนิยม (Humanistic Theory — Maslow, 1970; Rogers, 1961)</h3>
+      <p class="indent">ทฤษฎีมนุษยนิยมมองมนุษย์ในแง่บวกว่าทุกคนมีศักยภาพในการเติบโต โดย อับราฮัม มาสโลว์ (Maslow, 1970) เสนอลำดับขั้นความต้องการ 5 ขั้น ตั้งแต่ขั้นพื้นฐานไปสู่การดึงศักยภาพสูงสุดของตนเองออกมาใช้ ขณะที่ คาร์ล โรเจอร์ส (Rogers, 1961) เน้นเรื่อง <strong>อัตมโนทัศน์ (Self-Concept)</strong> โดยให้เราสังเกตความใกล้เคียงกันระหว่าง <strong>ตัวตนที่เป็นจริง (Real Self)</strong> กับ <strong>ตัวตนในอุดมคติ (Ideal Self)</strong> หากทั้งสองส่วนใกล้เคียงกันจะเกิด <strong>ความสอดคล้องกลมกลืน (Congruence)</strong> ทำให้เราพูดและสื่อสารได้อย่างมั่นใจเป็นธรรมชาติ</p>
+
+      <!-- ภาพประกอบที่ 4: พีระมิดมาสโลว์ + Congruence ของโรเจอร์ส -->
+      <div class="visual-box">
+        <svg viewBox="0 0 820 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="พีระมิดมาสโลว์ 5 ขั้น และความสอดคล้องกลมกลืนของโรเจอร์ส">
+          <!-- ซ้าย: พีระมิดมาสโลว์ -->
+          <text x="215" y="24" text-anchor="middle" fill="#1b4d3e" font-size="15.5" font-weight="700">ลำดับขั้นความต้องการ 5 ขั้น (Maslow)</text>
+          <polygon points="215,40 165,78 265,78" fill="#1b4d3e"/>
+          <text x="215" y="70" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">5. ศักยภาพตน</text>
+          <polygon points="160,82 270,82 302,118 128,118" fill="#2b6b57"/>
+          <text x="215" y="105" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">4. ความภาคภูมิใจ (Esteem)</text>
+          <polygon points="123,122 307,122 339,158 91,158" fill="#408871"/>
+          <text x="215" y="145" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">3. ความรักและการยอมรับ (Belongingness)</text>
+          <polygon points="86,162 344,162 376,198 54,198" fill="#6aa994"/>
+          <text x="215" y="185" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">2. ความมั่นคงปลอดภัย (Safety)</text>
+          <polygon points="49,202 381,202 412,240 18,240" fill="#a8d1c3"/>
+          <text x="215" y="226" text-anchor="middle" fill="#153e32" font-size="12.5" font-weight="700">1. ความต้องการทางกายภาพ (Physiological)</text>
+
+          <!-- เส้นแบ่ง -->
+          <line x1="438" y1="20" x2="438" y2="245" stroke="#d5e2dc" stroke-width="2" stroke-dasharray="6,4"/>
+
+          <!-- ขวา: Rogers Congruence -->
+          <text x="628" y="24" text-anchor="middle" fill="#1b4d3e" font-size="15.5" font-weight="700">ความสอดคล้องกลมกลืน (Rogers)</text>
+          <!-- คู่บน: ไม่สอดคล้อง -->
+          <circle cx="545" cy="92" r="36" fill="#fee2e2" fill-opacity="0.8" stroke="#dc2626" stroke-width="2"/>
+          <text x="545" y="96" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="700">Real Self</text>
+          <circle cx="645" cy="92" r="36" fill="#fef3c7" fill-opacity="0.8" stroke="#d97706" stroke-width="2"/>
+          <text x="645" y="96" text-anchor="middle" fill="#92400e" font-size="12" font-weight="700">Ideal Self</text>
+          <text x="748" y="88" text-anchor="middle" fill="#991b1b" font-size="12.5" font-weight="700">ห่างกันเกินไป</text>
+          <text x="748" y="106" text-anchor="middle" fill="#64748b" font-size="11.5">กังวล ฝืนธรรมชาติ</text>
+
+          <!-- คู่ล่าง: สอดคล้อง -->
+          <circle cx="576" cy="192" r="42" fill="#bbf7d0" fill-opacity="0.7" stroke="#15803d" stroke-width="2.5"/>
+          <circle cx="620" cy="192" r="42" fill="#fde68a" fill-opacity="0.65" stroke="#c59638" stroke-width="2.5"/>
+          <text x="556" y="196" text-anchor="middle" fill="#14532d" font-size="11.5" font-weight="700">Real</text>
+          <text x="640" y="196" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="700">Ideal</text>
+          <text x="744" y="186" text-anchor="middle" fill="#1b4d3e" font-size="13" font-weight="700">Congruence</text>
+          <text x="744" y="205" text-anchor="middle" fill="#1e293b" font-size="12">มั่นใจ เป็นธรรมชาติ</text>
+        </svg>
+        <p class="visual-cap">ภาพที่ 2.4 พีระมิดลำดับขั้นความต้องการของ Maslow (1970) และแนวคิดความสอดคล้องกลมกลืน (Congruence) ของ Rogers (1961)</p>
+      </div>
+
+      <h3 class="sub-title">2.3.4 ทฤษฎีการเรียนรู้ทางสังคม (Social Cognitive Theory — Bandura, 1986, 1997)</h3>
+      <p class="indent">อัลเบิร์ต แบนดูรา อธิบายว่าบุคลิกภาพและพฤติกรรมเกิดจากปฏิสัมพันธ์สามทาง (Reciprocal Determinism) ระหว่างตัวบุคคล พฤติกรรม และสิ่งแวดล้อม โดยมนุษย์พัฒนาทักษะการสื่อสารได้ดีผ่าน 2 กลไกหลัก คือ (1) <strong>การเรียนรู้จากตัวแบบ (Observational Learning)</strong> เช่น การสังเกตวิธีสบตา จังหวะการพูด และการยกตัวอย่างของนักส่งเสริมการเกษตรต้นแบบ และ (2) <strong>การรับรู้ความสามารถของตนเอง (Self-Efficacy)</strong> คือความเชื่อมั่นว่า “ฉันทำได้” ซึ่ง Bandura (1997) ยืนยันว่าแหล่งสร้างความมั่นใจที่ทรงพลังที่สุดคือ <strong>ประสบการณ์ความสำเร็จจริง (Mastery Experiences)</strong></p>
+
+      <!-- ภาพประกอบที่ 5: บันได Self-Efficacy -->
+      <div class="visual-box">
+        <svg viewBox="0 0 820 175" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="บันไดการสร้างความเชื่อมั่นในตนเองของ Bandura">
+          <rect x="20" y="105" width="175" height="54" rx="10" fill="#d8ece4" stroke="#1b4d3e" stroke-width="1.5"/>
+          <text x="107" y="128" text-anchor="middle" fill="#1b4d3e" font-size="13.5" font-weight="700">ขั้นที่ 1 พูด 60 วินาที</text>
+          <text x="107" y="147" text-anchor="middle" fill="#334155" font-size="12">ทำสำเร็จครั้งแรก (สัปดาห์ 1)</text>
+
+          <path d="M200 128 L228 112" stroke="#c59638" stroke-width="3" marker-end="url(#arrow)"/>
+
+          <rect x="232" y="75" width="175" height="84" rx="10" fill="#b4dacb" stroke="#1b4d3e" stroke-width="1.5"/>
+          <text x="319" y="105" text-anchor="middle" fill="#153e32" font-size="13.5" font-weight="700">ขั้นที่ 2 กลุ่มย่อย 4–5 คน</text>
+          <text x="319" y="125" text-anchor="middle" fill="#1e293b" font-size="12">รับ Feedback เชิงบวก</text>
+          <text x="319" y="143" text-anchor="middle" fill="#1e293b" font-size="12">และสังเกตตัวแบบจากเพื่อน</text>
+
+          <path d="M412 105 L440 88" stroke="#c59638" stroke-width="3"/>
+
+          <rect x="444" y="45" width="175" height="114" rx="10" fill="#2b6b57"/>
+          <text x="531" y="82" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="700">ขั้นที่ 3 นำเสนอหน้าชั้น</text>
+          <text x="531" y="104" text-anchor="middle" fill="#e2f2ec" font-size="12">สะสม Mastery Experiences</text>
+          <text x="531" y="124" text-anchor="middle" fill="#e2f2ec" font-size="12">ความประหม่าลดลงชัดเจน</text>
+
+          <path d="M624 72 L646 56" stroke="#c59638" stroke-width="3"/>
+
+          <rect x="650" y="16" width="152" height="143" rx="12" fill="#1b4d3e" stroke="#c59638" stroke-width="2.5"/>
+          <text x="726" y="54" text-anchor="middle" fill="#fde68a" font-size="14" font-weight="700">Self-Efficacy สูง!</text>
+          <text x="726" y="82" text-anchor="middle" fill="#ffffff" font-size="12.5">ขึ้นเวทีชุมชน</text>
+          <text x="726" y="102" text-anchor="middle" fill="#ffffff" font-size="12.5">ถ่ายทอดความรู้เกษตร</text>
+          <text x="726" y="122" text-anchor="middle" fill="#ffffff" font-size="12.5">ได้อย่างมั่นใจ</text>
+        </svg>
+        <p class="visual-cap">ภาพที่ 2.5 ลำดับขั้นการสะสมประสบการณ์ความสำเร็จจริง (Mastery Experiences) เพื่อสร้าง Self-Efficacy ตามแนวคิดของ Bandura (1997)</p>
+      </div>
+
+      <p class="tbl-cap">ตารางที่ 2.4 สรุปเปรียบเทียบทฤษฎีบุคลิกภาพ 4 แนวคิดหลัก (ใช้อ้างอิงในใบกิจกรรมที่ 2.3)</p>
+      <div class="tbl-wrap">
+        <table class="styled-tbl">
+          <thead>
+            <tr>
+              <th style="width: 21%;">กลุ่มทฤษฎี</th>
+              <th style="width: 27%;">แนวคิดสำคัญ</th>
+              <th style="width: 26%;">วิธีนำมาพัฒนาตนเอง</th>
+              <th style="width: 26%;">การประยุกต์สู่งานส่งเสริมเกษตร</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. จิตวิเคราะห์</strong><br>(Freud)</td>
+              <td>สมดุลระหว่าง Id, Ego และ Superego</td>
+              <td>ฝึกสติเสริมพลัง Ego ให้คุมอารมณ์ชั่ววูบได้</td>
+              <td>รับฟังคำทักท้วงในเวทีชุมชนอย่างใจเย็นและตอบด้วยเหตุผล</td>
+            </tr>
+            <tr>
+              <td><strong>2. ลักษณะนิสัย</strong><br>(Big Five: OCEAN)</td>
+              <td>บุคลิกภาพ 5 มิติที่วัดเป็นระดับได้</td>
+              <td>รู้จักจุดแข็งของตนเองและเติมส่วนที่ยังอ่อน</td>
+              <td>ใช้ความรอบคอบ (C) และเอื้ออาทร (A) สร้างความเชื่อใจเกษตรกร</td>
+            </tr>
+            <tr>
+              <td><strong>3. มนุษยนิยม</strong><br>(Maslow &amp; Rogers)</td>
+              <td>ลำดับขั้นความต้องการและ Congruence</td>
+              <td>ยอมรับตนเองตามจริง ไม่เสแสร้งฝืนเป็นคนอื่น</td>
+              <td>สื่อสารอย่างจริงใจและเคารพศักดิ์ศรีของชาวบ้าน</td>
+            </tr>
+            <tr>
+              <td><strong>4. การเรียนรู้สังคม</strong><br>(Bandura)</td>
+              <td>ตัวแบบ (Modeling) และ Self-Efficacy</td>
+              <td>สังเกตต้นแบบและสะสมความสำเร็จจากการซ้อม</td>
+              <td>ซ้อมพูดทีละขั้นจากสั้นไปยาวจนขึ้นเวทีได้อย่างมั่นใจ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 2.4 -->
+    <section class="card" id="sec24">
+      <h2 class="sec-title"><span class="sec-num">2.4</span> หน้าต่างโจฮารีและวงจรการเขียนบันทึกสะท้อนความคิด (Gibbs)</h2>
+      <p class="indent">หลายครั้งเราไม่รู้ตัวว่าเวลาพูดเรามักพูดคำว่า “แบบว่า” ซ้ำ ๆ ยืนกอดอก หรือพูดเสียงเบา จนกว่าเพื่อนที่หวังดีจะช่วยบอก หน้าต่างโจฮารี (Luft &amp; Ingham, 1955) แบ่งการรับรู้ตัวตนออกเป็น 4 ช่อง โดยมีเป้าหมายคือ <strong>ขยายพื้นที่เปิดเผย (Open Area) ให้กว้างขึ้น</strong> ด้วยการเปิดใจรับ Feedback เพื่อลดจุดบอด และกล้าเปิดเผยตนเองอย่างเหมาะสมเพื่อลดพื้นที่ซ่อนเร้น จากนั้นนำมาสังเคราะห์ผ่านวงจรสะท้อนคิด 6 ขั้นตอนของ Gibbs (1988)</p>
+
+      <!-- ภาพประกอบที่ 6: หน้าต่างโจฮารี + วงจร Gibbs 6 ขั้น -->
+      <div class="visual-box">
+        <svg viewBox="0 0 820 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="หน้าต่างโจฮารีและวงจรสะท้อนคิด Gibbs 6 ขั้นตอน">
+          <!-- ซ้าย: Johari Window -->
+          <text x="195" y="22" text-anchor="middle" fill="#1b4d3e" font-size="15.5" font-weight="700">หน้าต่างโจฮารี (Johari Window)</text>
+          <text x="125" y="44" text-anchor="middle" fill="#52635d" font-size="12" font-weight="700">ตนเองรู้</text>
+          <text x="275" y="44" text-anchor="middle" fill="#52635d" font-size="12" font-weight="700">ตนเองไม่รู้</text>
+          <text x="30" y="102" text-anchor="middle" fill="#52635d" font-size="12" font-weight="700">ผู้อื่นรู้</text>
+          <text x="30" y="198" text-anchor="middle" fill="#52635d" font-size="12" font-weight="700">ผู้อื่นไม่รู้</text>
+
+          <rect x="55" y="54" width="145" height="92" rx="8" fill="#d1fae5" stroke="#1b4d3e" stroke-width="2.5"/>
+          <text x="127" y="84" text-anchor="middle" fill="#065f46" font-size="13.5" font-weight="700">1. เปิดเผย (Open)</text>
+          <text x="127" y="106" text-anchor="middle" fill="#065f46" font-size="11.5">พื้นที่แห่งความไว้วางใจ</text>
+          <text x="127" y="126" text-anchor="middle" fill="#1b4d3e" font-size="11.5" font-weight="700">เป้าหมาย ขยายให้กว้าง!</text>
+
+          <rect x="206" y="54" width="145" height="92" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+          <text x="278" y="84" text-anchor="middle" fill="#92400e" font-size="13.5" font-weight="700">2. จุดบอด (Blind)</text>
+          <text x="278" y="106" text-anchor="middle" fill="#78350f" font-size="11.5">คำติดปาก ยืนกอดอก</text>
+          <text x="278" y="126" text-anchor="middle" fill="#b45309" font-size="11.5" font-weight="700">ลดด้วย รับ Feedback</text>
+
+          <rect x="55" y="152" width="145" height="92" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+          <text x="127" y="182" text-anchor="middle" fill="#075985" font-size="13.5" font-weight="700">3. ซ่อนเร้น (Hidden)</text>
+          <text x="127" y="204" text-anchor="middle" fill="#0369a1" font-size="11.5">ความประหม่าที่เก็บไว้</text>
+          <text x="127" y="224" text-anchor="middle" fill="#0284c7" font-size="11.5" font-weight="700">ลดด้วย กล้าเปิดใจ</text>
+
+          <rect x="206" y="152" width="145" height="92" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8"/>
+          <text x="278" y="182" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="700">4. ลึกลับ (Unknown)</text>
+          <text x="278" y="204" text-anchor="middle" fill="#475569" font-size="11.5">ศักยภาพแฝงที่ยังไม่เห็น</text>
+          <text x="278" y="224" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700">ค้นพบด้วย ลงมือลองทำ</text>
+
+          <!-- ขวา: วงจร Gibbs 6 ขั้น -->
+          <text x="595" y="22" text-anchor="middle" fill="#1b4d3e" font-size="15.5" font-weight="700">วงจรสะท้อนความคิด 6 ขั้นตอน (Gibbs, 1988)</text>
+          <circle cx="595" cy="146" r="76" fill="none" stroke="#c59638" stroke-width="3" stroke-dasharray="6,4"/>
+          <text x="595" y="143" text-anchor="middle" fill="#1b4d3e" font-size="13" font-weight="700">Gibbs</text>
+          <text x="595" y="160" text-anchor="middle" fill="#52635d" font-size="11.5">6 Steps</text>
+
+          <rect x="525" y="42" width="140" height="32" rx="16" fill="#1b4d3e"/>
+          <text x="595" y="62" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">1. บรรยายเหตุการณ์</text>
+
+          <rect x="660" y="90" width="136" height="32" rx="16" fill="#2b6b57"/>
+          <text x="728" y="110" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">2. ความรู้สึก</text>
+
+          <rect x="660" y="170" width="136" height="32" rx="16" fill="#2b6b57"/>
+          <text x="728" y="190" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">3. ประเมินคุณค่า</text>
+
+          <rect x="515" y="218" width="160" height="32" rx="16" fill="#c59638"/>
+          <text x="595" y="238" text-anchor="middle" fill="#1b241f" font-size="12" font-weight="700">4. วิเคราะห์เชื่อมทฤษฎี</text>
+
+          <rect x="394" y="170" width="136" height="32" rx="16" fill="#408871"/>
+          <text x="462" y="190" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">5. สรุปบทเรียน</text>
+
+          <rect x="394" y="90" width="136" height="32" rx="16" fill="#1b4d3e"/>
+          <text x="462" y="110" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">6. แผนปฏิบัติการ</text>
+        </svg>
+        <p class="visual-cap">ภาพที่ 2.6 ผังหน้าต่างโจฮารีและวงจรการเขียนบันทึกสะท้อนความคิด 6 ขั้นตอน สำหรับใช้ทำใบกิจกรรมที่ 2.2 และ 2.3</p>
+      </div>
+
+      <p class="tbl-cap">ตารางที่ 2.6 คู่มือและตัวอย่างประโยคเริ่มต้นการเขียนบันทึกสะท้อนความคิด 6 ขั้นตอน (Gibbs, 1988)</p>
+      <div class="tbl-wrap">
+        <table class="styled-tbl">
+          <thead>
+            <tr>
+              <th style="width: 24%;">ขั้นตอน</th>
+              <th style="width: 34%;">คำถามช่วยคิด</th>
+              <th style="width: 42%;">ตัวอย่างประโยคเริ่มต้นสำหรับหัดเขียน</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. บรรยายเหตุการณ์</strong> (Description)</td><td>ผลสำรวจ OCEAN และความเห็นเพื่อนในวันนี้ได้อะไรบ้าง</td><td>“จากแบบสำรวจ OCEAN วันนี้ ฉันได้คะแนนเด่นด้าน... และเพื่อนในกลุ่มสะท้อนว่า...”</td></tr>
+            <tr><td><strong>2. ความรู้สึก</strong> (Feelings)</td><td>รู้สึกอย่างไรเมื่อเห็นผลและรับฟังข้อสังเกตจากเพื่อน</td><td>“ตอนแรกฉันรู้สึกแปลกใจ / ประหม่าเล็กน้อย แต่เมื่อฟังเหตุผลของเพื่อนแล้วรู้สึก...”</td></tr>
+            <tr><td><strong>3. ประเมินคุณค่า</strong> (Evaluation)</td><td>จุดใดช่วยให้งานสื่อสารดีขึ้น และจุดใดยังเป็นอุปสรรค</td><td>“จุดแข็งที่ช่วยการสื่อสารได้ดีคือ... ส่วนอุปสรรคที่ควรรีบปรับปรุงคือ...”</td></tr>
+            <tr class="highlight-row"><td><strong>4. วิเคราะห์เชื่อมทฤษฎี</strong> (Analysis)</td><td>ทฤษฎีใดอย่างน้อย 2 แนวคิดที่อธิบายตัวเราได้ชัดเจน</td><td>“เมื่อเทียบกับแบบจำลอง Big Five พบว่า... และหากมองผ่านหน้าต่างโจฮารี สิ่งที่เพื่อนบอกเคยอยู่ในพื้นที่จุดบอด...”</td></tr>
+            <tr><td><strong>5. สรุปบทเรียน</strong> (Conclusion)</td><td>ข้อค้นพบสำคัญที่สุดเกี่ยวกับตนเองในวันนี้คืออะไร</td><td>“บทเรียนสำคัญที่ฉันได้เรียนรู้ในสัปดาห์นี้คือ บุคลิกภาพของฉันสามารถพัฒนาได้โดย...”</td></tr>
+            <tr><td><strong>6. แผนปฏิบัติการ</strong> (Action Plan)</td><td>2 สัปดาห์หน้าจะลงมือปรับพฤติกรรมใดให้เห็นผลจริง</td><td>“ภายใน 2 สัปดาห์หน้า ฉันจะฝึก 1) ... และ 2) ... ก่อนนำเสนอในชั้นเรียน”</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ส่วนฝึกปฏิบัติและใบงาน -->
+    <section class="card" id="workshop">
+      <h2 class="sec-title"><span class="sec-num">ใบงาน</span> กิจกรรมฝึกปฏิบัติประจำสัปดาห์ที่ 2 (บันทึกคะแนนออนไลน์)</h2>
+
+      <!-- ข้อมูลนักศึกษา -->
+      <div class="student-box">
+        <strong style="color: var(--primary); font-size: 16.5px;">ข้อมูลนักศึกษา (จำเป็นสำหรับการบันทึกคะแนนเข้าสู่ระบบ)</strong>
+        <div class="student-grid">
+          <div class="field-group">
+            <label for="studentId">รหัสนักศึกษา *</label>
+            <input type="text" id="studentId" class="text-input" placeholder="เช่น 681110320" required>
+          </div>
+          <div class="field-group">
+            <label for="studentName">ชื่อ–สกุล *</label>
+            <input type="text" id="studentName" class="text-input" placeholder="เช่น นางสาวบุญญิสา ภู่ระย้า" required>
+          </div>
+          <div class="field-group">
+            <label for="studentGroup">กลุ่มเรียน / Section</label>
+            <input type="text" id="studentGroup" class="text-input" placeholder="เช่น กลุ่ม 1 หรือ -" value="-">
+          </div>
+        </div>
+        <div class="status-row">
+          <button type="button" class="btn-secondary" id="btnCheckStatus">ตรวจสอบสถานะการส่งงานสัปดาห์ที่ 2</button>
+          <span class="status-msg" id="checkStatusMsg"></span>
+        </div>
+      </div>
+
+      <!-- ใบกิจกรรม 2.1 -->
+      <h3 class="sub-title">ใบกิจกรรมที่ 2.1 แบบสำรวจลักษณะบุคลิกภาพ 5 องค์ประกอบอย่างย่อ (Mini-Big Five)</h3>
+      <p><strong>คำชี้แจง</strong> เลือกระดับความตรงกับตัวนักศึกษาในปัจจุบัน (1 = ไม่ตรงมากที่สุด ถึง 5 = ตรงมากที่สุด) ระบบจะกลับคะแนนข้อที่มีดอกจัน (*) และสร้างกราฟจุดแข็งให้อัตโนมัติ (ประยุกต์จาก TIPI ของ Gosling et al., 2003 เพื่อใช้สะท้อนตนเองในชั้นเรียนเท่านั้น)</p>
+
+      <div class="tbl-wrap">
+        <table class="styled-tbl">
+          <thead>
+            <tr>
+              <th style="width: 6%;">ข้อ</th>
+              <th style="width: 14%;">มิติ</th>
+              <th style="width: 50%;">ข้อความบรรยายลักษณะบุคลิกภาพของฉัน</th>
+              <th style="width: 6%;">1</th><th style="width: 6%;">2</th><th style="width: 6%;">3</th><th style="width: 6%;">4</th><th style="width: 6%;">5</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="center">1</td><td class="center">E (+)</td><td>ฉันเป็นคนกระตือรือร้น ชอบพูดคุยและเข้าสังคมกับผู้อื่น</td><td class="center"><input class="bf-radio" type="radio" name="bf1" value="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf1" value="2"></td><td class="center"><input class="bf-radio" type="radio" name="bf1" value="3"></td><td class="center"><input class="bf-radio" type="radio" name="bf1" value="4"></td><td class="center"><input class="bf-radio" type="radio" name="bf1" value="5"></td></tr>
+            <tr><td class="center">2</td><td class="center">A (กลับ*)</td><td>ฉันมักโต้แย้งหรือวิจารณ์ผู้อื่นอย่างตรงไปตรงมาโดยไม่ค่อยรอมชอม</td><td class="center"><input class="bf-radio" type="radio" name="bf2" value="1" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf2" value="2" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf2" value="3" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf2" value="4" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf2" value="5" data-rev="1"></td></tr>
+            <tr><td class="center">3</td><td class="center">C (+)</td><td>ฉันเป็นคนมีระเบียบวินัย ทำงานตามแผน และพึ่งพาได้เสมอ</td><td class="center"><input class="bf-radio" type="radio" name="bf3" value="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf3" value="2"></td><td class="center"><input class="bf-radio" type="radio" name="bf3" value="3"></td><td class="center"><input class="bf-radio" type="radio" name="bf3" value="4"></td><td class="center"><input class="bf-radio" type="radio" name="bf3" value="5"></td></tr>
+            <tr><td class="center">4</td><td class="center">N (+)</td><td>ฉันมักรู้สึกกังวล ตึงเครียด หรือหวั่นไหวง่ายเมื่อเผชิญแรงกดดัน</td><td class="center"><input class="bf-radio" type="radio" name="bf4" value="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf4" value="2"></td><td class="center"><input class="bf-radio" type="radio" name="bf4" value="3"></td><td class="center"><input class="bf-radio" type="radio" name="bf4" value="4"></td><td class="center"><input class="bf-radio" type="radio" name="bf4" value="5"></td></tr>
+            <tr><td class="center">5</td><td class="center">O (+)</td><td>ฉันชอบเรียนรู้สิ่งใหม่ ๆ เปิดรับประสบการณ์และความคิดที่หลากหลาย</td><td class="center"><input class="bf-radio" type="radio" name="bf5" value="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf5" value="2"></td><td class="center"><input class="bf-radio" type="radio" name="bf5" value="3"></td><td class="center"><input class="bf-radio" type="radio" name="bf5" value="4"></td><td class="center"><input class="bf-radio" type="radio" name="bf5" value="5"></td></tr>
+            <tr><td class="center">6</td><td class="center">E (กลับ*)</td><td>ฉันเป็นคนเงียบขรึม เก็บตัว และชอบทำงานคนเดียวมากกว่าเข้ากลุ่ม</td><td class="center"><input class="bf-radio" type="radio" name="bf6" value="1" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf6" value="2" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf6" value="3" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf6" value="4" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf6" value="5" data-rev="1"></td></tr>
+            <tr><td class="center">7</td><td class="center">A (+)</td><td>ฉันเป็นคนเห็นอกเห็นใจผู้อื่น อบอุ่น และพร้อมให้ความร่วมมือเสมอ</td><td class="center"><input class="bf-radio" type="radio" name="bf7" value="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf7" value="2"></td><td class="center"><input class="bf-radio" type="radio" name="bf7" value="3"></td><td class="center"><input class="bf-radio" type="radio" name="bf7" value="4"></td><td class="center"><input class="bf-radio" type="radio" name="bf7" value="5"></td></tr>
+            <tr><td class="center">8</td><td class="center">C (กลับ*)</td><td>ฉันมักผัดวันประกันพรุ่ง หรือจัดการงานและเวลาไม่ค่อยเป็นระบบ</td><td class="center"><input class="bf-radio" type="radio" name="bf8" value="1" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf8" value="2" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf8" value="3" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf8" value="4" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf8" value="5" data-rev="1"></td></tr>
+            <tr><td class="center">9</td><td class="center">N (กลับ*)</td><td>ฉันเป็นคนใจเย็น มั่นคงทางอารมณ์ และควบคุมสติได้ดีในยามคับขัน</td><td class="center"><input class="bf-radio" type="radio" name="bf9" value="1" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf9" value="2" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf9" value="3" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf9" value="4" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf9" value="5" data-rev="1"></td></tr>
+            <tr><td class="center">10</td><td class="center">O (กลับ*)</td><td>ฉันชอบทำตามแบบแผนเดิมที่คุ้นเคย มากกว่าการทดลองวิธีการใหม่ ๆ</td><td class="center"><input class="bf-radio" type="radio" name="bf10" value="1" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf10" value="2" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf10" value="3" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf10" value="4" data-rev="1"></td><td class="center"><input class="bf-radio" type="radio" name="bf10" value="5" data-rev="1"></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- แสดงผลกราฟ Big Five ทันที -->
+      <div class="bf-bars">
+        <strong style="color: var(--primary); display: block; margin-bottom: 10px;">กราฟสรุปคะแนน Big Five ของคุณ (เต็ม 5.0 คะแนนต่อมิติ)</strong>
+        <div class="bf-bar-item"><div class="bf-bar-head"><span>O การเปิดรับประสบการณ์ (Openness)</span><span id="scO">-</span></div><div class="bf-track"><div class="bf-fill" id="barO"></div></div></div>
+        <div class="bf-bar-item"><div class="bf-bar-head"><span>C ความมีมโนธรรมและวินัย (Conscientiousness)</span><span id="scC">-</span></div><div class="bf-track"><div class="bf-fill" id="barC"></div></div></div>
+        <div class="bf-bar-item"><div class="bf-bar-head"><span>E การแสดงตัวและเข้าสังคม (Extraversion)</span><span id="scE">-</span></div><div class="bf-track"><div class="bf-fill" id="barE"></div></div></div>
+        <div class="bf-bar-item"><div class="bf-bar-head"><span>A ความเอื้ออาทรและร่วมมือ (Agreeableness)</span><span id="scA">-</span></div><div class="bf-track"><div class="bf-fill" id="barA"></div></div></div>
+        <div class="bf-bar-item"><div class="bf-bar-head"><span>N ความอ่อนไหวทางอารมณ์ (Neuroticism)</span><span id="scN">-</span></div><div class="bf-track"><div class="bf-fill n-bar" id="barN"></div></div></div>
+        <div class="tip-box" id="summaryNote" style="margin: 12px 0 0 0;">กรุณาตอบแบบสำรวจให้ครบทั้ง 10 ข้อ เพื่อดูสรุปมิติจุดแข็งเด่นของคุณ</div>
+      </div>
+
+      <div class="field-group" style="margin-bottom: 20px;">
+        <label for="bfNotes">ข้อสังเกตจากคะแนน Big Five ต่อบทบาทนักส่งเสริมการเกษตรของตนเอง</label>
+        <textarea id="bfNotes" class="write-box" placeholder="สรุปสั้น ๆ ว่าจุดเด่นหรือคะแนนในมิติใดช่วยส่งเสริมการทำงานกับชุมชน และมิติใดที่ควรฝึกฝนเพิ่มเติม"></textarea>
+      </div>
+
+      <!-- ใบกิจกรรม 2.2 -->
+      <h3 class="sub-title">ใบกิจกรรมที่ 2.2 ปฏิบัติการวิเคราะห์ตนเองด้วยหน้าต่างโจฮารี (กลุ่มย่อย 4–5 คน)</h3>
+      <p>แลกเปลี่ยนข้อมูลป้อนกลับเชิงสร้างสรรค์กับเพื่อนโดยยึดกติกา “สะท้อนพฤติกรรม ไม่ตัดสินตัวตน” แล้วสรุปลงในตาราง 4 ช่องของตนเอง</p>
+      <div class="grid-2">
+        <div class="mini-card">
+          <strong>1. พื้นที่เปิดเผย (Open Area)</strong>
+          <small style="color: var(--muted); display:block; margin-bottom:6px;">จุดเด่นที่ทั้งฉันและเพื่อนเห็นตรงกัน</small>
+          <textarea id="johariOpen" class="write-box tall" placeholder="พิมพ์คำตอบ..."></textarea>
+        </div>
+        <div class="mini-card">
+          <strong>2. พื้นที่จุดบอด (Blind Area)</strong>
+          <small style="color: var(--muted); display:block; margin-bottom:6px;">สิ่งที่เพื่อนสังเกตเห็นแต่ฉันเพิ่งรู้ตัววันนี้</small>
+          <textarea id="johariBlind" class="write-box tall" placeholder="พิมพ์คำตอบ..."></textarea>
+        </div>
+        <div class="mini-card">
+          <strong>3. พื้นที่ซ่อนเร้น (Hidden Area)</strong>
+          <small style="color: var(--muted); display:block; margin-bottom:6px;">จุดแข็งหรือความกังวลภายในที่ฉันอยากเปิดใจพัฒนา</small>
+          <textarea id="johariHidden" class="write-box tall" placeholder="พิมพ์คำตอบ..."></textarea>
+        </div>
+        <div class="mini-card">
+          <strong>4. พื้นที่ลึกลับ (Unknown Area)</strong>
+          <small style="color: var(--muted); display:block; margin-bottom:6px;">ทักษะหรือบทบาทใหม่ที่ฉันอยากทดลองค้นพบในวิชานี้</small>
+          <textarea id="johariUnknown" class="write-box tall" placeholder="พิมพ์คำตอบ..."></textarea>
+        </div>
+      </div>
+
+      <!-- ใบกิจกรรม 2.3 -->
+      <h3 class="sub-title">ใบกิจกรรมที่ 2.3 บันทึกสะท้อนความคิดตามวงจร Gibbs (Reflective Journal)</h3>
+      <p>เขียนบันทึกสะท้อนความคิดครบทั้ง 6 ขั้นตอน โดย <strong>เชื่อมโยงกับทฤษฎีบุคลิกภาพอย่างน้อย 2 แนวคิด</strong> (ประเมินตามเกณฑ์รูบิคตารางที่ 2.7)</p>
+      <div class="tbl-wrap">
+        <table class="styled-tbl">
+          <thead>
+            <tr>
+              <th style="width: 30%;">ขั้นตอนตามวงจร Gibbs (1988)</th>
+              <th style="width: 70%;">บันทึกสะท้อนความคิดของนักศึกษา</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. บรรยายเหตุการณ์</strong><br><small>ผลสำรวจ Big Five และหน้าต่างโจฮารี</small></td><td><textarea id="gibbs1" class="write-box" placeholder="จากแบบสำรวจ OCEAN วันนี้ ฉันได้คะแนนเด่นด้าน..."></textarea></td></tr>
+            <tr><td><strong>2. ความรู้สึก</strong><br><small>ความรู้สึกเมื่อเห็นผลและรับฟังเพื่อน</small></td><td><textarea id="gibbs2" class="write-box" placeholder="ตอนแรกฉันรู้สึก... แต่เมื่อฟังเหตุผลของเพื่อนแล้วรู้สึก..."></textarea></td></tr>
+            <tr><td><strong>3. ประเมินคุณค่า</strong><br><small>จุดเด่นและข้อจำกัดที่มีผลต่อการสื่อสาร</small></td><td><textarea id="gibbs3" class="write-box" placeholder="จุดแข็งที่ช่วยการสื่อสารได้ดีคือ... ส่วนอุปสรรคที่ควรปรับปรุงคือ..."></textarea></td></tr>
+            <tr class="highlight-row"><td><strong>4. วิเคราะห์เชื่อมโยงทฤษฎี</strong><br><small>อ้างอิงทฤษฎีอย่างน้อย 2 แนวคิด</small></td><td><textarea id="gibbs4" class="write-box tall" placeholder="เมื่อเชื่อมโยงกับทฤษฎี Big Five และหน้าต่างโจฮารี (หรือ Freud / Maslow / Rogers / Bandura)..."></textarea></td></tr>
+            <tr><td><strong>5. สรุปบทเรียน</strong><br><small>ข้อค้นพบสำคัญที่สุดเกี่ยวกับตนเอง</small></td><td><textarea id="gibbs5" class="write-box" placeholder="บทเรียนสำคัญที่ฉันได้เรียนรู้ในสัปดาห์นี้คือ..."></textarea></td></tr>
+            <tr><td><strong>6. แผนปฏิบัติการ</strong><br><small>แนวทางพัฒนาจริง 2 ข้อใน 2 สัปดาห์หน้า</small></td><td><textarea id="gibbs6" class="write-box" placeholder="ภายใน 2 สัปดาห์หน้า ฉันจะฝึก 1)... และ 2)..."></textarea></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="tbl-cap">ตารางที่ 2.7 เกณฑ์รูบิคประเมินการเขียนบันทึกสะท้อนความคิด (ผ่านขั้นต่ำระดับพอใช้ 5.0–6.9 คะแนน)</p>
+      <div class="tbl-wrap">
+        <table class="styled-tbl" style="font-size: 13.5px;">
+          <thead>
+            <tr>
+              <th style="width: 22%;">เกณฑ์การประเมิน</th>
+              <th>อ่อน (0–4.9)</th>
+              <th>พอใช้ (5.0–6.9)<br>(เกณฑ์ผ่าน)</th>
+              <th>ดี (7.0–8.4)</th>
+              <th>ดีมาก (8.5–10)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. ความครบถ้วนวงจร Gibbs</strong></td><td>เล่าเหตุการณ์สั้น ขาดเกินครึ่ง</td><td>ครบบางขั้น ขาดการวิเคราะห์</td><td>ครบ 6 ขั้นตอน ลำดับชัดเจน</td><td>ครบทุกขั้น ลุ่มลึก มีเหตุผล</td></tr>
+            <tr><td><strong>2. การเชื่อมโยงทฤษฎี</strong></td><td>ไม่อ้างอิงหรือคลาดเคลื่อน</td><td>อ้างอิง 1 แนวคิด ผิวเผิน</td><td>เชื่อมถูกต้อง 2 แนวคิด</td><td>เชื่อม 2+ แนวคิดสู่งานเกษตร</td></tr>
+            <tr><td><strong>3. แผนพัฒนาที่เป็นรูปธรรม</strong></td><td>ไม่มีแผนหรือกว้างเกินไป</td><td>มีแนวทางแต่ขาดวิธี/เวลา</td><td>ระบุวิธีปรับพฤติกรรมชัดเจน</td><td>เจาะจง วัดผลได้ ตรงจุดบอด</td></tr>
+            <tr><td><strong>4. ภาษาและความรับผิดชอบ</strong></td><td>สะกดผิดมากหรือส่งช้ามาก</td><td>พอเข้าใจได้ มีคำผิดบ้าง</td><td>ภาษาสุภาพ ถูกต้อง ตรงเวลา</td><td>สำนวนสละสลวย ตรงเวลา</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- แบบทดสอบหลังเรียน -->
+    <section class="card" id="posttest">
+      <h2 class="sec-title"><span class="sec-num">สอบ</span> แบบทดสอบหลังเรียนประจำบทที่ 2 (Post-test รวม 18 คะแนน)</h2>
+      <p>ตอนที่ 1 ปรนัย 8 ข้อ (8 คะแนน ตรวจคะแนนอัตโนมัติฝั่งเซิร์ฟเวอร์) และตอนที่ 2 อัตนัยกรณีศึกษา 2 ข้อ (10 คะแนน อาจารย์ตรวจให้คะแนนในระบบ)</p>
+
+      <h3 class="sub-title">ตอนที่ 1 แบบทดสอบปรนัย (เลือกคำตอบที่ถูกต้องที่สุดเพียงข้อเดียว ข้อละ 1 คะแนน)</h3>
+
+      <div class="q-card">
+        <div class="q-stem">1. รากศัพท์ภาษาละตินของคำว่า “บุคลิกภาพ” (Personality) คือคำว่า <em>Persona</em> ซึ่งมีความหมายดั้งเดิมว่าอย่างไร</div>
+        <ul class="q-options">
+          <li><label><input type="radio" name="q1" value="ก"><span>ก. ความรู้ความสามารถทางวิชาการที่ติดตัวบุคคลมาตั้งแต่กำเนิด</span></label></li>
+          <li><label><input type="radio" name="q1" value="ข"><span>ข. หน้ากากที่นักแสดงสวมใส่เพื่อสื่อถึงบทบาทและลักษณะนิสัยต่อหน้าผู้ชม</span></label></li>
+          <li><label><input type="radio" name="q1" value="ค"><span>ค. กฎเกณฑ์ทางศีลธรรมที่ใช้ควบคุมพฤติกรรมของสมาชิกในสังคม</span></label></li>
+          <li><label><input type="radio" name="q1" value="ง"><span>ง. สภาวะทางอารมณ์ที่เปลี่ยนแปลงไปตามสภาพแวดล้อมภายนอก</span></label></li>
+        </ul>
+      </div>
+
+      <div class="q-card">
+        <div class="q-stem">2. ปัจจัยใดที่มีบทบาทสำคัญที่สุดในการเปิดโอกาสให้นักศึกษาระดับอุดมศึกษาสามารถปรับเปลี่ยนและพัฒนาบุคลิกภาพให้สอดคล้องกับวิชาชีพได้จริง</div>
+        <ul class="q-options">
+          <li><label><input type="radio" name="q2" value="ก"><span>ก. โครงสร้างทางพันธุกรรมและระบบประสาทที่ถ่ายทอดจากบิดามารดา</span></label></li>
+          <li><label><input type="radio" name="q2" value="ข"><span>ข. ประสบการณ์การเรียนรู้ การฝึกปฏิบัติ การรับข้อมูลป้อนกลับ และการสะท้อนคิด</span></label></li>
+          <li><label><input type="radio" name="q2" value="ค"><span>ค. รูปร่างหน้าตาและส่วนสูงที่ถูกกำหนดไว้ตั้งแต่วัยรุ่น</span></label></li>
+          <li><label><input type="radio" name="q2" value="ง"><span>ง. ลำดับการเกิดภายในครอบครัวเพียงประการเดียว</span></label></li>
+        </ul>
+      </div>
+
+      <div class="q-card">
+        <div class="q-stem">3. ในการประชุมชาวบ้าน เกษตรกรท่านหนึ่งพูดตำหนิโครงการด้วยถ้อยคำรุนแรง นักส่งเสริมการเกษตรรู้สึกโกรธแต่อดกลั้นไว้แล้วรับฟังอย่างสงบพร้อมชี้แจงด้วยเหตุผลและข้อมูล พฤติกรรมดังกล่าวแสดงถึงการทำงานเด่นชัดของโครงสร้างทางจิตส่วนใดตามทฤษฎีของ Freud (1923/1961)</div>
+        <ul class="q-options">
+          <li><label><input type="radio" name="q3" value="ก"><span>ก. อิด (Id) ที่ยึดหลักความพึงพอใจ</span></label></li>
+          <li><label><input type="radio" name="q3" value="ข"><span>ข. อีโก้ (Ego) ที่ยึดหลักความเป็นจริงและเหตุผล</span></label></li>
+          <li><label><input type="radio" name="q3" value="ค"><span>ค. ซุปเปอร์อีโก้ (Superego) ที่ยึดหลักการลงโทษตนเอง</span></label></li>
+          <li><label><input type="radio" name="q3" value="ง"><span>ง. จิตไร้สำนึกที่ปฏิเสธความจริง</span></label></li>
+        </ul>
+      </div>
+
+      <div class="q-card">
+        <div class="q-stem">4. นักส่งเสริมการเกษตรที่มีนิสัยตรงต่อเวลา เตรียมเอกสารการอบรมครบถ้วน และติดตามผลหลังการถ่ายทอดความรู้อย่างสม่ำเสมอ สอดคล้องกับมิติใดในแบบจำลองบุคลิกภาพ 5 องค์ประกอบ (Costa &amp; McCrae, 1992)</div>
+        <ul class="q-options">
+          <li><label><input type="radio" name="q4" value="ก"><span>ก. การเปิดรับประสบการณ์ (Openness)</span></label></li>
+          <li><label><input type="radio" name="q4" value="ข"><span>ข. ความมีมโนธรรมและวินัย (Conscientiousness)</span></label></li>
+          <li><label><input type="radio" name="q4" value="ค"><span>ค. การแสดงตัวและเข้าสังคม (Extraversion)</span></label></li>
+          <li><label><input type="radio" name="q4" value="ง"><span>ง. ความอ่อนไหวทางอารมณ์ (Neuroticism)</span></label></li>
+        </ul>
+      </div>
+
+      <div class="q-card">
+        <div class="q-stem">5. ข้อใดตีความผลการสำรวจบุคลิกภาพแบบ Big Five ได้ถูกต้องตามหลักวิชาการมากที่สุด</div>
+        <ul class="q-options">
+          <li><label><input type="radio" name="q5" value="ก"><span>ก. ผู้ที่มีคะแนนด้านการแสดงตัว (Extraversion) ต่ำไม่สามารถฝึกพูดในที่สาธารณะให้เก่งได้</span></label></li>
+          <li><label><input type="radio" name="q5" value="ข"><span>ข. บุคคลที่มีความอ่อนไหวทางอารมณ์ (Neuroticism) สูงถือเป็นผู้มีปัญหาทางจิตเวช</span></label></li>
+          <li><label><input type="radio" name="q5" value="ค"><span>ค. ลักษณะบุคลิกภาพแต่ละมิติมิใช่การตัดสินว่าดีหรือไม่ดี แต่ช่วยให้รู้จักจุดแข็งและเลือกวิธีพัฒนาตนเองได้เหมาะสม</span></label></li>
+          <li><label><input type="radio" name="q5" value="ง"><span>ง. นักส่งเสริมการเกษตรทุกคนต้องมีคะแนนเต็มทุกมิติทั้ง 5 ด้านจึงจะทำงานกับชุมชนได้</span></label></li>
+        </ul>
+      </div>
+
+      <div class="q-card">
+        <div class="q-stem">6. ตามแนวคิดมนุษยนิยมของ Rogers (1961) สภาวะที่ภาพลักษณ์ที่บุคคลมองเห็นตนเองในปัจจุบัน (Real Self) สอดคล้องใกล้เคียงกับตัวตนที่ปรารถนาจะเป็น (Ideal Self) เรียกว่าอะไร และส่งผลต่อการสื่อสารอย่างไร</div>
+        <ul class="q-options">
+          <li><label><input type="radio" name="q6" value="ก"><span>ก. ความสอดคล้องกลมกลืน (Congruence) ทำให้สื่อสารอย่างมั่นใจและเป็นธรรมชาติ</span></label></li>
+          <li><label><input type="radio" name="q6" value="ข"><span>ข. ความขัดแย้งทางจิตใจ (Conflict) ทำให้ต้องเสแสร้งบุคลิกภาพต่อหน้าผู้อื่น</span></label></li>
+          <li><label><input type="radio" name="q6" value="ค"><span>ค. การเรียนรู้จากตัวแบบ (Modeling) ทำให้เลียนแบบผู้อื่นได้เหมือนทุกประการ</span></label></li>
+          <li><label><input type="radio" name="q6" value="ง"><span>ง. แรงขับสัญชาตญาณ (Instinct) ทำให้แสดงอารมณ์ออกไปอย่างอิสระโดยไม่ยั้งคิด</span></label></li>
+        </ul>
+      </div>
+
+      <div class="q-card">
+        <div class="q-stem">7. เหตุใดการเปิดโอกาสให้นักศึกษาฝึกพูดจากเรื่องสั้น 60 วินาทีให้สำเร็จก่อน แล้วจึงขยับไปสู่การนำเสนอรายงาน จึงช่วยสร้างความมั่นใจได้ดีที่สุดตามทฤษฎีของ Bandura (1997)</div>
+        <ul class="q-options">
+          <li><label><input type="radio" name="q7" value="ก"><span>ก. เพราะช่วยหลีกเลี่ยงการถูกประเมินผลด้วยเกณฑ์รูบิค</span></label></li>
+          <li><label><input type="radio" name="q7" value="ข"><span>ข. เพราะเป็นการสะสมประสบการณ์ความสำเร็จจริง (Mastery Experiences) ซึ่งเสริมสร้างการรับรู้ความสามารถของตนเอง (Self-Efficacy)</span></label></li>
+          <li><label><input type="radio" name="q7" value="ค"><span>ค. เพราะช่วยลดจำนวนชั่วโมงที่ต้องใช้ในการเตรียมตัวของนักศึกษา</span></label></li>
+          <li><label><input type="radio" name="q7" value="ง"><span>ง. เพราะเป็นวิธีเดียวในการเปลี่ยนแปลงลักษณะทางพันธุกรรมของบุคคล</span></label></li>
+        </ul>
+      </div>
+
+      <div class="q-card">
+        <div class="q-stem">8. นักศึกษาคนหนึ่งไม่เคยรู้ตัวมาก่อนว่าตนเองมักพูดคำว่า “แบบว่า” ซ้ำ ๆ และยืนกอดอกขณะอธิบายงาน จนกระทั่งเพื่อนในกลุ่มสะท้อนให้ฟังในกิจกรรมหน้าต่างโจฮารี พฤติกรรมดังกล่าวเดิมอยู่ในพื้นที่ใด และวิธีการใดช่วยลดพื้นที่นี้ได้ (Luft &amp; Ingham, 1955)</div>
+        <ul class="q-options">
+          <li><label><input type="radio" name="q8" value="ก"><span>ก. พื้นที่เปิดเผย (Open Area) — ลดได้ด้วยการหลีกเลี่ยงการสนทนา</span></label></li>
+          <li><label><input type="radio" name="q8" value="ข"><span>ข. พื้นที่ซ่อนเร้น (Hidden Area) — ลดได้ด้วยการเก็บความรู้สึกไว้คนเดียว</span></label></li>
+          <li><label><input type="radio" name="q8" value="ค"><span>ค. พื้นที่จุดบอด (Blind Area) — ลดได้ด้วยการเปิดใจรับข้อมูลป้อนกลับ (Feedback) จากผู้อื่น</span></label></li>
+          <li><label><input type="radio" name="q8" value="ง"><span>ง. พื้นที่ลึกลับ (Unknown Area) — ลดได้ด้วยการท่องจำตำราเพียงอย่างเดียว</span></label></li>
+        </ul>
+      </div>
+
+      <h3 class="sub-title">ตอนที่ 2 แบบทดสอบอัตนัยประยุกต์กรณีศึกษา (ข้อละ 5 คะแนน รวม 10 คะแนน)</h3>
+      <div class="story-box">
+        <div class="story-title">กรณีศึกษา นายธนากร</div>
+        นายธนากร เป็นนักศึกษาส่งเสริมการเกษตรชั้นปีที่ 2 ที่มีนิสัยละเอียดรอบคอบ ตั้งใจเรียน และชอบศึกษาเทคโนโลยีเกษตรใหม่ ๆ แต่เป็นคนค่อนข้างเก็บตัว (Introvert) ไม่กล้าแสดงความเห็นในกลุ่ม และมักกังวลว่าตนเองพูดไม่เก่งเหมือนเพื่อนคนอื่น จึงมักหลีกเลี่ยงการเป็นผู้นำเสนอผลงานหน้าชั้นเรียน เมื่อเพื่อนในกลุ่มให้ข้อมูลป้อนกลับว่า “ธนากรอธิบายเรื่องโรคพืชได้ละเอียดและน้ำเสียงนุ่มนวลมาก เพียงแต่ยังพูดเสียงเบาและไม่ค่อยสบตาผู้ฟัง” นายธนากรจึงเริ่มอยากพัฒนาตนเอง
+      </div>
+
+      <div class="q-card">
+        <div class="q-stem">9. จากกรณีศึกษาข้างต้น จงวิเคราะห์บุคลิกภาพของนายธนากรโดยใช้กรอบทฤษฎีอย่างน้อย 2 ทฤษฎีที่เรียนในบทที่ 2 (เช่น แบบจำลอง Big Five หน้าต่างโจฮารี หรือทฤษฎีมนุษยนิยม) พร้อมชี้ให้เห็นทั้งจุดแข็งและประเด็นที่ควรพัฒนา (5 คะแนน)</div>
+        <textarea id="q9" class="write-box tall" placeholder="พิมพ์คำตอบข้อ 9 ที่นี่..."></textarea>
+      </div>
+
+      <div class="q-card">
+        <div class="q-stem">10. จงประยุกต์ใช้แนวคิดการรับรู้ความสามารถของตนเองของ Bandura (1997) ร่วมกับวงจรการสะท้อนคิดของ Gibbs (1988) เพื่อเสนอแนวทางพัฒนาบุคลิกภาพและความมั่นใจในการพูดให้นายธนากรอย่างเป็นรูปธรรมอย่างน้อย 3 ขั้นตอน (5 คะแนน)</div>
+        <textarea id="q10" class="write-box tall" placeholder="พิมพ์คำตอบข้อ 10 ที่นี่..."></textarea>
+      </div>
+
+      <!-- ปุ่มส่งใบงานและตรวจคะแนน -->
+      <div class="submit-panel no-print">
+        <h3>ส่งใบงานและแบบทดสอบบทที่ 2 เข้าสู่ระบบเก็บคะแนน</h3>
+        <div class="submit-progress" id="progressText">ความคืบหน้าแบบทดสอบปรนัย 0 / 8 ข้อ | ระบบบันทึกข้อความชั่วคราวในเครื่องอัตโนมัติ</div>
+        <button type="button" class="btn-submit" id="btnSubmit">ส่งใบงานและตรวจคะแนนทันที</button>
+        <div class="result-banner" id="resultBanner"></div>
+      </div>
+
+      <div class="tip-box" style="margin-top: 20px;">
+        <strong>นัดหมายสัปดาห์ที่ 3 (วันพุธที่ 16 ธันวาคม 2569 เวลา 13.00–17.30 น. ห้องเรียน 2205)</strong><br>
+        บทที่ 3 การปรับปรุงบุคลิกภาพภายนอก (กิริยาท่าทาง การยืน เดิน นั่ง และการแต่งกายตามกาลเทศะ) ขอให้นักศึกษาแต่งกายชุดนักศึกษาสุภาพเรียบร้อยตามระเบียบและสวมรองเท้าหุ้มส้นเพื่อร่วมฝึกปฏิบัติในชั้นเรียน
+      </div>
+    </section>
+
+    <!-- เอกสารอ้างอิง -->
+    <section class="card">
+      <h2 class="sec-title"><span class="sec-num">อ้างอิง</span> เอกสารอ้างอิงประจำบทที่ 2</h2>
+      <ul class="ref-list">
+        <li>ทิศนา แขมมณี. (2560). <em>ศาสตร์การสอน: องค์ความรู้เพื่อการจัดกระบวนการเรียนรู้ที่มีประสิทธิภาพ</em> (พิมพ์ครั้งที่ 21). สำนักพิมพ์แห่งจุฬาลงกรณ์มหาวิทยาลัย.</li>
+        <li>ปราณี สุรสิทธิ์. (2556). <em>การพัฒนาบุคลิกภาพเพื่องานนิเทศศาสตร์</em> (พิมพ์ครั้งที่ 3). แสงดาว.</li>
+        <li>Allport, G. W. (1961). <em>Pattern and growth in personality</em>. Holt, Rinehart and Winston.</li>
+        <li>Anderson, L. W., &amp; Krathwohl, D. R. (Eds.). (2001). <em>A taxonomy for learning, teaching, and assessing: A revision of Bloom's taxonomy of educational objectives</em>. Longman.</li>
+        <li>Bandura, A. (1986). <em>Social foundations of thought and action: A social cognitive theory</em>. Prentice-Hall.</li>
+        <li>Bandura, A. (1997). <em>Self-efficacy: The exercise of control</em>. W. H. Freeman.</li>
+        <li>Biggs, J., &amp; Tang, C. (2011). <em>Teaching for quality learning at university: What the student does</em> (4th ed.). McGraw-Hill / Open University Press.</li>
+        <li>Brookhart, S. M. (2013). <em>How to create and use rubrics for formative assessment and grading</em>. ASCD.</li>
+        <li>Costa, P. T., Jr., &amp; McCrae, R. R. (1992). <em>Revised NEO Personality Inventory (NEO-PI-R) and NEO Five-Factor Inventory (NEO-FFI) professional manual</em>. Psychological Assessment Resources.</li>
+        <li>Feist, J., Feist, G. J., &amp; Roberts, T.-A. (2018). <em>Theories of personality</em> (9th ed.). McGraw-Hill Education.</li>
+        <li>Freud, S. (1961). <em>The ego and the id</em> (J. Strachey, Ed. &amp; Trans.). W. W. Norton. (Original work published 1923)</li>
+        <li>Gibbs, G. (1988). <em>Learning by doing: A guide to teaching and learning methods</em>. Further Education Unit, Oxford Polytechnic.</li>
+        <li>Gosling, S. D., Rentfrow, P. J., &amp; Swann, W. B., Jr. (2003). A very brief measure of the Big-Five personality domains. <em>Journal of Research in Personality</em>, 37(6), 504–528.</li>
+        <li>Luft, J., &amp; Ingham, H. (1955). The Johari Window, a graphic model of interpersonal awareness. <em>Proceedings of the Western Training Laboratory in Group Development</em>. University of California, Los Angeles.</li>
+        <li>Maslow, A. H. (1970). <em>Motivation and personality</em> (2nd ed.). Harper &amp; Row.</li>
+        <li>Rogers, C. R. (1961). <em>On becoming a person: A therapist's view of psychotherapy</em>. Houghton Mifflin.</li>
+        <li>Schön, D. A. (1983). <em>The reflective practitioner: How professionals think in action</em>. Basic Books.</li>
+      </ul>
+      <footer class="doc-foot">
+        <span>เอกสารประกอบการสอนออนไลน์ รายวิชา 713221-167 บทที่ 2</span>
+        <span>อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์ ภาคการศึกษาที่ 2 ปีการศึกษา 2569</span>
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      // ==================== ตั้งค่าลิงก์ Google Apps Script ====================
+      // นำ Web App URL เดิมจากไฟล์ worksheet-week1.html มาวางแทนข้อความด้านล่างนี้
+      const APPS_SCRIPT_URL = 'วาง_WEB_APP_URL_ของคุณที่นี่';
+      const WEEK_KEY = 'Week2';
+      const DRAFT_KEY = '713221_167_week2_draft_v1';
+
+      const bfMap = {
+        O: { items: [5, 10], el: document.getElementById('scO'), bar: document.getElementById('barO'), name: 'การเปิดรับประสบการณ์ (O)' },
+        C: { items: [3, 8],  el: document.getElementById('scC'), bar: document.getElementById('barC'), name: 'ความมีมโนธรรมและวินัย (C)' },
+        E: { items: [1, 6],  el: document.getElementById('scE'), bar: document.getElementById('barE'), name: 'การแสดงตัวและเข้าสังคม (E)' },
+        A: { items: [7, 2],  el: document.getElementById('scA'), bar: document.getElementById('barA'), name: 'ความเอื้ออาทรและร่วมมือ (A)' },
+        N: { items: [4, 9],  el: document.getElementById('scN'), bar: document.getElementById('barN'), name: 'ความอ่อนไหวทางอารมณ์ (N)' }
+      };
+
+      let latestBfSummary = '';
+      let latestBfTopTrait = '';
+
+      function readBfVal(q) {
+        const inp = document.querySelector('input[name="bf' + q + '"]:checked');
+        if (!inp) return null;
+        const v = parseInt(inp.value, 10);
+        return inp.getAttribute('data-rev') === '1' ? (6 - v) : v;
+      }
+
+      function recalcBigFive() {
+        const scores = {};
+        let done = 0;
+        const summaryParts = [];
+
+        Object.keys(bfMap).forEach(function (k) {
+          const a = readBfVal(bfMap[k].items[0]);
+          const b = readBfVal(bfMap[k].items[1]);
+          if (a !== null && b !== null) {
+            const avg = (a + b) / 2;
+            scores[k] = avg;
+            bfMap[k].el.textContent = avg.toFixed(1) + ' / 5.0';
+            bfMap[k].bar.style.width = ((avg / 5) * 100) + '%';
+            summaryParts.push(k + '=' + avg.toFixed(1));
+            done++;
+          } else {
+            bfMap[k].el.textContent = '-';
+            bfMap[k].bar.style.width = '0%';
+          }
+        });
+
+        latestBfSummary = summaryParts.join(', ');
+        const noteEl = document.getElementById('summaryNote');
+        if (done === 5) {
+          const top = ['O', 'C', 'E', 'A'].reduce(function (best, cur) {
+            return scores[cur] > scores[best] ? cur : best;
+          }, 'O');
+          latestBfTopTrait = bfMap[top].name + ' (' + scores[top].toFixed(1) + ')';
+          noteEl.innerHTML = '<strong>สรุปจุดแข็งเด่นของคุณ</strong> มิติ <strong>' + latestBfTopTrait + '</strong> นำผลคะแนนทั้ง 5 มิตินี้ไปเชื่อมโยงในใบกิจกรรมที่ 2.3 ได้เลย';
+        } else {
+          latestBfTopTrait = '';
+          noteEl.textContent = 'ตอบแบบสำรวจ Big Five แล้ว ' + (document.querySelectorAll('.bf-radio:checked').length) + ' / 10 ข้อ';
+        }
+      }
+
+      function updateProgress() {
+        let mcqDone = 0;
+        for (let i = 1; i <= 8; i++) {
+          if (document.querySelector('input[name="q' + i + '"]:checked')) mcqDone++;
+        }
+        document.getElementById('progressText').textContent =
+          'ความคืบหน้าแบบทดสอบปรนัย ' + mcqDone + ' / 8 ข้อ | ระบบบันทึกข้อความชั่วคราวในเครื่องอัตโนมัติ';
+      }
+
+      // ระบบบันทึกฉบับร่างอัตโนมัติในเครื่องนักศึกษา (กันข้อมูลหายเวลารีเฟรช)
+      const textIds = [
+        'studentId', 'studentName', 'studentGroup', 'bfNotes',
+        'johariOpen', 'johariBlind', 'johariHidden', 'johariUnknown',
+        'gibbs1', 'gibbs2', 'gibbs3', 'gibbs4', 'gibbs5', 'gibbs6', 'q9', 'q10'
+      ];
+
+      function saveDraft() {
+        try {
+          const draft = { texts: {}, radios: {} };
+          textIds.forEach(function (id) {
+            const el = document.getElementById(id);
+            if (el) draft.texts[id] = el.value;
+          });
+          document.querySelectorAll('input[type="radio"]:checked').forEach(function (r) {
+            draft.radios[r.name] = r.value;
+          });
+          localStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+        } catch (e) {}
+      }
+
+      function loadDraft() {
+        try {
+          const raw = localStorage.getItem(DRAFT_KEY);
+          if (!raw) return;
+          const draft = JSON.parse(raw);
+          if (draft.texts) {
+            Object.keys(draft.texts).forEach(function (id) {
+              const el = document.getElementById(id);
+              if (el) el.value = draft.texts[id];
+            });
+          }
+          if (draft.radios) {
+            Object.keys(draft.radios).forEach(function (name) {
+              const r = document.querySelector('input[name="' + name + '"][value="' + draft.radios[name] + '"]');
+              if (r) r.checked = true;
+            });
+          }
+        } catch (e) {}
+      }
+
+      // ตรวจสอบสถานะการส่งงานจาก Google Apps Script (doGet)
+      document.getElementById('btnCheckStatus').addEventListener('click', async function () {
+        const studentId = document.getElementById('studentId').value.trim();
+        const msgEl = document.getElementById('checkStatusMsg');
+        if (!studentId) {
+          msgEl.style.color = '#b91c1c';
+          msgEl.textContent = 'กรุณากรอกรหัสนักศึกษาก่อนตรวจสอบสถานะ';
+          return;
+        }
+        if (APPS_SCRIPT_URL.indexOf('http') !== 0) {
+          msgEl.style.color = '#b91c1c';
+          msgEl.textContent = 'ยังไม่ได้ตั้งค่าลิงก์ APPS_SCRIPT_URL ในโค้ด HTML';
+          return;
+        }
+        msgEl.style.color = '#1b4d3e';
+        msgEl.textContent = 'กำลังตรวจสอบข้อมูลในระบบ...';
+        try {
+          const res = await fetch(APPS_SCRIPT_URL + '?week=' + encodeURIComponent(WEEK_KEY) + '&studentId=' + encodeURIComponent(studentId));
+          const json = await res.json();
+          if (json.submitted) {
+            msgEl.style.color = '#15803d';
+            msgEl.textContent = 'ส่งงานแล้ว ' + json.count + ' ครั้ง (ล่าสุด ' + json.submittedAt + ') คะแนนปรนัย ' + json.mcqScore + ' / ' + json.mcqTotal + ' คะแนน';
+          } else {
+            msgEl.style.color = '#92400e';
+            msgEl.textContent = 'ยังไม่พบประวัติการส่งงานสัปดาห์ที่ 2 ของรหัส ' + studentId;
+          }
+        } catch (err) {
+          msgEl.style.color = '#b91c1c';
+          msgEl.textContent = 'ไม่สามารถเชื่อมต่อระบบได้ในขณะนี้ กรุณาลองใหม่อีกครั้ง';
+        }
+      });
+
+      // ส่งใบงานและตรวจคะแนนไปยัง Google Apps Script (doPost)
+      document.getElementById('btnSubmit').addEventListener('click', async function () {
+        const btn = this;
+        const banner = document.getElementById('resultBanner');
+        const studentId = document.getElementById('studentId').value.trim();
+        const studentName = document.getElementById('studentName').value.trim();
+        const studentGroup = document.getElementById('studentGroup').value.trim() || '-';
+
+        if (!studentId || !studentName) {
+          banner.className = 'result-banner error';
+          banner.innerHTML = '<strong>กรุณากรอกข้อมูลไม่ครบถ้วน</strong> โปรดระบุรหัสนักศึกษาและชื่อ–สกุลในกรอบข้อมูลนักศึกษาด้านบนก่อนส่งงาน';
+          document.getElementById('studentId').focus();
+          return;
+        }
+
+        if (APPS_SCRIPT_URL.indexOf('http') !== 0) {
+          banner.className = 'result-banner error';
+          banner.innerHTML = '<strong>ยังไม่ได้เชื่อมต่อระบบหลังบ้าน</strong> อาจารย์ผู้สอนกรุณาวาง Web App URL ในตัวแปร APPS_SCRIPT_URL ก่อนใช้งาน';
+          return;
+        }
+
+        const mcqAnswers = {};
+        let answeredCount = 0;
+        for (let i = 1; i <= 8; i++) {
+          const sel = document.querySelector('input[name="q' + i + '"]:checked');
+          mcqAnswers['q' + i] = sel ? sel.value : '';
+          if (sel) answeredCount++;
+        }
+
+        if (answeredCount < 8) {
+          if (!confirm('คุณยังทำข้อสอบปรนัยไม่ครบ (ทำแล้ว ' + answeredCount + ' จาก 8 ข้อ) ยืนยันที่จะส่งใบงานตอนนี้หรือไม่?')) {
+            return;
+          }
+        }
+
+        const payload = {
+          week: WEEK_KEY,
+          studentId: studentId,
+          studentName: studentName,
+          studentGroup: studentGroup,
+          bfScores: latestBfSummary || 'ยังทำไม่ครบ 10 ข้อ',
+          bfTopTrait: latestBfTopTrait || '-',
+          bfNotes: document.getElementById('bfNotes').value.trim(),
+          johariOpen: document.getElementById('johariOpen').value.trim(),
+          johariBlind: document.getElementById('johariBlind').value.trim(),
+          johariHidden: document.getElementById('johariHidden').value.trim(),
+          johariUnknown: document.getElementById('johariUnknown').value.trim(),
+          gibbs1: document.getElementById('gibbs1').value.trim(),
+          gibbs2: document.getElementById('gibbs2').value.trim(),
+          gibbs3: document.getElementById('gibbs3').value.trim(),
+          gibbs4: document.getElementById('gibbs4').value.trim(),
+          gibbs5: document.getElementById('gibbs5').value.trim(),
+          gibbs6: document.getElementById('gibbs6').value.trim(),
+          mcqAnswers: mcqAnswers,
+          q9: document.getElementById('q9').value.trim(),
+          q10: document.getElementById('q10').value.trim()
+        };
+
+        btn.disabled = true;
+        btn.textContent = 'กำลังบันทึกข้อมูลและตรวจคะแนน...';
+        banner.className = 'result-banner';
+        banner.style.display = 'none';
+
+        try {
+          const response = await fetch(APPS_SCRIPT_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          });
+          const res = await response.json();
+          if (res.ok || res.success) {
+            banner.className = 'result-banner success';
+            banner.innerHTML =
+              '<strong>บันทึกใบงานบทที่ 2 เรียบร้อยแล้ว!</strong><br>' +
+              'รหัสนักศึกษา: ' + res.studentId + ' (ส่งครั้งที่ ' + res.attempt + ')<br>' +
+              'วันเวลาที่บันทึก: ' + res.submittedAt + '<br>' +
+              '<strong>คะแนนแบบทดสอบปรนัย: ' + res.mcqScore + ' / ' + res.mcqTotal + ' คะแนน</strong><br>' +
+              '<small>สำหรับใบกิจกรรม 2.3 และข้อสอบอัตนัย (ข้อ 9–10) อาจารย์จะตรวจประเมินและรวมคะแนนในระบบต่อไป</small>';
+          } else {
+            throw new Error(res.message || 'ไม่สามารถบันทึกข้อมูลได้');
+          }
+        } catch (err) {
+          banner.className = 'result-banner error';
+          banner.innerHTML = '<strong>เกิดข้อผิดพลาดในการส่งข้อมูล</strong> ' + err.message + ' กรุณาลองกดส่งอีกครั้ง';
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'ส่งใบงานและตรวจคะแนนทันที';
+        }
+      });
+
+      // ผูกเหตุการณ์และโหลดฉบับร่าง
+      loadDraft();
+      recalcBigFive();
+      updateProgress();
+
+      document.querySelectorAll('.bf-radio').forEach(function (r) {
+        r.addEventListener('change', function () { recalcBigFive(); saveDraft(); });
+      });
+      document.querySelectorAll('input[type="radio"]:not(.bf-radio)').forEach(function (r) {
+        r.addEventListener('change', function () { updateProgress(); saveDraft(); });
+      });
+      textIds.forEach(function (id) {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', saveDraft);
+      });
+    })();
+  </script>
+</body>
+</html>
