@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เอกสารประกอบการสอน บทที่ 3 (สัปดาห์ที่ 3) | รายวิชา 713221-167</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: "SarabunHandout";
+      src: local("TH SarabunPSK"), local("TH Sarabun New");
+      font-weight: 400;
+      font-style: normal;
+      size-adjust: 128%;
+    }
+    @font-face {
+      font-family: "SarabunHandout";
+      src: local("TH SarabunPSK Bold"), local("TH Sarabun New Bold");
+      font-weight: 700;
+      font-style: normal;
+      size-adjust: 128%;
+    }
+    @font-face {
+      font-family: "SarabunHandout";
+      src: local("TH SarabunPSK Italic"), local("TH Sarabun New Italic");
+      font-weight: 400;
+      font-style: italic;
+      size-adjust: 128%;
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      padding: 20px 12px 40px 12px;
+      background-color: #efefef;
+      color: #181818;
+      font-family: "SarabunHandout", "Sarabun", "TH SarabunPSK", "TH Sarabun New", sans-serif;
+      font-size: 16.5px;
+      line-height: 1.8;
+      letter-spacing: 0;
+      word-break: normal;
+      overflow-wrap: break-word;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 0 auto 12px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 14.5px;
+      color: #333333;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-plain {
+      font-family: "SarabunHandout", "Sarabun", "TH SarabunPSK", "TH Sarabun New", sans-serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      background-color: #ffffff;
+      color: #181818;
+      border: 1px solid #333333;
+      cursor: pointer;
+    }
+    .btn-plain:hover { background-color: #e6e6e6; }
+    .btn-plain:disabled { opacity: 0.6; cursor: not-allowed; }
+    .btn-primary {
+      background-color: #1f4e3d;
+      color: #ffffff;
+      border-color: #1f4e3d;
+    }
+    .btn-primary:hover { background-color: #163a2d; }
+
+    .paper {
+      max-width: 210mm;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 22mm 20mm 22mm 24mm;
+      border: 1px solid #cccccc;
+    }
+
+    .doc-head {
+      text-align: center;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 2px solid #181818;
+    }
+    .doc-course { font-size: 15.5px; font-weight: 700; margin: 0 0 4px 0; line-height: 1.5; }
+    .doc-title { font-size: 20.5px; font-weight: 700; margin: 0 0 6px 0; line-height: 1.45; color: #111111; }
+    .doc-meta { font-size: 14.5px; color: #2b2b2b; margin: 0 0 2px 0; line-height: 1.55; }
+
+    .holiday-notice {
+      border: 1px solid #333333;
+      border-left: 4px solid #181818;
+      background-color: #f8f8f6;
+      padding: 12px 15px;
+      margin: 0 0 20px 0;
+      font-size: 15.5px;
+      line-height: 1.75;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .holiday-notice-title {
+      font-weight: 700;
+      margin: 0 0 5px 0;
+      color: #111111;
+    }
+    .deadline-highlight {
+      margin: 8px 0 0 0;
+      padding: 7px 10px;
+      background-color: #ffffff;
+      border: 1px solid #1f4e3d;
+      color: #163a2d;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    section { margin-bottom: 24px; }
+    section:last-of-type { margin-bottom: 0; }
+
+    h2 {
+      font-size: 18.5px;
+      font-weight: 700;
+      margin: 0 0 11px 0;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #222222;
+      line-height: 1.5;
+      color: #111111;
+    }
+    h3 { font-size: 17px; font-weight: 700; margin: 18px 0 7px 0; line-height: 1.55; color: #1a1a1a; }
+    p { margin: 0 0 10px 0; text-align: left; line-height: 1.8; }
+    p.indent { text-indent: 1.25cm; }
+    ul, ol { margin: 4px 0 11px 0; padding-left: 1.15cm; }
+    li { margin-bottom: 6px; line-height: 1.76; }
+    li:last-child { margin-bottom: 0; }
+
+    .teacher-talk {
+      border-left: 3px solid #1f4e3d;
+      background-color: #f6faf8;
+      padding: 10px 14px;
+      margin: 12px 0 14px 0;
+      font-size: 15.5px;
+      line-height: 1.76;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .teacher-talk-label {
+      font-weight: 700;
+      color: #1f4e3d;
+      margin: 0 0 4px 0;
+    }
+
+    .example-box {
+      border: 1px solid #444444;
+      background-color: #fafafa;
+      padding: 11px 15px;
+      margin: 11px 0 15px 0;
+      font-size: 15.5px;
+      line-height: 1.75;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .example-title { font-weight: 700; margin: 0 0 5px 0; text-decoration: underline; }
+
+    .note-box {
+      border-top: 1px solid #333333;
+      border-bottom: 1px solid #333333;
+      background-color: #f7f7f7;
+      padding: 10px 14px;
+      margin: 14px 0 15px 0;
+      font-size: 15.5px;
+      line-height: 1.74;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .figure-box {
+      border: 1px solid #cccccc;
+      background-color: #ffffff;
+      padding: 14px 12px 10px 12px;
+      margin: 14px 0 16px 0;
+      text-align: center;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .figure-box svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .figure-cap {
+      font-size: 14.5px;
+      color: #2b2b2b;
+      margin: 8px 0 0 0;
+      line-height: 1.55;
+      text-align: center;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 12px 0 16px 0;
+    }
+    .video-card {
+      border: 1px solid #b8b8b8;
+      background-color: #fcfcfc;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .video-frame {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      background-color: #111111;
+      overflow: hidden;
+    }
+    .video-frame iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .video-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.48;
+      color: #111111;
+    }
+    .video-meta {
+      font-size: 13.5px;
+      color: #444444;
+      margin: 0;
+      line-height: 1.5;
+    }
+    .video-guide {
+      font-size: 14px;
+      color: #222222;
+      margin: 0;
+      line-height: 1.58;
+    }
+    .video-link {
+      font-size: 13.5px;
+      color: #1f4e3d;
+      font-weight: 700;
+      text-decoration: underline;
+      word-break: break-all;
+    }
+
+    .tbl-cap { font-size: 15.5px; margin: 14px 0 6px 0; line-height: 1.55; }
+    .tbl-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 4px 0 15px 0; }
+
+    table.plain-tbl { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.62; }
+    table.plain-tbl th, table.plain-tbl td { border: 1px solid #222222; padding: 7px 9px; vertical-align: top; text-align: left; }
+    table.plain-tbl th { background-color: #ededed; font-weight: 700; text-align: center; vertical-align: middle; }
+    table.plain-tbl td.center { text-align: center; vertical-align: middle; }
+    table.plain-tbl tr.sub-row td { background-color: #f7f7f7; }
+
+    table.rubric-tbl { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.54; }
+    table.rubric-tbl th, table.rubric-tbl td { border: 1px solid #222222; padding: 6px 7px; vertical-align: top; text-align: left; }
+    table.rubric-tbl th { background-color: #ededed; font-weight: 700; text-align: center; vertical-align: middle; }
+
+    .student-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin: 8px 0 15px 0;
+      padding: 9px 11px;
+      border: 1px solid #444444;
+      font-size: 15.5px;
+    }
+    .student-line label { display: inline-flex; align-items: baseline; gap: 6px; flex: 1 1 200px; }
+
+    .dot-input {
+      font-family: "SarabunHandout", "Sarabun", "TH SarabunPSK", "TH Sarabun New", sans-serif;
+      font-size: 15px;
+      border: none;
+      border-bottom: 1px dotted #222222;
+      background: transparent;
+      color: #111111;
+      flex: 1;
+      min-width: 90px;
+      padding: 1px 4px;
+    }
+    .dot-input:focus { outline: none; border-bottom: 1px solid #111111; }
+
+    .chk-radio { width: 16px; height: 16px; cursor: pointer; accent-color: #1f4e3d; }
+
+    .write-box {
+      width: 100%;
+      min-height: 64px;
+      font-family: "SarabunHandout", "Sarabun", "TH SarabunPSK", "TH Sarabun New", sans-serif;
+      font-size: 15px;
+      line-height: 1.68;
+      color: #111111;
+      background-color: #ffffff;
+      border: 1px solid #bbbbbb;
+      padding: 6px 8px;
+      resize: vertical;
+    }
+    .write-box.tall { min-height: 88px; }
+    .write-box:focus { outline: none; border-color: #1f4e3d; }
+
+    .calc-note { font-size: 14.5px; color: #1f4e3d; font-weight: 700; margin: 4px 0 12px 0; line-height: 1.65; }
+
+    .q-block { margin-bottom: 14px; break-inside: avoid; page-break-inside: avoid; }
+    .q-stem { margin: 0 0 5px 0; padding-left: 0.75cm; text-indent: -0.75cm; line-height: 1.72; }
+    .q-list { list-style: none; margin: 0; padding-left: 1.15cm; }
+    .q-list li { margin-bottom: 4px; line-height: 1.68; }
+    .q-list label { display: inline-flex; align-items: flex-start; gap: 7px; cursor: pointer; }
+    .q-list input[type="radio"] { margin-top: 5px; accent-color: #1f4e3d; }
+
+    .q-feedback {
+      margin: 5px 0 0 1.15cm;
+      padding: 5px 9px;
+      font-size: 14px;
+      line-height: 1.58;
+      border-left: 3px solid #666666;
+      background-color: #f7f7f7;
+      display: none;
+    }
+    .q-feedback.correct { border-left-color: #1f6b43; background-color: #f2faf5; color: #16492d; }
+    .q-feedback.wrong { border-left-color: #9e2a2b; background-color: #fdf4f4; color: #6e1c1d; }
+
+    .submit-panel {
+      border: 2px solid #1f4e3d;
+      background-color: #f6faf8;
+      padding: 15px 16px;
+      margin: 18px 0 16px 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .submit-panel-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: #163a2d;
+      margin: 0 0 6px 0;
+    }
+    .pledge-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      margin: 10px 0 12px 0;
+      font-size: 15px;
+      line-height: 1.65;
+      cursor: pointer;
+    }
+    .pledge-row input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      margin-top: 4px;
+      accent-color: #1f4e3d;
+      flex-shrink: 0;
+    }
+    .submit-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-submit-lg {
+      font-size: 16px;
+      padding: 9px 20px;
+    }
+    .submit-status {
+      margin-top: 12px;
+      padding: 10px 13px;
+      font-size: 15px;
+      line-height: 1.7;
+      display: none;
+    }
+    .submit-status.ok {
+      border: 1px solid #1f6b43;
+      background-color: #edf8f1;
+      color: #14432a;
+    }
+    .submit-status.err {
+      border: 1px solid #9e2a2b;
+      background-color: #fdf2f2;
+      color: #721c1d;
+    }
+    .submit-status.info {
+      border: 1px solid #1f4e3d;
+      background-color: #ffffff;
+      color: #181818;
+    }
+
+    .ref-list { margin: 6px 0 0 0; padding: 0; list-style: none; }
+    .ref-list li { padding-left: 1.25cm; text-indent: -1.25cm; font-size: 14.5px; line-height: 1.66; margin-bottom: 6px; }
+
+    .doc-foot {
+      margin-top: 22px;
+      padding-top: 9px;
+      border-top: 1px solid #666666;
+      font-size: 13.5px;
+      color: #333333;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    @media screen and (max-width: 768px) {
+      body { padding: 8px 6px 28px 6px; font-size: 15.5px; }
+      .paper { padding: 16px 12px; }
+      .video-grid { grid-template-columns: 1fr; }
+      table.plain-tbl, table.rubric-tbl { min-width: 520px; }
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 20mm 18mm 20mm 22mm;
+      @bottom-center {
+        content: "หน้า " counter(page) " จาก " counter(pages);
+        font-family: "SarabunHandout", "Sarabun", "TH SarabunPSK", "TH Sarabun New", sans-serif;
+        font-size: 10pt;
+        color: #222222;
+      }
+    }
+
+    @media print {
+      body { background-color: #ffffff; padding: 0; font-size: 11.5pt; line-height: 1.6; }
+      .toolbar, .no-print, .video-frame, .submit-panel, .q-feedback { display: none !important; }
+      .paper { max-width: none; width: 100%; padding: 0; border: none; margin: 0; }
+      .tbl-wrap { overflow: visible; }
+      table.plain-tbl, table.rubric-tbl { min-width: 0; font-size: 10pt; line-height: 1.48; }
+      .example-box, .note-box, .teacher-talk, .holiday-notice, .video-card { background-color: #ffffff; }
+      .write-box { border: none; border-bottom: 1px dotted #444444; resize: none; font-size: 10.5pt; }
+      thead { display: table-header-group; }
+      tr, .example-box, .note-box, .q-block, .figure-box, .video-card { break-inside: avoid; page-break-inside: avoid; }
+      h2, h3, .tbl-cap { break-after: avoid; page-break-after: avoid; }
+      .page-break { break-before: page; page-break-before: always; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <span>เอกสารประกอบการสอน บทที่ 3 (สัปดาห์ที่ 3) | รายวิชา 713221-167</span>
+    <div class="toolbar-actions">
+      <button type="button" class="btn-plain" onclick="clearSavedDraft()">ล้างข้อมูลที่พิมพ์ไว้</button>
+      <button type="button" class="btn-plain btn-primary" onclick="window.print()">พิมพ์ / บันทึกเป็น PDF (A4)</button>
+    </div>
+  </div>
+
+  <main class="paper">
+    <header class="doc-head">
+      <p class="doc-course">เอกสารประกอบการสอนสำหรับนักศึกษา รายวิชา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ</p>
+      <h1 class="doc-title">บทที่ 3 (สัปดาห์ที่ 3) การปรับปรุงบุคลิกภาพภายนอก กิริยาท่าทาง และการแต่งกาย</h1>
+      <p class="doc-meta">หน่วยกิต 3 (2-3-4) หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาส่งเสริมการเกษตร คณะสัตวศาสตร์และเทคโนโลยีการเกษตร</p>
+      <p class="doc-meta">มหาวิทยาลัยศิลปากร วิทยาเขตสารสนเทศเพชรบุรี ภาคการศึกษาที่ 2 ปีการศึกษา 2569</p>
+      <p class="doc-meta">ผู้สอน อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์ | รูปแบบการเรียนสัปดาห์ที่ 3: เรียนรู้และฝึกปฏิบัติด้วยตนเอง (Self-Paced Learning)</p>
+    </header>
+
+    <div class="holiday-notice">
+      <p class="holiday-notice-title">แจ้งปรับรูปแบบการเรียนและกำหนดส่งงานสัปดาห์ที่ 3 (วันพุธที่ 16 ธันวาคม 2569)</p>
+      <p style="margin-bottom: 6px;">เนื่องจากวันพุธที่ 16 ธันวาคม 2569 เป็น <strong>วันหยุดราชการกรณีพิเศษ</strong> เนื่องในพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง รายวิชาจึง <strong>งดการเรียนการสอนในห้องเรียน 2205</strong> เพื่อให้นักศึกษาได้ร่วมถวายความอาลัยและน้อมรำลึกในพระมหากรุณาธิคุณตามความสะดวกค่ะ</p>
+      <p style="margin-bottom: 0;">สำหรับเนื้อหาบทที่ 3 อาจารย์ได้จัดทำเอกสารชุดนี้พร้อมแผนภาพ คลิปสาธิต และแบบฝึกหัดให้นักศึกษาทยอยอ่านและฝึกด้วยตนเองได้ตามเวลาที่สะดวก โดยทำใบกิจกรรมที่ 3.1–3.3 และแบบทดสอบหลังเรียนให้ครบในหน้านี้แล้วกดปุ่มส่งงานด้านล่าง ข้อมูลจะส่งตรงเข้าสู่ Google Sheet ของอาจารย์ผู้สอนทันทีค่ะ หากสงสัยตรงไหนทักถามอาจารย์ใน MS Teams หรือกลุ่มไลน์รายวิชาได้ตลอดนะคะ</p>
+      <p class="deadline-highlight">กำหนดส่งงาน: ภายในวันอาทิตย์ที่ 20 ธันวาคม 2569 เวลา 23.59 น. (เที่ยงคืน) — นับเป็นคะแนนเข้าเรียน (เช็คชื่อสัปดาห์ที่ 3) และคะแนนเก็บประจำสัปดาห์นี้ค่ะ</p>
+    </div>
+
+    <section>
+      <h2>ภาพรวมการเรียนรู้ประจำสัปดาห์ที่ 3 (ตาม มคอ.3)</h2>
+      <div class="tbl-wrap">
+        <table class="plain-tbl">
+          <tbody>
+            <tr>
+              <th style="width: 24%; text-align: left;">ผลลัพธ์การเรียนรู้ (CLO1)</th>
+              <td style="width: 76%;">อธิบายและประยุกต์ใช้บุคลิกภาพ ทักษะการพูด และมารยาททางสังคมที่เหมาะสมสำหรับงานส่งเสริมการเกษตรและการทำงานกับชุมชน</td>
+            </tr>
+            <tr>
+              <th style="text-align: left;">สิ่งที่นักศึกษาควรทำได้หลังจบบทนี้</th>
+              <td>
+                1. อธิบายองค์ประกอบของบุคลิกภาพภายนอก การเกิดความประทับใจแรกพบ และขอบเขตที่แท้จริงของตัวเลข 7–38–55 ได้ถูกต้อง<br>
+                2. ใช้หลัก 4C ประกอบการตัดสินใจเลือกเสื้อผ้าและดูแลความสะอาดเรียบร้อยให้เหมาะกับงานส่งเสริมการเกษตรแต่ละสถานการณ์ได้<br>
+                3. ฝึกยืน เดิน นั่งเก้าอี้ นั่งพับเพียบ รวมถึงคุมสายตา ภาษากาย และระยะห่างได้ด้วยตนเองอย่างเป็นธรรมชาติ<br>
+                4. สำรวจจุดที่ควรปรับของตนเองและวางแผนพัฒนาบุคลิกภาพภายนอกที่ลงมือทำได้จริงในชีวิตประจำวัน
+              </td>
+            </tr>
+            <tr>
+              <th style="text-align: left;">เวลาเรียนรู้ด้วยตนเอง (ประมาณ 5 ชม.)</th>
+              <td>อ่านเนื้อหาและดูคลิปประกอบประมาณ 2 ชั่วโมง และลองฝึกท่วงท่าหน้ากระจก/กล้องมือถือ พร้อมทำใบกิจกรรมและแบบทดสอบประมาณ 3 ชั่วโมง (แบ่งทำเป็นช่วง ๆ ได้ตามสะดวกค่ะ)</td>
+            </tr>
+            <tr>
+              <th style="text-align: left;">การเก็บคะแนนและการส่งงาน</th>
+              <td>การส่งงานครบถ้วนผ่านปุ่มส่งงานท้ายหน้านี้ <strong>ภายในวันอาทิตย์ที่ 20 ธันวาคม 2569 เวลา 23.59 น.</strong> จะถูกบันทึกเข้าสู่ Google Sheet ของอาจารย์ทันที เพื่อนับเป็น <strong>คะแนนเข้าเรียนสัปดาห์ที่ 3</strong> และ <strong>คะแนนเก็บประจำสัปดาห์</strong> (ใบกิจกรรม 3.1–3.3 ประเมินด้วยเกณฑ์รูบิค 10 คะแนน และแบบทดสอบหลังเรียน 18 คะแนน)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="indent">สัปดาห์ที่แล้วเราได้ลองสำรวจตัวตนผ่านทฤษฎีบุคลิกภาพและหน้าต่างโจฮารีกันไปแล้วนะคะ พอนักศึกษารู้จักจุดแข็งและจุดบอดของตัวเองมากขึ้น สัปดาห์นี้เราจะขยับมาดูเรื่องที่คนรอบข้างมองเห็นก่อนสิ่งอื่นใด นั่นคือ <strong>บุคลิกภาพภายนอก</strong> ค่ะ ลองสังเกตเวลาเราเดินเข้าห้องประชุมหรือเดินลงพื้นที่ไปหาเกษตรกร เรายังไม่ทันได้ยกไมค์พูดคำว่า “สวัสดีครับ/ค่ะ” ด้วยซ้ำ แต่สายตาของคนตรงหน้าเริ่มประเมินเราไปแล้วว่าคนนี้ดูน่าคุยด้วยไหม ดูน่าเชื่อถือพอจะรับฟังหรือเปล่า บทนี้เราจะมาค่อย ๆ ปรับเรื่องความสะอาด การแต่งกาย ท่วงท่า และภาษากายให้รับกับความมั่นใจจากข้างในค่ะ (ปราณี สุรสิทธิ์, 2556; Biggs &amp; Tang, 2011; Knapp et al., 2014)</p>
+    </section>
+
+    <section>
+      <h2>3.1 บุคลิกภาพภายนอกและความประทับใจแรกพบเกิดขึ้นเร็วแค่ไหน</h2>
+      <p class="indent">เวลาพูดถึงบุคลิกภาพภายนอก หลายคนมักนึกถึงแค่หน้าตาหรือเสื้อผ้า แต่จริง ๆ แล้วมันรวมหมดเลยค่ะ ตั้งแต่ความสะอาดของร่างกาย ทรงผม เล็บมือ รองเท้า ท่ายืน ท่าเดิน ท่านั่ง สีหน้า แววตา การขยับมือ ไปจนถึงระยะที่เรายืนห่างจากคู่สนทนา (Burgoon et al., 2016) เคยสงสัยไหมคะว่าคนเราตัดสินความประทับใจแรกพบกันเร็วแค่ไหน งานวิจัยของ Willis และ Todorov (2006) ทดลองให้ผู้ร่วมวิจัยดูใบหน้าคนแปลกหน้าแล้วพบว่า สมองมนุษย์ใช้เวลาแค่ <strong>100 มิลลิวินาที</strong> หรือหนึ่งในสิบของวินาทีในการประเมินเบื้องต้นแล้วว่าคนตรงหน้าดูเป็นมิตรและน่าไว้ใจหรือไม่ ซึ่งก็ไปในทางเดียวกับงานวิเคราะห์ของ Ambady และ Rosenthal (1992) ที่ชี้ว่าการเห็นสีหน้าและท่าทางเพียงช่วงสั้น ๆ (Thin Slices) มีน้ำหนักต่อการตัดสินความน่าเชื่อถืออย่างเห็นได้ชัด</p>
+
+      <div class="example-box">
+        <p class="example-title">ชวนทำความเข้าใจให้ตรงกันเรื่องกฎ 7–38–55 ของ Mehrabian (1972)</p>
+        นักศึกษาน่าจะเคยผ่านหูผ่านตามาบ้างกับตัวเลขที่บอกว่า “คำพูดสำคัญแค่ 7% น้ำเสียง 38% ภาษากาย 55%” แล้วบางคนก็เผลอตีความไปว่า ถ้างั้นเวลาไปบรรยายให้เกษตรกรฟังก็ไม่ต้องเตรียมเนื้อหาแน่นมากก็ได้ ขอแค่แต่งตัวดีกับยิ้มเก่งก็รอดแล้ว — <strong>ไม่ใช่นะคะ!</strong> งานทดลองของ Mehrabian (1972) ศึกษาเฉพาะกรณีการสื่อสารความรู้สึกและทัศนคติในจังหวะที่ <strong>คำพูดกับท่าทางมันสวนทางกัน</strong> ยกตัวอย่างง่าย ๆ ค่ะ สมมติเราพูดหน้าศาลาหมู่บ้านว่า “วันนี้ยินดีมากเลยครับ พี่น้องมีคำถามอะไรถามได้เต็มที่เลย” แต่ตอนพูดเรากลับยืนกอดอก หน้าบึ้ง หลบตา แล้วถอนหายใจ ชาวบ้านเขาก็จะเชื่อสีหน้ากับท่าทางเรามากกว่าคำพูดจริงไหมคะ ฉะนั้นในงานส่งเสริมการเกษตร ข้อมูลวิชาการต้องแม่นและตรงความจริงเสมอ ส่วนสีหน้า น้ำเสียง และภาษากายต้องเดินไปทางเดียวกันกับคำพูดค่ะ
+      </div>
+    </section>
+
+    <section>
+      <h2>3.2 ความสะอาดเรียบร้อยและการแต่งกายตามหลัก 4C</h2>
+      <p class="indent">อาจารย์ย้ำกับนักศึกษาทุกรุ่นเลยนะคะว่า บุคลิกภาพภายนอกที่ดีไม่ต้องใช้เสื้อผ้าแบรนด์เนมหรือของแพงอะไรเลย จุดเริ่มต้นจริง ๆ คือ <strong>ความสะอาดเรียบร้อยของร่างกาย (Personal Grooming)</strong> ค่ะ เช็กง่าย ๆ 4 จุดก่อนออกจากหอพัก คือ กลิ่นกายสะอาดสดชื่น (ไม่ฉีดน้ำหอมฉุนจนเวียนหัวเวลาอยู่กลางแดด), ทรงผมเก็บเรียบร้อยไม่ปรกตาจนต้องคอยเสยผม, เล็บมือตัดสั้นสะอาด โดยเฉพาะงานส่งเสริมการเกษตรที่ต้องสาธิตจับเมล็ดพันธุ์ ผสมดิน หรือบางครั้งต้องร่วมวงทานข้าวกับชุมชน และรองเท้าควรเช็ดคราบดินให้เรียบร้อยก่อนก้าวขึ้นศาลาหรือเข้าห้องประชุม (ปราณี สุรสิทธิ์, 2556)</p>
+
+      <p class="indent">ส่วนเรื่องเสื้อผ้า นักวิชาการด้านการสื่อสารผ่านเครื่องแต่งกายอย่าง Damhorst (1990) และ Molloy (1975) อธิบายไว้ตรงกันว่าเสื้อผ้าทำหน้าที่เหมือนรหัสเงียบที่บอกบทบาทและความน่าเชื่อถือทางวิชาชีพของเรา เพื่อให้จำง่ายและเอาไปใช้เช็กหน้าตู้เสื้อผ้าได้จริง อาจารย์ขอสรุปเป็นกรอบช่วยจำเชิงปฏิบัติเรียกว่า <strong>หลัก 4C</strong> ดังตารางที่ 3.1 และเทียบให้เห็นชัด ๆ ใน 4 สถานการณ์จริงตามตารางที่ 3.2 ค่ะ</p>
+
+      <p class="tbl-cap"><strong>ตารางที่ 3.1</strong> หลัก 4C สำหรับเช็กการแต่งกายก่อนออกจากบ้าน (กรอบช่วยจำเชิงปฏิบัติอิงแนวคิดของ Damhorst, 1990; Molloy, 1975)</p>
+      <div class="tbl-wrap">
+        <table class="plain-tbl">
+          <thead>
+            <tr>
+              <th style="width: 24%;">หลัก 4C</th>
+              <th style="width: 34%;">คำถามไว้ถามตัวเองหน้ากระจก</th>
+              <th style="width: 42%;">ตัวอย่างการปรับใช้ในงานส่งเสริมการเกษตร</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>C1 — Context</strong><br>สถานที่และโอกาส</td><td>วันนี้ต้องไปที่ไหน ห้องเรียน แปลงผัก ศาลาวัด หรือห้องสัมมนา</td><td>ลงแปลงผักใส่เสื้อโปโลและกางเกงขายาว เข้าห้องสัมมนาใส่สูท เบลเซอร์ หรือผ้าไทยสุภาพ</td></tr>
+            <tr><td><strong>C2 — Culture</strong><br>วัฒนธรรมและคนในพื้นที่</td><td>ชุดนี้ดูให้เกียรติชาวบ้านและไม่ทำให้เขารู้สึกเกร็งใช่ไหม</td><td>เลี่ยงเสื้อคอลึก กระโปรงสั้นรัดรูป หรือเครื่องประดับที่ดูหรูหราเกินบริบทชุมชน</td></tr>
+            <tr><td><strong>C3 — Comfort</strong><br>ความคล่องตัวและปลอดภัย</td><td>เดินคันนา ก้มดูใบพืช หรือนั่งพับเพียบในศาลาได้ถนัดไหม</td><td>เลือกผ้าระบายอากาศดี รองเท้าหุ้มส้นส้นเตี้ยหรือรองเท้าผ้าใบที่ยึดเกาะพื้นดินได้ปลอดภัย</td></tr>
+            <tr class="sub-row"><td><strong>C4 — Credibility</strong><br>ความน่าเชื่อถือ</td><td>เสื้อผ้าสะอาด รีดเรียบ สีสุภาพ สมกับบทบาทนักวิชาการไหม</td><td>รีดเสื้อให้เรียบ เก็บชายเสื้อให้เรียบร้อย เลือกโทนสีสุภาพสบายตา ไม่ฉูดฉาดจนแย่งความสนใจ</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="tbl-cap"><strong>ตารางที่ 3.2</strong> ตัวอย่างการแต่งกายที่เหมาะสมและสิ่งที่ควรเลี่ยงใน 4 สถานการณ์จริง</p>
+      <div class="tbl-wrap">
+        <table class="plain-tbl">
+          <thead>
+            <tr>
+              <th style="width: 24%;">สถานการณ์</th>
+              <th style="width: 42%;">แนวทางที่เหมาะสม</th>
+              <th style="width: 34%;">สิ่งที่ควรหลีกเลี่ยง</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. เรียนและนำเสนอในห้อง</strong></td><td>ชุดนักศึกษาถูกระเบียบ เสื้อเชิ้ตรีดเรียบ รองเท้าหุ้มส้นสะอาด</td><td>เสื้อยับ ชายเสื้อหลุด กระโปรงสั้นเกินเข่า รองเท้าแตะในวันสอบนำเสนอ</td></tr>
+            <tr><td><strong>2. ลงแปลงเกษตรและศาลาหมู่บ้าน</strong></td><td>เสื้อโปโลหรือเชิ้ตแขนยาวสุภาพ กางเกงขายาวทนทาน รองเท้าผ้าใบหรือรองเท้าบูต หมวกกันแดด</td><td>รองเท้าส้นสูง กางเกงขาสั้น กระโปรงรัดรูป น้ำหอมกลิ่นฉุนจัด</td></tr>
+            <tr><td><strong>3. สัมมนาและงานพิธีการ</strong></td><td>ชุดกึ่งทางการ สูท/เบลเซอร์สีสุภาพ หรือเสื้อผ้าไทยสุภาพ รองเท้าคัตชูหุ้มส้น</td><td>เสื้อยืดคอกลม กางเกงยีนส์ขาด กำไลหรือเครื่องประดับที่มีเสียงกระทบไมโครโฟน</td></tr>
+            <tr><td><strong>4. สัมภาษณ์ฝึกงาน/สมัครงาน</strong></td><td>ชุดนักศึกษาพิธีการหรือสูทพอดีตัว รวบผมเปิดหน้า แต่งหน้าโทนธรรมชาติ</td><td>ชุดคับหรือหลวมเกินไป ผมปรกหน้า หอบของพะรุงพะรังเข้าห้องสัมภาษณ์</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3.3 ท่วงท่าการยืน การเดิน และการนั่งอย่างสง่างาม</h2>
+      <p class="indent">เรื่องท่ายืน ท่าเดิน ท่านั่ง แค่อ่านอย่างเดียวร่างกายจะยังไม่จำนะคะ ต้องลุกขึ้นมาลองทำจริง ๆ ตามหลักการเรียนรู้ด้าน <strong>ทักษะพิสัย (Psychomotor Domain)</strong> (Simpson, 1972; ทิศนา แขมมณี, 2560; Anderson &amp; Krathwohl, 2001) คือเริ่มจากดูตัวอย่างให้เห็นภาพ ลองจัดท่าตามทีละจุด แล้วอัดคลิปดูตัวเองซ้ำ ๆ จนกล้ามเนื้อจำจังหวะได้โดยไม่ต้องเกร็ง วิธีเช็กที่ง่ายที่สุดคือลองนึกถึงเส้นดิ่ง 1 เส้นที่ลากผ่าน 4 จุดสำคัญของร่างกาย ได้แก่ <strong>ติ่งหู – หัวไหล่ – สะโพก – ข้อเท้า</strong> ดังแผนภาพที่ 3.1 แล้วค่อย ๆ ไล่ดูรายละเอียดทั้ง 3 อิริยาบถในตารางที่ 3.3 ค่ะ</p>
+
+      <figure class="figure-box">
+        <svg viewBox="0 0 680 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="แผนภาพที่ 3.1 เปรียบเทียบแนวเส้นดิ่งของการยืนที่สมดุลกับท่ายืนห่อไหล่คอยื่น">
+          <rect x="0" y="0" width="680" height="285" fill="#ffffff"/>
+          <rect x="18" y="14" width="310" height="256" rx="4" fill="#f6faf8" stroke="#1f4e3d" stroke-width="1.2"/>
+          <text x="173" y="38" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="15" font-weight="700" fill="#1f4e3d">ท่ายืนที่สมดุลและผ่อนคลาย (แนวเส้นดิ่งตรง)</text>
+          <line x1="128" y1="54" x2="128" y2="248" stroke="#1f4e3d" stroke-width="1.6" stroke-dasharray="5,4"/>
+          <circle cx="128" cy="76" r="15" fill="#d9ebe3" stroke="#1f4e3d" stroke-width="2"/>
+          <circle cx="128" cy="78" r="3.5" fill="#1f4e3d"/>
+          <line x1="128" y1="91" x2="128" y2="104" stroke="#1f4e3d" stroke-width="4" stroke-linecap="round"/>
+          <path d="M120,104 L136,104 L138,162 L119,162 Z" fill="#d9ebe3" stroke="#1f4e3d" stroke-width="1.8"/>
+          <circle cx="128" cy="110" r="3.8" fill="#1f4e3d"/>
+          <path d="M128,112 L131,152 L134,178" fill="none" stroke="#1f4e3d" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="128" cy="162" r="3.8" fill="#1f4e3d"/>
+          <path d="M123,162 L125,204 L125,240 L141,240" fill="none" stroke="#1f4e3d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M132,162 L132,204 L131,240 L146,240" fill="none" stroke="#1f4e3d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+          <circle cx="128" cy="238" r="3.8" fill="#1f4e3d"/>
+          <line x1="133" y1="78" x2="178" y2="78" stroke="#1f4e3d" stroke-width="1"/>
+          <text x="183" y="82" font-family="Sarabun, sans-serif" font-size="13.5" fill="#181818">1. ติ่งหู (คางขนานพื้น)</text>
+          <line x1="133" y1="110" x2="178" y2="110" stroke="#1f4e3d" stroke-width="1"/>
+          <text x="183" y="114" font-family="Sarabun, sans-serif" font-size="13.5" fill="#181818">2. หัวไหล่ (ผายผ่อนคลาย)</text>
+          <line x1="133" y1="162" x2="178" y2="162" stroke="#1f4e3d" stroke-width="1"/>
+          <text x="183" y="166" font-family="Sarabun, sans-serif" font-size="13.5" fill="#181818">3. สะโพก (เก็บหน้าท้อง)</text>
+          <line x1="133" y1="238" x2="178" y2="238" stroke="#1f4e3d" stroke-width="1"/>
+          <text x="183" y="242" font-family="Sarabun, sans-serif" font-size="13.5" fill="#181818">4. ข้อเท้า (ลงน้ำหนักมั่นคง)</text>
+
+          <rect x="352" y="14" width="310" height="256" rx="4" fill="#fdf8f8" stroke="#8c3b3b" stroke-width="1.2"/>
+          <text x="507" y="38" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="15" font-weight="700" fill="#8c3b3b">ท่าที่ควรปรับ (คอยื่น ไหล่ห่อ พุงยื่น)</text>
+          <line x1="452" y1="54" x2="452" y2="248" stroke="#bbbbbb" stroke-width="1.4" stroke-dasharray="5,4"/>
+          <circle cx="472" cy="80" r="15" fill="#f3dfdf" stroke="#8c3b3b" stroke-width="2"/>
+          <circle cx="470" cy="82" r="3.5" fill="#8c3b3b"/>
+          <line x1="466" y1="94" x2="454" y2="108" stroke="#8c3b3b" stroke-width="4" stroke-linecap="round"/>
+          <path d="M446,108 Q434,132 448,162 L468,162 Q478,142 464,112 Z" fill="#f3dfdf" stroke="#8c3b3b" stroke-width="1.8"/>
+          <circle cx="458" cy="113" r="3.8" fill="#8c3b3b"/>
+          <path d="M458,115 L466,154 L471,179" fill="none" stroke="#8c3b3b" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="460" cy="162" r="3.8" fill="#8c3b3b"/>
+          <path d="M455,162 L449,204 L452,240 L468,240" fill="none" stroke="#8c3b3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="452" cy="238" r="3.8" fill="#8c3b3b"/>
+          <text x="498" y="84" font-family="Sarabun, sans-serif" font-size="13.5" fill="#6e1c1d">• คอยื่นล้ำแนวเส้นดิ่ง</text>
+          <text x="498" y="122" font-family="Sarabun, sans-serif" font-size="13.5" fill="#6e1c1d">• หลังค่อม ไหล่ห่อเข้าด้านหน้า</text>
+          <text x="498" y="160" font-family="Sarabun, sans-serif" font-size="13.5" fill="#6e1c1d">• หลังแอ่น ทิ้งน้ำหนักไม่สมดุล</text>
+          <text x="498" y="200" font-family="Sarabun, sans-serif" font-size="13" fill="#444444">ลองยืนหลังชิดผนังที่บ้าน</text>
+          <text x="498" y="218" font-family="Sarabun, sans-serif" font-size="13" fill="#444444">จะรู้สึกถึงแนวตรงได้ทันทีค่ะ</text>
+        </svg>
+        <figcaption class="figure-cap"><strong>แผนภาพที่ 3.1</strong> แนวเส้นดิ่งการจัดสรีระ 4 จุด (ติ่งหู – หัวไหล่ – สะโพก – ข้อเท้า) เปรียบเทียบระหว่างท่ายืนที่สมดุลกับท่ายืนที่ควรปรับ</figcaption>
+      </figure>
+
+      <p class="tbl-cap"><strong>ตารางที่ 3.3</strong> จุดสังเกต “ทำอย่างไรให้ดูสง่า” และ “ท่าที่ควรหลีกเลี่ยง” สำหรับการยืน เดิน และนั่ง</p>
+      <div class="tbl-wrap">
+        <table class="plain-tbl">
+          <thead>
+            <tr>
+              <th style="width: 17%;">อิริยาบถ</th>
+              <th style="width: 49%;">แนวทางปฏิบัติที่สง่างามและเป็นธรรมชาติ</th>
+              <th style="width: 34%;">ท่าทางที่ควรหลีกเลี่ยง</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. การยืน</strong></td>
+              <td>ลำตัวตั้งตรงแต่ไม่เกร็ง คางขนานพื้น ผายไหล่เล็กน้อย เก็บหน้าท้อง ปล่อยแขนข้างลำตัวหรือประสานมือหลวม ๆ ระดับเอว ลงน้ำหนักสองเท้ามั่นคง (ผู้ที่สวมกระโปรงหรือชุดพิธีการสามารถวางส้นเท้าชิดทำมุมเฉียงเล็กน้อยเพื่อความสง่างาม ส่วนผู้ที่สวมกางเกงแยกปลายเท้ากว้างพอดีช่วงไหล่ได้ค่ะ)</td>
+              <td>ยืนห่อไหล่ พักขาโยกตัวไปมา กอดอก เอามือล้วงกระเป๋า หรือท้าวเอว</td>
+            </tr>
+            <tr>
+              <td><strong>2. การเดิน</strong></td>
+              <td>มองตรงระดับสายตา ยิ้มมุมปากเล็กน้อย ก้าวเดินเป็นเส้นตรงจังหวะพอดี ลงส้นเท้าก่อนแล้วค่อย ๆ ถ่ายน้ำหนักไปปลายเท้าอย่างนุ่มนวล แกว่งแขนพอประมาณให้รับกับจังหวะก้าว</td>
+              <td>เดินก้มมองพื้น เดินลากส้นเท้า แกว่งไหล่แรง หรือเดินก้มหน้าดูมือถือ</td>
+            </tr>
+            <tr>
+              <td><strong>3. การนั่ง</strong></td>
+              <td><strong>นั่งเก้าอี้</strong> เดินเข้าด้านข้างเก้าอี้ ย่อตัวนั่งลงนุ่มนวลประมาณ 2/3 ของเบาะ หลังตรง เข่าชิด (ผู้สวมกระโปรงใช้มือรวบชายกระโปรงก่อนนั่งและเอียงปลายขาไปทางเดียวกัน ผู้สวมกางเกงวางเข่าและปลายเท้าขนานกันเรียบร้อย) มือประสานบนตัก<br><strong>นั่งพื้นในศาลาหมู่บ้าน</strong> นั่งพับเพียบเรียบร้อย เวลาเมื่อยให้ค่อย ๆ เปลี่ยนข้างอย่างสำรวม และลุกยืนโดยไม่ยันพื้นเสียงดัง</td>
+              <td>ทิ้งตัวลงเก้าอี้แรง เอนพิงหงายหลัง ไขว่ห้างกระดิกเท้า กางขากว้าง หรือนั่งเท้าคาง</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3.4 ภาษากาย 5 ประเภท สีหน้า สายตา และระยะห่างระหว่างบุคคล</h2>
+      <p class="indent">พอเรายืน เดิน นั่ง ได้คล่องแล้ว ขั้นต่อไปเวลาต้องพูดหน้าห้องหรือกลางศาลาหมู่บ้าน อาจารย์อยากให้ลองสังเกต 2 เรื่องควบคู่กันค่ะ เรื่องแรกคือ <strong>ภาษากาย (Kinesics)</strong> ตามที่ Ekman และ Friesen (1969) แบ่งไว้ 5 ประเภท และเรื่องที่สองคือ <strong>ระยะห่างระหว่างบุคคล (Proxemics)</strong> ของ Hall (1966) เพราะสองเรื่องนี้ช่วยเปลี่ยนบรรยากาศการคุยกับเกษตรกรจาก “เกร็ง ๆ ห่างเหิน” ให้กลายเป็น “อบอุ่นและอยากคุยต่อ” ได้จริงค่ะ</p>
+
+      <div class="example-box">
+        <p class="example-title">ภาษากาย 5 ประเภทของ Ekman และ Friesen (1969) — อันไหนควรเพิ่ม อันไหนควรลด</p>
+        1. <strong>Emblems (สัญลักษณ์แทนคำพูด)</strong> ท่าที่คนในสังคมเข้าใจความหมายตรงกันทันที เช่น การไหว้ทักทายเกษตรกร การผายมือเชิญให้ผู้ใหญ่ขึ้นนั่ง<br>
+        2. <strong>Illustrators (ท่าประกอบคำอธิบาย — ควรฝึกใช้เพิ่มค่ะ)</strong> ใช้มือระดับเอวถึงอกประกอบจังหวะคำพูด เช่น ยกนิ้วนับ 1–2–3 หรือวาดระยะห่างระหว่างแถวปลูก ช่วยให้คนฟังเห็นภาพตามง่ายขึ้น<br>
+        3. <strong>Affect Displays (สีหน้าแสดงอารมณ์)</strong> ยิ้มจริงใจให้ดวงตายิ้มไปด้วย และระวังไม่เผลอขมวดคิ้วเวลาถูกซักถาม<br>
+        4. <strong>Regulators (ท่ากำกับจังหวะสนทนา)</strong> พยักหน้ารับฟังและสบตาไล่เป็นโซน โซนละประมาณ 3–5 วินาที เพื่อเปิดจังหวะให้เกษตรกรรู้สึกว่าเราตั้งใจฟังเขาอยู่<br>
+        5. <strong>Adaptors (ท่าคลายเครียดแบบไม่รู้ตัว — ต้องรีบสังเกตแล้วลดค่ะ!)</strong> เช่น ลูบผม กดปากกาเล่น ดึงชายเสื้อ ขยับแว่น เกาแขน หรือโยกตัวไปมา พวกนี้มักซ่อนอยู่ใน “จุดบอด” ของเราเอง ถ้าไม่ลองถ่ายคลิปดูตัวเองจะแทบไม่รู้เลยว่าทำอยู่
+      </div>
+
+      <figure class="figure-box">
+        <svg viewBox="0 0 680 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="แผนภาพที่ 3.2 ระยะห่างระหว่างบุคคล 4 ระดับตามแนวคิด Proxemics ของ Hall (1966)">
+          <rect x="0" y="0" width="680" height="270" fill="#ffffff"/>
+          <circle cx="165" cy="138" r="120" fill="#f3f6f4" stroke="#1f4e3d" stroke-width="1.3" stroke-dasharray="4,3"/>
+          <circle cx="165" cy="138" r="88" fill="#e5efe9" stroke="#1f4e3d" stroke-width="1.4"/>
+          <circle cx="165" cy="138" r="56" fill="#cfe2d7" stroke="#1f4e3d" stroke-width="1.5"/>
+          <circle cx="165" cy="138" r="26" fill="#1f4e3d"/>
+          <text x="165" y="135" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">ตัวเรา</text>
+          <text x="165" y="149" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="10" fill="#e6f2ec">0–45 ซม.</text>
+
+          <text x="165" y="96" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11" font-weight="700" fill="#163a2d">ส่วนบุคคล</text>
+          <text x="165" y="66" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11" font-weight="700" fill="#163a2d">ระยะสังคม</text>
+          <text x="165" y="34" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11" font-weight="700" fill="#163a2d">ระยะสาธารณะ</text>
+
+          <line x1="191" y1="138" x2="318" y2="52" stroke="#1f4e3d" stroke-width="1.1"/>
+          <line x1="217" y1="118" x2="318" y2="108" stroke="#1f4e3d" stroke-width="1.1"/>
+          <line x1="248" y1="164" x2="318" y2="164" stroke="#1f4e3d" stroke-width="1.1"/>
+          <line x1="280" y1="176" x2="318" y2="220" stroke="#1f4e3d" stroke-width="1.1"/>
+
+          <rect x="322" y="28" width="340" height="46" rx="3" fill="#fafafa" stroke="#444444" stroke-width="1"/>
+          <text x="334" y="48" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#111111">1. ระยะสนิทสนม (Intimate: 0–45 ซม.)</text>
+          <text x="334" y="65" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">พื้นที่ส่วนตัวมาก ไม่ควรยืนประชิดเกษตรกรทั่วไป (เว้นแต่ช่วยประคองผู้สูงอายุ)</text>
+
+          <rect x="322" y="84" width="340" height="46" rx="3" fill="#fafafa" stroke="#444444" stroke-width="1"/>
+          <text x="334" y="104" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#111111">2. ระยะส่วนบุคคล (Personal: 45 ซม.–1.2 ม.)</text>
+          <text x="334" y="121" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">เดินเยี่ยมแปลง คุยให้คำปรึกษาตัวต่อตัว หรือก้มดูอาการใบพืชร่วมกัน</text>
+
+          <rect x="322" y="140" width="340" height="46" rx="3" fill="#f6faf8" stroke="#1f4e3d" stroke-width="1.3"/>
+          <text x="334" y="160" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#1f4e3d">3. ระยะสังคม (Social: 1.2–3.6 ม.)</text>
+          <text x="334" y="177" font-family="Sarabun, sans-serif" font-size="12.5" fill="#222222">จัดเวทีกลุ่มย่อยเกษตรกร 5–15 คน สัมภาษณ์งาน หรือคุยกับผู้นำชุมชน</text>
+
+          <rect x="322" y="196" width="340" height="46" rx="3" fill="#fafafa" stroke="#444444" stroke-width="1"/>
+          <text x="334" y="216" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="700" fill="#111111">4. ระยะสาธารณะ (Public: มากกว่า 3.6 ม.)</text>
+          <text x="334" y="233" font-family="Sarabun, sans-serif" font-size="12.5" fill="#333333">บรรยายในศาลาประชาคมหรือหอประชุม (ขยายขนาดภาษามือและเสียงให้ชัดขึ้น)</text>
+        </svg>
+        <figcaption class="figure-cap"><strong>แผนภาพที่ 3.2</strong> ระยะห่างระหว่างบุคคล 4 ระดับตามแนวคิด Proxemics (Hall, 1966) กับการประยุกต์ใช้ในงานส่งเสริมการเกษตร</figcaption>
+      </figure>
+
+      <p class="tbl-cap"><strong>ตารางที่ 3.4</strong> สรุปการเลือกใช้ระยะห่างระหว่างบุคคล 4 ระดับ (Hall, 1966)</p>
+      <div class="tbl-wrap">
+        <table class="plain-tbl">
+          <thead>
+            <tr>
+              <th style="width: 24%;">ระดับระยะห่าง</th>
+              <th style="width: 17%;">ระยะทาง</th>
+              <th style="width: 59%;">เหมาะกับสถานการณ์ใดในงานส่งเสริมการเกษตร</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. ระยะสนิทสนม</strong> (Intimate)</td><td class="center">0–45 ซม.</td><td>พื้นที่ส่วนตัวมาก ไม่ควรยืนประชิดเกษตรกรทั่วไป เว้นแต่ช่วยประคองผู้สูงอายุหรือกรณีจำเป็นจริง ๆ</td></tr>
+            <tr><td><strong>2. ระยะส่วนบุคคล</strong> (Personal)</td><td class="center">45 ซม.–1.2 ม.</td><td>เดินเยี่ยมแปลง พูดคุยให้คำปรึกษาตัวต่อตัว หรือก้มดูอาการใบพืชร่วมกับเกษตรกร</td></tr>
+            <tr class="sub-row"><td><strong>3. ระยะสังคม</strong> (Social)</td><td class="center">1.2–3.6 ม.</td><td>จัดเวทีกลุ่มย่อยเกษตรกร 5–15 คน สัมภาษณ์งาน หรือสนทนากับผู้นำชุมชน</td></tr>
+            <tr><td><strong>4. ระยะสาธารณะ</strong> (Public)</td><td class="center">มากกว่า 3.6 ม.</td><td>บรรยายในศาลาประชาคมหรือหอประชุม (ต้องขยายขนาดมือและเสียงให้ผู้ฟังแถวหลังเห็นและได้ยินชัด)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- คลิปวิดีโอสาธิตประกอบการเรียนรู้ด้วยตนเอง -->
+    <section>
+      <h2>สื่อวิดีโอสาธิตสำหรับดูประกอบก่อนลงมือฝึกด้วยตนเอง</h2>
+      <p class="indent">เพราะสัปดาห์นี้เราไม่ได้เจอกันในห้อง 2205 อาจารย์เลยคัดคลิปสั้น ๆ ที่อธิบายเข้าใจง่ายและสาธิตท่วงท่าชัด ๆ มาให้ดูแทนการสาธิตหน้าชั้นเรียนค่ะ แนะนำให้ดูให้ครบทั้ง 4 คลิป (รวมเวลาไม่ถึง 20 นาที) แล้วค่อยลุกขึ้นไปลองทำตามหน้ากระจกนะคะ</p>
+
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/ObmLAF2_whk" title="รู้ไหมแค่ปรับบุคลิกภาพ ก็ดูดีได้ แม้ไม่ได้พูด" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <p class="video-title">1. ภาพรวมบุคลิกภาพภายนอก: รู้ไหมแค่ปรับบุคลิกภาพ ก็ดูดีได้ แม้ไม่ได้พูด</p>
+          <p class="video-meta">ช่อง Kru-Ngor ครูเงาะ รสสุคนธ์ กองเกตุ (ประมาณ 5 นาที)</p>
+          <p class="video-guide"><strong>ชวนสังเกต:</strong> วิธีจัดระเบียบร่างกายและสีหน้าที่ทำให้คนฟังสัมผัสได้ถึงความมั่นใจตั้งแต่ยังไม่เริ่มพูด</p>
+          <a class="video-link" href="https://www.youtube.com/watch?v=ObmLAF2_whk" target="_blank" rel="noopener">เปิดดูบน YouTube: youtube.com/watch?v=ObmLAF2_whk</a>
+        </article>
+
+        <article class="video-card">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/syPumqVWbd0" title="How to ยืนยังไง ไม่ให้คอตก พุงยื่น" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <p class="video-title">2. การจัดแนวสรีระและท่ายืน: ยืนอย่างไรไม่ให้คอตก พุงยื่น</p>
+          <p class="video-meta">ช่อง one31 — Daily Show (ประมาณ 4 นาที)</p>
+          <p class="video-guide"><strong>ชวนสังเกต:</strong> ลองยืนตามคลิปและสังเกตแนวคอ ไหล่ หน้าท้อง และส้นเท้าให้ตรงกับแผนภาพที่ 3.1 ค่ะ</p>
+          <a class="video-link" href="https://www.youtube.com/watch?v=syPumqVWbd0" target="_blank" rel="noopener">เปิดดูบน YouTube: youtube.com/watch?v=syPumqVWbd0</a>
+        </article>
+
+        <article class="video-card">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/Y5Ojx4wCDiY" title="ท่าเดินที่ทำให้เรามีบุคลิกภาพดี" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <p class="video-title">3. การฝึกท่าเดินและท่านั่งให้สง่างาม (คลิปสั้นสาธิต)</p>
+          <p class="video-meta">ท่าเดิน: Coach Lynda (1 นาที) | ท่านั่ง: Kru-Ngor (25 วินาที)</p>
+          <p class="video-guide"><strong>ชวนสังเกต:</strong> จังหวะการก้าวเท้า การมองตรงระดับสายตา และการเก็บเข่า–ปลายเท้าเวลานั่งเก้าอี้</p>
+          <a class="video-link" href="https://www.youtube.com/watch?v=Y5Ojx4wCDiY" target="_blank" rel="noopener">คลิปท่าเดิน: youtube.com/watch?v=Y5Ojx4wCDiY</a>
+          <a class="video-link" href="https://www.youtube.com/watch?v=itepW1OSlSo" target="_blank" rel="noopener">คลิปท่านั่ง: youtube.com/watch?v=itepW1OSlSo</a>
+        </article>
+
+        <article class="video-card">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/4keEPSFyxQc" title="6 ภาษากายเชิงธุรกิจที่ควรรู้" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <p class="video-title">4. ภาษากายในการสื่อสาร: 6 ภาษากายที่ควรรู้ในการนำเสนอและประชุม</p>
+          <p class="video-meta">ช่อง IDEO Empowerment — ครูลูกนัท วนัสนันท์ (ประมาณ 7 นาที)</p>
+          <p class="video-guide"><strong>ชวนสังเกต:</strong> แยกให้ออกว่าท่าไหนคือท่าช่วยเสริมความเข้าใจ (Illustrators) และท่าไหนคือท่าปิดกั้นหรือ Adaptors ที่ควรเลี่ยง</p>
+          <a class="video-link" href="https://www.youtube.com/watch?v=4keEPSFyxQc" target="_blank" rel="noopener">เปิดดูบน YouTube: youtube.com/watch?v=4keEPSFyxQc</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ภาคฝึกปฏิบัติด้วยตนเอง -->
+    <section class="page-break">
+      <h2>ภาคฝึกปฏิบัติด้วยตนเองประจำสัปดาห์ที่ 3</h2>
+      <div class="teacher-talk">
+        <p class="teacher-talk-label">คำแนะนำจากอาจารย์ก่อนเริ่มฝึกที่บ้านหรือหอพัก</p>
+        <p style="margin-bottom: 0;">นักศึกษาไม่จำเป็นต้องแต่งชุดนักศึกษาเต็มยศในวันหยุดนะคะ ขอแค่สวมชุดสุภาพที่คล่องตัว เตรียมกระจกบานใหญ่หรือตั้งมือถือไว้บนโต๊ะ/ชั้นวางให้เห็นตัวเราอย่างน้อยตั้งแต่เข่าขึ้นไป (ถ้ามีรูมเมตหรือคนในครอบครัวอยู่ด้วย จะชวนเขามาช่วยดูให้ก็ได้ค่ะ แต่ถ้าอยู่คนเดียวก็ทำได้ครบทุกข้อแน่นอน) ข้อมูลที่พิมพ์ลงในหน้านี้จะถูกจำไว้ในเบราว์เซอร์เครื่องตัวเองอัตโนมัติ และเมื่อทำครบแล้วให้กดปุ่ม <strong>“ส่งงานสัปดาห์ที่ 3 เข้าสู่ Google Sheet ของอาจารย์”</strong> ด้านล่างภายในวันอาทิตย์ที่ 20 ธันวาคม 2569 เวลา 23.59 น. ค่ะ</p>
+      </div>
+
+      <div class="student-line">
+        <label><strong>ชื่อ–สกุล *</strong><input type="text" id="stuName" class="dot-input persist" placeholder="เช่น นางสาวสมใจ รักเกษตร" aria-label="ชื่อ–สกุล"></label>
+        <label><strong>รหัสนักศึกษา *</strong><input type="text" id="stuId" class="dot-input persist" placeholder="เช่น 6811103XX" aria-label="รหัสนักศึกษา"></label>
+        <label style="flex: 0 1 190px;"><strong>กลุ่มเรียน</strong><input type="text" id="stuGroup" class="dot-input persist" value="ส่งเสริมการเกษตร ปี 2" aria-label="กลุ่มเรียน"></label>
+      </div>
+
+      <h3>ใบกิจกรรมที่ 3.1 แบบสำรวจบุคลิกภาพภายนอกของตนเองหน้ากระจก (Self-Check)</h3>
+      <p><strong>คำชี้แจง</strong> ลองยืนหน้ากระจกหรือเปิดกล้องหน้ามือถือ แล้วเช็กตัวเองตามความเป็นจริงทั้ง 8 ข้ออย่างตรงไปตรงมา (ดูเฉพาะสิ่งที่เราปรับปรุงได้ ไม่ต้องตำหนิรูปร่างหน้าตาของตัวเองนะคะ) เมื่อติ๊กครบ ระบบจะสรุปจำนวนรายการให้เห็นทันที</p>
+
+      <div class="tbl-wrap">
+        <table class="plain-tbl">
+          <thead>
+            <tr>
+              <th style="width: 7%;">ข้อ</th>
+              <th style="width: 44%;">รายการสำรวจบุคลิกภาพภายนอกของตนเอง</th>
+              <th style="width: 13%;">ทำได้ดีแล้ว</th>
+              <th style="width: 13%;">อยากปรับเพิ่ม</th>
+              <th style="width: 23%;">บันทึกสั้น ๆ ของฉัน</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="center">1</td><td>ทรงผมสะอาดเรียบร้อย ไม่ปรกหน้าหรือบังสายตาเวลาพูด</td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck1" value="ok"></td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck1" value="fix"></td><td><input type="text" id="ckNote1" class="dot-input persist" style="width:100%;" aria-label="บันทึกข้อ 1"></td></tr>
+            <tr><td class="center">2</td><td>ความสะอาดของใบหน้า เล็บมือ และกลิ่นกายสดชื่นเหมาะสม</td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck2" value="ok"></td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck2" value="fix"></td><td><input type="text" id="ckNote2" class="dot-input persist" style="width:100%;" aria-label="บันทึกข้อ 2"></td></tr>
+            <tr><td class="center">3</td><td>เสื้อผ้าที่เตรียมไว้สำหรับไปเรียน/ลงพื้นที่ สะอาด รีดเรียบ และสอดคล้องหลัก 4C</td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck3" value="ok"></td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck3" value="fix"></td><td><input type="text" id="ckNote3" class="dot-input persist" style="width:100%;" aria-label="บันทึกข้อ 3"></td></tr>
+            <tr><td class="center">4</td><td>รองเท้าหุ้มส้นหรือผ้าใบที่ใช้ประจำสะอาด ไม่มีคราบโคลน พร้อมใช้งาน</td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck4" value="ok"></td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck4" value="fix"></td><td><input type="text" id="ckNote4" class="dot-input persist" style="width:100%;" aria-label="บันทึกข้อ 4"></td></tr>
+            <tr><td class="center">5</td><td>ท่ายืนลำตัวตั้งตรง ผายไหล่ผ่อนคลาย ไม่ห่อไหล่หรือพักขาข้างเดียว</td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck5" value="ok"></td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck5" value="fix"></td><td><input type="text" id="ckNote5" class="dot-input persist" style="width:100%;" aria-label="บันทึกข้อ 5"></td></tr>
+            <tr><td class="center">6</td><td>ท่าเดินก้าวมั่นคง มองตรงระดับสายตา ไม่เดินลากส้นเท้าหรือก้มมองพื้น</td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck6" value="ok"></td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck6" value="fix"></td><td><input type="text" id="ckNote6" class="dot-input persist" style="width:100%;" aria-label="บันทึกข้อ 6"></td></tr>
+            <tr><td class="center">7</td><td>ท่านั่งหลังตรง นั่งลงอย่างนุ่มนวล วางเข่า ปลายเท้า และมืออย่างสำรวม</td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck7" value="ok"></td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck7" value="fix"></td><td><input type="text" id="ckNote7" class="dot-input persist" style="width:100%;" aria-label="บันทึกข้อ 7"></td></tr>
+            <tr><td class="center">8</td><td>ขณะลองพูดหน้ากล้อง ไม่เผลอทำท่า Adaptors รบกวน (เช่น จับผม โยกตัว กอดอก)</td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck8" value="ok"></td><td class="center"><input class="chk-radio persist-radio" type="radio" name="ck8" value="fix"></td><td><input type="text" id="ckNote8" class="dot-input persist" style="width:100%;" aria-label="บันทึกข้อ 8"></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="calc-note" id="chkSummary"></p>
+
+      <h3>ใบกิจกรรมที่ 3.2 ฝึกปฏิบัติด้วยตนเอง 4 ทักษะ (ตั้งกล้องมือถือถ่ายคลิปสั้นดูทบทวน)</h3>
+      <p><strong>คำชี้แจง</strong> ลองฝึกให้ครบทั้ง 4 ทักษะ โดยตั้งมือถือถ่ายคลิปสั้น ๆ ช่วงละ 30–45 วินาทีแล้วเปิดดูด้วยตนเองทันที (คลิปนี้เก็บไว้ดูปรับท่าทางเองคนเดียวนะคะ ไม่ต้องอัปโหลดส่งและไม่ต้องแชร์ให้ใครดูค่ะ) จากนั้นจดบันทึกสิ่งที่เห็นจากคลิปลงในตาราง</p>
+
+      <div class="tbl-wrap">
+        <table class="plain-tbl">
+          <thead>
+            <tr>
+              <th style="width: 22%;">ทักษะที่ฝึก</th>
+              <th style="width: 39%;">วิธีฝึกด้วยตนเองที่บ้านหรือหอพัก</th>
+              <th style="width: 39%;">สิ่งที่ฉันทำได้ดีและจุดที่ปรับได้หลังดูคลิป</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. ท่ายืนจัดสรีระ</strong></td>
+              <td>ยืนหลังชิดผนังให้ท้ายทอย–ไหล่–สะโพก–ส้นเท้าแตะผนัง ค้างไว้ 10 วินาที แล้วก้าวออกมาหน้ากล้องยืนวางมือระดับเอว 30 วินาที</td>
+              <td><textarea id="st1" class="write-box persist" aria-label="บันทึกทักษะที่ 1"></textarea></td>
+            </tr>
+            <tr>
+              <td><strong>2. ท่าเดินเข้าจุดพูด</strong></td>
+              <td>เดินระยะ 4–6 เมตรเข้ามาหยุดหน้ากล้อง จัดทรงตัวให้มั่นคง กวาดสายตา ยิ้มทักทาย “สวัสดีครับ/ค่ะ” แล้วเดินกลับอย่างนุ่มนวล</td>
+              <td><textarea id="st2" class="write-box persist" aria-label="บันทึกทักษะที่ 2"></textarea></td>
+            </tr>
+            <tr>
+              <td><strong>3. ท่านั่งเก้าอี้และนั่งพื้น</strong></td>
+              <td>ลองเดินเข้าด้านข้างเก้าอี้ นั่งนุ่มนวลวางขาและมือสำรวม จากนั้นลองนั่งพับเพียบบนพื้นห้องและฝึกสลับข้างอย่างเรียบร้อย</td>
+              <td><textarea id="st3" class="write-box persist" aria-label="บันทึกทักษะที่ 3"></textarea></td>
+            </tr>
+            <tr>
+              <td><strong>4. ภาษากายและสายตา</strong></td>
+              <td>ลองพูดอธิบาย “วิธีคัดเลือกเมล็ดพันธุ์หรือดูแลพืชที่ฉันถนัด” 45 วินาทีหน้ากล้อง ใช้มือ Illustrators สบตา 3 จุด และคุม Adaptors</td>
+              <td><textarea id="st4" class="write-box persist" aria-label="บันทึกทักษะที่ 4"></textarea></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>ใบกิจกรรมที่ 3.3 ออกแบบการแต่งกาย 4C และแผนพัฒนาบุคลิกภาพภายนอกของตนเอง</h3>
+      <p><strong>คำชี้แจง</strong> เลือก 1 สถานการณ์งานส่งเสริมการเกษตรที่นักศึกษาสนใจ (เช่น ลงพื้นที่อบรมทำปุ๋ยหมักที่ศาลาหมู่บ้าน เยี่ยมแปลงเกษตรกร หรือสัมภาษณ์ฝึกงานหน่วยงานเกษตร) แล้วออกแบบให้ครบทั้ง 4 หัวข้อ เมื่อทำแบบทดสอบหลังเรียนเสร็จแล้วให้กดปุ่มส่งงานท้ายหน้าเพื่อบันทึกเข้าสู่ Google Sheet ของอาจารย์ภายในวันอาทิตย์ที่ 20 ธันวาคม 2569 เวลา 23.59 น. ค่ะ</p>
+
+      <div class="tbl-wrap">
+        <table class="plain-tbl">
+          <thead>
+            <tr>
+              <th style="width: 31%;">หัวข้อการออกแบบและวางแผน</th>
+              <th style="width: 69%;">รายละเอียดของนักศึกษา</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. สถานการณ์ที่เลือกและกลุ่มผู้ฟัง</strong><br>(ระบุสถานที่ กิจกรรม และลักษณะผู้ฟัง)</td><td><textarea id="ws1" class="write-box persist" aria-label="สถานการณ์ที่เลือก"></textarea></td></tr>
+            <tr><td><strong>2. แนวทางแต่งกายและสุขอนามัยตามหลัก 4C</strong><br>(อธิบายให้ครบทั้ง Context, Culture, Comfort, Credibility)</td><td><textarea id="ws2" class="write-box tall persist" aria-label="แนวทางแต่งกาย 4C"></textarea></td></tr>
+            <tr><td><strong>3. ระยะห่าง (Proxemics) และภาษากาย</strong><br>(เลือกระยะห่างระดับใด ใช้ Illustrators อย่างไร และจะคุม Adaptors ข้อไหนของตัวเอง)</td><td><textarea id="ws3" class="write-box tall persist" aria-label="ระยะห่างและภาษากาย"></textarea></td></tr>
+            <tr><td><strong>4. แผนปรับปรุงท่วงท่าตนเอง 2 ข้อ</strong><br>(ระบุสิ่งที่พบจากคลิปในใบกิจกรรม 3.2 และวิธีฝึกให้เป็นนิสัยใน 2 สัปดาห์ข้างหน้า)</td><td><textarea id="ws4" class="write-box persist" aria-label="แผนปรับปรุง 2 ข้อ"></textarea></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="tbl-cap"><strong>ตารางที่ 3.5</strong> เกณฑ์รูบิคประเมินงานฝึกปฏิบัติด้วยตนเองและใบกิจกรรมที่ 3.3 (คะแนนเต็ม 10 คะแนน ผ่านขั้นต่ำระดับ “พอใช้” = 5–6 คะแนน; Brookhart, 2013)</p>
+      <div class="tbl-wrap">
+        <table class="rubric-tbl">
+          <thead>
+            <tr>
+              <th style="width: 24%;">เกณฑ์การประเมิน</th>
+              <th style="width: 19%;">อ่อน (0–4 คะแนน)</th>
+              <th style="width: 19%;">พอใช้ (5–6 คะแนน)<br>(เกณฑ์ผ่านขั้นต่ำ)</th>
+              <th style="width: 19%;">ดี (7–8 คะแนน)</th>
+              <th style="width: 19%;">ดีมาก (9–10 คะแนน)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. การประยุกต์ใช้หลัก 4C และสุขอนามัย</strong></td><td>เลือกชุดไม่สอดคล้องกับบริบท หรืออธิบายไม่ครบองค์ประกอบ</td><td>อธิบายหลัก 4C ได้บางส่วนแต่ยังกว้าง ไม่เฉพาะเจาะจงกับงานเกษตร</td><td>วิเคราะห์ครบทั้ง 4C และสุขอนามัย เหมาะกับสถานที่และชุมชน</td><td>วิเคราะห์ละเอียด ครบทั้ง 4C คำนึงถึงความปลอดภัยและวัฒนธรรมชุมชนชัดเจน</td></tr>
+            <tr><td><strong>2. การประยุกต์ใช้ภาษากายและระยะห่าง</strong></td><td>ไม่ได้เชื่อมโยงทฤษฎีภาษากายหรือระยะห่าง (Proxemics)</td><td>ระบุระยะห่างหรือภาษากายได้บ้างแต่ยังไม่เชื่อมโยงกับสถานการณ์</td><td>เลือกระยะห่างถูกต้อง ระบุการใช้ Illustrators และการคุม Adaptors ชัด</td><td>ออกแบบภาษากาย สีหน้า สายตา และระยะห่างได้สอดรับกับผู้ฟังทุกช่วงกิจกรรม</td></tr>
+            <tr><td><strong>3. การสะท้อนผลการฝึกปฏิบัติ (3.1–3.2)</strong></td><td>ไม่ได้บันทึกผลการฝึก หรือเขียนสั้นเกินไปจนไม่เห็นการสังเกตตนเอง</td><td>บันทึกครบแต่ยังสะท้อนเพียงผิวเผิน ไม่ระบุจุดที่เห็นจากคลิป</td><td>สะท้อนจุดแข็งและจุดที่ควรปรับจากการฝึกท่ายืน เดิน นั่ง และพูดได้ชัดเจน</td><td>สะท้อนตนเองอย่างซื่อสัตย์ เชื่อมโยงสิ่งที่เห็นในคลิปกับหลักสรีระและ Adaptors ได้แม่นยำ</td></tr>
+            <tr><td><strong>4. แผนพัฒนาบุคลิกภาพ 2 ข้อ</strong></td><td>ไม่มีแผนพัฒนา หรือเขียนเป้าหมายลอย ๆ ทำตามไม่ได้จริง</td><td>มีแผน 2 ข้อแต่ยังไม่ระบุวิธีฝึกหรือช่วงเวลาที่ชัดเจน</td><td>แผนทั้ง 2 ข้อทำได้จริงและสอดคล้องกับจุดบกพร่องที่พบจากการฝึก</td><td>แผนเป็นรูปธรรม วัดผลได้จริง มีความต่อเนื่องและเชื่อมโยงสู่การเรียนสัปดาห์ถัดไป</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- แบบทดสอบหลังเรียน -->
+    <section class="page-break">
+      <h2>แบบทดสอบหลังเรียนประจำบทที่ 3 (Post-test)</h2>
+      <p><strong>คำชี้แจง</strong> แบ่งเป็นตอนที่ 1 ปรนัย 8 ข้อ (8 คะแนน) และตอนที่ 2 อัตนัยกรณีศึกษา 2 ข้อ (10 คะแนน) รวม 18 คะแนน เมื่อนักศึกษาทำครบทุกข้อและกดปุ่มส่งงานด้านล่าง ระบบจะส่งคำตอบทั้งหมดไปยัง Google Sheet ของอาจารย์ผู้สอนทันที พร้อมแสดงคะแนนและคำอธิบายตอนที่ 1 ให้ทบทวนหลังส่งงานค่ะ</p>
+
+      <h3>ตอนที่ 1 แบบทดสอบปรนัย (เลือกคำตอบที่ถูกต้องที่สุดเพียงข้อเดียว ข้อละ 1 คะแนน)</h3>
+
+      <div class="q-block" data-q="q1">
+        <p class="q-stem"><strong>1.</strong> ผลการวิจัยของ Willis และ Todorov (2006) และ Ambady และ Rosenthal (1992) สะท้อนข้อค้นพบสำคัญใดเกี่ยวกับความประทับใจแรกพบ (First Impression)</p>
+        <ul class="q-list">
+          <li><label><input type="radio" name="q1" value="ก" class="persist-radio"><span>ก. ผู้รับสารต้องใช้เวลาสนทนาอย่างน้อย 30 นาทีจึงจะเริ่มประเมินความน่าเชื่อถือของผู้พูด</span></label></li>
+          <li><label><input type="radio" name="q1" value="ข" class="persist-radio"><span>ข. ผู้รับสารสามารถประเมินความเป็นมิตรและความน่าไว้วางใจเบื้องต้นจากสีหน้าและพฤติกรรมอวัจนภาษาได้ภายในเสี้ยววินาทีถึงไม่กี่วินาที</span></label></li>
+          <li><label><input type="radio" name="q1" value="ค" class="persist-radio"><span>ค. ความประทับใจแรกพบขึ้นอยู่กับราคาของเครื่องแต่งกายเพียงประการเดียว</span></label></li>
+          <li><label><input type="radio" name="q1" value="ง" class="persist-radio"><span>ง. พฤติกรรมอวัจนภาษาไม่มีความสัมพันธ์ใด ๆ กับการตัดสินความน่าเชื่อถือของผู้พูด</span></label></li>
+        </ul>
+        <div class="q-feedback" id="fb-q1"></div>
+      </div>
+
+      <div class="q-block" data-q="q2">
+        <p class="q-stem"><strong>2.</strong> ข้อใดอธิบายขอบเขตทางวิชาการของงานวิจัยเรื่องสัดส่วน 7–38–55 ของ Mehrabian (1972) ได้ถูกต้องที่สุด</p>
+        <ul class="q-list">
+          <li><label><input type="radio" name="q2" value="ก" class="persist-radio"><span>ก. เนื้อหาความรู้ทางวิชาการเกษตรมีความสำคัญในการบรรยายเพียงร้อยละ 7 เท่านั้น</span></label></li>
+          <li><label><input type="radio" name="q2" value="ข" class="persist-radio"><span>ข. ผู้พูดไม่จำเป็นต้องเตรียมข้อมูลวิชาการ หากแต่งกายดีและใช้ภาษากายเก่งก็เพียงพอ</span></label></li>
+          <li><label><input type="radio" name="q2" value="ค" class="persist-radio"><span>ค. สัดส่วนดังกล่าวใช้เฉพาะบริบทการสื่อสารความรู้สึกและทัศนคติเมื่อถ้อยคำกับอวัจนภาษาขัดแย้งกัน โดยผู้ฟังจะเชื่อน้ำเสียงและภาษากายมากกว่าคำพูด</span></label></li>
+          <li><label><input type="radio" name="q2" value="ง" class="persist-radio"><span>ง. กฎดังกล่าวพิสูจน์ว่าการสื่อสารด้วยคำพูดไม่มีผลต่อการรับรู้ของเกษตรกรเลย</span></label></li>
+        </ul>
+        <div class="q-feedback" id="fb-q2"></div>
+      </div>
+
+      <div class="q-block" data-q="q3">
+        <p class="q-stem"><strong>3.</strong> นักส่งเสริมการเกษตรต้องลงพื้นที่สาธิตการทำปุ๋ยหมักในแปลงเกษตรกลางแจ้งและร่วมนั่งพับเพียบพูดคุยในศาลาวัด การแต่งกายในข้อใดสอดคล้องกับหลัก 4C (Context, Culture, Comfort, Credibility) มากที่สุด</p>
+        <ul class="q-list">
+          <li><label><input type="radio" name="q3" value="ก" class="persist-radio"><span>ก. สวมชุดสูทผ้าหนาเต็มยศพร้อมรองเท้าหนังขัดมันเพื่อให้ดูเป็นทางการที่สุด</span></label></li>
+          <li><label><input type="radio" name="q3" value="ข" class="persist-radio"><span>ข. สวมเสื้อสายเดี่ยว กางเกงขาสั้น และรองเท้าแตะเพื่อคลายความร้อนในพื้นที่</span></label></li>
+          <li><label><input type="radio" name="q3" value="ค" class="persist-radio"><span>ค. สวมชุดลำลองแฟชั่นสีสะท้อนแสงและเครื่องประดับทองคำหลายชิ้นเพื่อสร้างความโดดเด่น</span></label></li>
+          <li><label><input type="radio" name="q3" value="ง" class="persist-radio"><span>ง. สวมเสื้อโปโลหรือเสื้อเชิ้ตแขนยาวสุภาพ กางเกงขายาวที่เคลื่อนไหวคล่องตัว และรองเท้าหุ้มส้นที่ทำความสะอาดง่าย</span></label></li>
+        </ul>
+        <div class="q-feedback" id="fb-q3"></div>
+      </div>
+
+      <div class="q-block" data-q="q4">
+        <p class="q-stem"><strong>4.</strong> ข้อใดกล่าวถูกต้องที่สุดเกี่ยวกับการจัดแนวสรีระในท่าทางการยืนและการเดินอย่างสง่างาม</p>
+        <ul class="q-list">
+          <li><label><input type="radio" name="q4" value="ก" class="persist-radio"><span>ก. ยืนเกร็งไหล่ยกสูง ก้มคางชิดอก และลงน้ำหนักตัวไว้ที่ขาข้างใดข้างหนึ่งตลอดเวลา</span></label></li>
+          <li><label><input type="radio" name="q4" value="ข" class="persist-radio"><span>ข. เดินก้าวยาวที่สุดเท่าที่ทำได้ ก้มมองพื้นเพื่อระวังสะดุด และกอดอกไว้ขณะเดิน</span></label></li>
+          <li><label><input type="radio" name="q4" value="ค" class="persist-radio"><span>ค. ลำตัวตั้งตรงผ่อนคลาย คางขนานพื้น ผายไหล่เป็นธรรมชาติ ก้าวเดินลงส้นเท้าแล้วถ่ายน้ำหนักสู่ปลายเท้าอย่างมั่นคง</span></label></li>
+          <li><label><input type="radio" name="q4" value="ง" class="persist-radio"><span>ง. ยืนเอามือล้วงกระเป๋ากางเกงทั้งสองข้างเพื่อให้ดูเป็นกันเองกับผู้ฟังในที่สาธารณะ</span></label></li>
+        </ul>
+        <div class="q-feedback" id="fb-q4"></div>
+      </div>
+
+      <div class="q-block" data-q="q5">
+        <p class="q-stem"><strong>5.</strong> ในการฝึกปฏิบัติท่านั่งเก้าอี้สำหรับผู้ที่สวมกระโปรงและเข้าร่วมประชุมทางวิชาการ ข้อใดปฏิบัติได้ถูกต้องและสำรวมที่สุด</p>
+        <ul class="q-list">
+          <li><label><input type="radio" name="q5" value="ก" class="persist-radio"><span>ก. เดินเข้าด้านข้างเก้าอี้ รวบชายกระโปรงอย่างสุภาพ นั่งประมาณสองในสามของเบาะ หลังตรง เข่าชิดและเอียงปลายขาไปทางเดียวกัน</span></label></li>
+          <li><label><input type="radio" name="q5" value="ข" class="persist-radio"><span>ข. เดินเข้าด้านหน้าแล้วทิ้งน้ำหนักตัวลงนั่งเต็มแรงพร้อมเอนหลังพิงพนักจนสุด</span></label></li>
+          <li><label><input type="radio" name="q5" value="ค" class="persist-radio"><span>ค. นั่งไขว่ห้างสูงระดับเข่าและแกว่งปลายเท้าตามจังหวะเพื่อลดความตึงเครียด</span></label></li>
+          <li><label><input type="radio" name="q5" value="ง" class="persist-radio"><span>ง. นั่งหมิ่นปลายเก้าอี้ กางเข่ากว้าง และวางข้อศอกเท้าคางบนโต๊ะประชุม</span></label></li>
+        </ul>
+        <div class="q-feedback" id="fb-q5"></div>
+      </div>
+
+      <div class="q-block" data-q="q6">
+        <p class="q-stem"><strong>6.</strong> ขณะนำเสนอแผนส่งเสริมการปลูกพืชหลังนา นักศึกษาคนหนึ่งเผลอกดปากกาเล่นซ้ำ ๆ ลูบผม และดึงชายเสื้อตลอดเวลา พฤติกรรมดังกล่าวจัดเป็นอวัจนภาษาประเภทใดตามการจำแนกของ Ekman และ Friesen (1969)</p>
+        <ul class="q-list">
+          <li><label><input type="radio" name="q6" value="ก" class="persist-radio"><span>ก. สัญลักษณ์แทนคำพูด (Emblems)</span></label></li>
+          <li><label><input type="radio" name="q6" value="ข" class="persist-radio"><span>ข. ท่าทางประกอบคำอธิบาย (Illustrators)</span></label></li>
+          <li><label><input type="radio" name="q6" value="ค" class="persist-radio"><span>ค. ท่าทางกำกับจังหวะสนทนา (Regulators)</span></label></li>
+          <li><label><input type="radio" name="q6" value="ง" class="persist-radio"><span>ง. ท่าทางคลายความเครียด (Adaptors)</span></label></li>
+        </ul>
+        <div class="q-feedback" id="fb-q6"></div>
+      </div>
+
+      <div class="q-block" data-q="q7">
+        <p class="q-stem"><strong>7.</strong> เหตุใดการเปิดโอกาสให้นักศึกษาฝึกปฏิบัติยืน เดิน นั่ง ตามแบบอย่างและฝึกซ้ำพร้อมดูคลิปทบทวนตนเอง จึงสอดคล้องกับแนวคิดทักษะพิสัยของ Simpson (1972)</p>
+        <ul class="q-list">
+          <li><label><input type="radio" name="q7" value="ก" class="persist-radio"><span>ก. เพราะช่วยให้ผู้เรียนพัฒนาทักษะทางกายจากการรับรู้และปฏิบัติตามการชี้แนะไปสู่ความชำนาญที่เป็นธรรมชาติ</span></label></li>
+          <li><label><input type="radio" name="q7" value="ข" class="persist-radio"><span>ข. เพราะช่วยลดความจำเป็นในการเรียนรู้ทฤษฎีการสื่อสารทั้งหมด</span></label></li>
+          <li><label><input type="radio" name="q7" value="ค" class="persist-radio"><span>ค. เพราะเป็นการเน้นการท่องจำนิยามคำศัพท์ทางจิตวิทยาเพียงด้านเดียว</span></label></li>
+          <li><label><input type="radio" name="q7" value="ง" class="persist-radio"><span>ง. เพราะช่วยหลีกเลี่ยงการประเมินผลและการปรับปรุงตนเอง</span></label></li>
+        </ul>
+        <div class="q-feedback" id="fb-q7"></div>
+      </div>
+
+      <div class="q-block" data-q="q8">
+        <p class="q-stem"><strong>8.</strong> นักส่งเสริมการเกษตรเดินเข้าไปดูอาการใบไหม้ของต้นข้าวและให้คำปรึกษาเกษตรกรแบบตัวต่อตัวในแปลงนา ควรจัดระยะห่างระหว่างบุคคลในระดับใดตามทฤษฎี Proxemics ของ Hall (1966)</p>
+        <ul class="q-list">
+          <li><label><input type="radio" name="q8" value="ก" class="persist-radio"><span>ก. ระยะสนิทสนม (Intimate Distance: 0–45 ซม.)</span></label></li>
+          <li><label><input type="radio" name="q8" value="ข" class="persist-radio"><span>ข. ระยะส่วนบุคคล (Personal Distance: 45 ซม.–1.2 ม.)</span></label></li>
+          <li><label><input type="radio" name="q8" value="ค" class="persist-radio"><span>ค. ระยะสาธารณะ (Public Distance: มากกว่า 3.6 ม.)</span></label></li>
+          <li><label><input type="radio" name="q8" value="ง" class="persist-radio"><span>ง. ยืนห่างเกิน 10 เมตรเพื่อรักษามาตรฐานความปลอดภัย</span></label></li>
+        </ul>
+        <div class="q-feedback" id="fb-q8"></div>
+      </div>
+
+      <h3>ตอนที่ 2 แบบทดสอบอัตนัยประยุกต์กรณีศึกษา (ข้อละ 5 คะแนน รวม 10 คะแนน)</h3>
+      <div class="example-box">
+        <strong>กรณีศึกษาสมมติ</strong> นางสาวปภาวรินทร์ นักศึกษาส่งเสริมการเกษตรชั้นปีที่ 2 ได้รับมอบหมายให้ร่วมจัดอบรมเกษตรกร 25 คน เรื่อง “การจัดการศัตรูพืชแบบผสมผสาน” ณ ศาลาประชาคมหมู่บ้านในช่วงเช้า และเดินสาธิตในแปลงผักช่วงบ่าย วันงานเธอสวมกระโปรงทรงเอรัดรูป รองเท้าส้นสูง และปล่อยผมยาวปิดแก้ม เมื่อขึ้นบรรยายหน้าศาลาด้วยความตื่นเต้น เธอยืนห่อไหล่ ก้มหน้าอ่านเอกสารในมือ ยืนชิดโต๊ะจนแทบไม่ขยับตัว เผลอลูบผมบ่อยครั้ง และเมื่อเกษตรกรยกมือถาม เธอเผลอขมวดคิ้วแล้วตอบสั้น ๆ โดยไม่สบตา ส่งผลให้บรรยากาศการอบรมค่อนข้างเกร็งและเกษตรกรไม่กล้าซักถามต่อ
+      </div>
+
+      <div class="q-block">
+        <p class="q-stem"><strong>9.</strong> จากกรณีศึกษาข้างต้น จงวิเคราะห์จุดที่ควรปรับปรุงด้านบุคลิกภาพภายนอกของนางสาวปภาวรินทร์ โดยอ้างอิงหลักวิชาการอย่างน้อย 2 แนวคิดที่เรียนในบทที่ 3 (เช่น หลัก 4C การแต่งกาย แนวคิดของ Mehrabian การจำแนกอวัจนภาษาของ Ekman และ Friesen หรือการจัดแนวสรีระ) พร้อมอธิบายว่าส่งผลต่อความรู้สึกและความเชื่อมั่นของเกษตรกรอย่างไร (5 คะแนน)</p>
+        <textarea id="q9" class="write-box tall persist" aria-label="คำตอบข้อ 9"></textarea>
+      </div>
+
+      <div class="q-block">
+        <p class="q-stem"><strong>10.</strong> จงเสนอแนวทางปรับปรุงบุคลิกภาพภายนอกของนางสาวปภาวรินทร์ให้เหมาะกับทั้งช่วงบรรยายในศาลาประชาคมและช่วงลงแปลงผักอย่างเป็นรูปธรรมอย่างน้อย 4 ประเด็น ครอบคลุมด้านการแต่งกาย ท่วงท่า ภาษากาย และระยะห่างระหว่างบุคคล (5 คะแนน)</p>
+        <textarea id="q10" class="write-box tall persist" aria-label="คำตอบข้อ 10"></textarea>
+      </div>
+
+      <!-- ส่วนยืนยันและส่งงานเข้าสู่ Google Sheet ของอาจารย์ -->
+      <div class="submit-panel no-print" id="submitSection">
+        <p class="submit-panel-title">ยืนยันและส่งงานสัปดาห์ที่ 3 เข้าสู่ระบบ Google Sheet ของอาจารย์ผู้สอน</p>
+        <p style="margin: 0 0 6px 0; font-size: 15px;">กำหนดส่ง: <strong>ภายในวันอาทิตย์ที่ 20 ธันวาคม 2569 เวลา 23.59 น. (เที่ยงคืน)</strong> — นับเป็น <strong>คะแนนเข้าเรียน</strong> และ <strong>คะแนนเก็บประจำสัปดาห์ที่ 3</strong> ค่ะ เมื่อกดส่ง ระบบจะบันทึกข้อมูลใบกิจกรรม 3.1–3.3 และแบบทดสอบหลังเรียนทั้งหมดไปยัง Google Sheet ของอาจารย์ทันที</p>
+        <label class="pledge-row">
+          <input type="checkbox" id="integrityPledge">
+          <span>ข้าพเจ้าขอยืนยันว่าได้ศึกษาเนื้อหา ฝึกปฏิบัติด้วยตนเอง และเขียนคำตอบทั้งหมดด้วยความซื่อสัตย์ทางวิชาการ</span>
+        </label>
+        <div class="submit-actions">
+          <button type="button" id="btnSubmitSheet" class="btn-plain btn-primary btn-submit-lg" onclick="submitWeek3Work()">ส่งงานสัปดาห์ที่ 3 เข้าสู่ Google Sheet ของอาจารย์</button>
+          <button type="button" class="btn-plain" onclick="window.print()">บันทึกสำเนาเป็น PDF เก็บไว้เอง</button>
+        </div>
+        <div class="submit-status" id="submitStatus"></div>
+      </div>
+
+      <div class="note-box">
+        <strong>นัดหมายสัปดาห์ที่ 4 (วันพุธที่ 23 ธันวาคม 2569 เวลา 13.00–17.30 น. ห้องเรียน 2205 อาคารเรียนรวม 2)</strong><br>
+        กลับมาพบกันตามปกติในบทที่ 4 ค่ะ อย่าลืมกดส่งงานสัปดาห์ที่ 3 ผ่านปุ่มด้านบนภายใน <strong>วันอาทิตย์ที่ 20 ธันวาคม 2569 เวลา 23.59 น.</strong> เพื่อบันทึกเวลาเข้าเรียนและคะแนนเก็บสัปดาห์นี้ด้วยนะคะ
+      </div>
+    </section>
+
+    <section>
+      <h2>เอกสารอ้างอิงประจำบทที่ 3</h2>
+      <ul class="ref-list">
+        <li>ทิศนา แขมมณี. (2560). <em>ศาสตร์การสอน: องค์ความรู้เพื่อการจัดกระบวนการเรียนรู้ที่มีประสิทธิภาพ</em> (พิมพ์ครั้งที่ 21). สำนักพิมพ์แห่งจุฬาลงกรณ์มหาวิทยาลัย.</li>
+        <li>ปราณี สุรสิทธิ์. (2556). <em>การพัฒนาบุคลิกภาพเพื่องานนิเทศศาสตร์</em> (พิมพ์ครั้งที่ 3). แสงดาว.</li>
+        <li>Ambady, N., &amp; Rosenthal, R. (1992). Thin slices of expressive behavior as predictors of interpersonal consequences: A meta-analysis. <em>Psychological Bulletin</em>, 111(2), 256–274.</li>
+        <li>Anderson, L. W., &amp; Krathwohl, D. R. (Eds.). (2001). <em>A taxonomy for learning, teaching, and assessing: A revision of Bloom's taxonomy of educational objectives</em>. Longman.</li>
+        <li>Biggs, J., &amp; Tang, C. (2011). <em>Teaching for quality learning at university: What the student does</em> (4th ed.). McGraw-Hill / Open University Press.</li>
+        <li>Brookhart, S. M. (2013). <em>How to create and use rubrics for formative assessment and grading</em>. ASCD.</li>
+        <li>Burgoon, J. K., Guerrero, L. K., &amp; Floyd, K. (2016). <em>Nonverbal communication</em>. Routledge.</li>
+        <li>Damhorst, M. L. (1990). In search of a common thread: Classification of information communicated through dress. <em>Clothing and Textiles Research Journal</em>, 8(2), 1–12.</li>
+        <li>Ekman, P., &amp; Friesen, W. V. (1969). The repertoire of nonverbal behavior: Categories, origins, usage, and coding. <em>Semiotica</em>, 1(1), 49–98.</li>
+        <li>Hall, E. T. (1966). <em>The hidden dimension</em>. Doubleday.</li>
+        <li>Knapp, M. L., Hall, J. A., &amp; Horgan, T. G. (2014). <em>Nonverbal communication in human interaction</em> (8th ed.). Wadsworth Cengage Learning.</li>
+        <li>Mehrabian, A. (1972). <em>Nonverbal communication</em>. Aldine-Atherton.</li>
+        <li>Molloy, J. T. (1975). <em>Dress for success</em>. Peter H. Wyden.</li>
+        <li>Simpson, E. J. (1972). <em>The classification of educational objectives in the psychomotor domain</em>. Gryphon House.</li>
+        <li>Willis, J., &amp; Todorov, A. (2006). First impressions: Making up your mind after a 100-ms exposure to a face. <em>Psychological Science</em>, 17(7), 592–598.</li>
+      </ul>
+      <footer class="doc-foot">
+        <span>เอกสารประกอบการสอนสำหรับนักศึกษา รายวิชา 713221-167 บทที่ 3</span>
+        <span>อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์ ภาคการศึกษาที่ 2 ปีการศึกษา 2569</span>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      // วางลิงก์ Web App URL จาก Google Apps Script (ไฟล์ 713221-167 ระบบรับส่งใบงานทั้งเทอม) ที่นี่
+      var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxIJsnPU7MsgQBNEVqvHP8lphZDNBIIJMLlHPwUcY8IWveCgAZoqWtRgJz-uZiRjeoA/exec';
+      var DEADLINE_ISO = '2026-12-20T23:59:59+07:00';
+      var STORAGE_KEY = 'course_713221_wk3_draft_v2';
+
+      var answerKey = {
+        q1: { ans: 'ข', exp: 'งานวิจัยของ Willis & Todorov (2006) พบว่ามนุษย์ประเมินใบหน้าเบื้องต้นได้ใน 100 มิลลิวินาที และ Ambady & Rosenthal (1992) ชี้ว่าภาษากายช่วงสั้น ๆ มีผลต่อการตัดสินความน่าเชื่อถือค่ะ' },
+        q2: { ans: 'ค', exp: 'สัดส่วน 7–38–55 ของ Mehrabian (1972) ใช้เฉพาะบริบทการสื่อสารความรู้สึกเมื่อคำพูดกับท่าทางขัดแย้งกัน ไม่ได้หมายความว่าเนื้อหาวิชาการไม่สำคัญนะคะ' },
+        q3: { ans: 'ง', exp: 'เสื้อโปโลหรือเชิ้ตแขนยาวสุภาพ กางเกงขายาว และรองเท้าหุ้มส้นที่ทำความสะอาดง่าย ตอบโจทย์ครบทั้ง Context, Culture, Comfort และ Credibility ค่ะ' },
+        q4: { ans: 'ค', exp: 'แนวสรีระที่สมดุลคือลำตัวตั้งตรงผ่อนคลาย คางขนานพื้น ผายไหล่เป็นธรรมชาติ และก้าวเดินลงส้นเท้าแล้วถ่ายน้ำหนักสู่ปลายเท้าค่ะ' },
+        q5: { ans: 'ก', exp: 'การเดินเข้าด้านข้าง รวบชายกระโปรง นั่งประมาณ 2/3 เบาะ หลังตรง เข่าชิดและเอียงปลายขาไปทางเดียวกันช่วยให้ดูสำรวมและมั่นคงค่ะ' },
+        q6: { ans: 'ง', exp: 'การกดปากกา ลูบผม หรือดึงชายเสื้อซ้ำ ๆ โดยไม่รู้ตัว คือ Adaptors ซึ่งเป็นท่าคลายความเครียดที่ควรสังเกตและค่อย ๆ ลดลงค่ะ' },
+        q7: { ans: 'ก', exp: 'ทักษะพิสัย (Simpson, 1972) พัฒนาจากการรับรู้แบบอย่าง การลงมือทำตามคำแนะนำ และฝึกซ้ำจนร่างกายทำได้อย่างเป็นธรรมชาติค่ะ' },
+        q8: { ans: 'ข', exp: 'การเดินเยี่ยมแปลงและให้คำปรึกษาตัวต่อตัวเหมาะกับระยะส่วนบุคคล (Personal Distance: 45 ซม.–1.2 ม.) ที่ใกล้พอจะดูใบพืชร่วมกันแต่ไม่รุกล้ำพื้นที่ส่วนตัวค่ะ' }
+      };
+
+      function getVal(id) {
+        var el = document.getElementById(id);
+        return el ? el.value.trim() : '';
+      }
+
+      function saveDraft() {
+        try {
+          var data = { inputs: {}, radios: {} };
+          document.querySelectorAll('.persist').forEach(function (el) {
+            if (el.id) data.inputs[el.id] = el.value;
+          });
+          document.querySelectorAll('.persist-radio:checked').forEach(function (r) {
+            data.radios[r.name] = r.value;
+          });
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        } catch (e) {}
+      }
+
+      function loadDraft() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          var data = JSON.parse(raw);
+          if (data.inputs) {
+            Object.keys(data.inputs).forEach(function (id) {
+              var el = document.getElementById(id);
+              if (el) el.value = data.inputs[id];
+            });
+          }
+          if (data.radios) {
+            Object.keys(data.radios).forEach(function (name) {
+              var sel = document.querySelector('input[name="' + name + '"][value="' + data.radios[name] + '"]');
+              if (sel) sel.checked = true;
+            });
+          }
+        } catch (e) {}
+      }
+
+      function updateSummary() {
+        var sumEl = document.getElementById('chkSummary');
+        var ok = 0, fix = 0;
+        for (var i = 1; i <= 8; i++) {
+          var sel = document.querySelector('input[name="ck' + i + '"]:checked');
+          if (sel) {
+            if (sel.value === 'ok') ok++;
+            else fix++;
+          }
+        }
+        if (ok + fix > 0) {
+          sumEl.textContent = 'สำรวจตนเองแล้ว ' + (ok + fix) + ' จาก 8 รายการ (ทำได้ดีแล้ว ' + ok + ' รายการ | อยากปรับเพิ่มในการฝึกวันนี้ ' + fix + ' รายการ)';
+        } else {
+          sumEl.textContent = '';
+        }
+      }
+
+      function revealPostTestFeedback() {
+        Object.keys(answerKey).forEach(function (q) {
+          var sel = document.querySelector('input[name="' + q + '"]:checked');
+          var fb = document.getElementById('fb-' + q);
+          if (!fb) return;
+          fb.style.display = 'block';
+          if (sel && sel.value === answerKey[q].ans) {
+            fb.className = 'q-feedback correct';
+            fb.textContent = 'ถูกต้องค่ะ! ' + answerKey[q].exp;
+          } else {
+            fb.className = 'q-feedback wrong';
+            fb.textContent = 'คำตอบที่ถูกต้องคือข้อ ' + answerKey[q].ans + ' — ' + answerKey[q].exp;
+          }
+        });
+      }
+
+      function showStatus(type, htmlMsg) {
+        var el = document.getElementById('submitStatus');
+        el.className = 'submit-status ' + type;
+        el.innerHTML = htmlMsg;
+        el.style.display = 'block';
+      }
+
+      window.clearSavedDraft = function () {
+        if (!confirm('ต้องการล้างข้อความและตัวเลือกที่พิมพ์ไว้ทั้งหมดในหน้านี้ใช่ไหมคะ')) return;
+        try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+        document.querySelectorAll('.persist').forEach(function (el) {
+          if (el.id === 'stuGroup') el.value = 'ส่งเสริมการเกษตร ปี 2';
+          else el.value = '';
+        });
+        document.querySelectorAll('.persist-radio').forEach(function (r) { r.checked = false; });
+        var pledge = document.getElementById('integrityPledge');
+        if (pledge) pledge.checked = false;
+        Object.keys(answerKey).forEach(function (q) {
+          var fb = document.getElementById('fb-' + q);
+          if (fb) { fb.style.display = 'none'; fb.textContent = ''; }
+        });
+        document.getElementById('submitStatus').style.display = 'none';
+        updateSummary();
+      };
+
+      window.submitWeek3Work = async function () {
+        var stuName = getVal('stuName');
+        var stuId = getVal('stuId').replace(/\s+/g, '');
+        var stuGroup = getVal('stuGroup') || '-';
+        var missing = [];
+
+        if (!stuName) missing.push('ชื่อ–สกุล');
+        if (!stuId) missing.push('รหัสนักศึกษา');
+
+        var ckOk = 0, ckFix = 0, ckDetailArr = [];
+        for (var i = 1; i <= 8; i++) {
+          var ckSel = document.querySelector('input[name="ck' + i + '"]:checked');
+          var note = getVal('ckNote' + i);
+          if (!ckSel) {
+            missing.push('ใบกิจกรรม 3.1 ข้อ ' + i);
+          } else {
+            if (ckSel.value === 'ok') ckOk++; else ckFix++;
+            ckDetailArr.push(i + ':' + (ckSel.value === 'ok' ? 'ดีแล้ว' : 'ปรับเพิ่ม') + (note ? '(' + note + ')' : ''));
+          }
+        }
+
+        var st1 = getVal('st1'), st2 = getVal('st2'), st3 = getVal('st3'), st4 = getVal('st4');
+        if (!st1 || !st2 || !st3 || !st4) missing.push('บันทึกผลฝึกปฏิบัติในใบกิจกรรม 3.2 ให้ครบทั้ง 4 ทักษะ');
+
+        var ws1 = getVal('ws1'), ws2 = getVal('ws2'), ws3 = getVal('ws3'), ws4 = getVal('ws4');
+        if (!ws1 || !ws2 || !ws3 || !ws4) missing.push('ใบกิจกรรม 3.3 ให้ครบทั้ง 4 หัวข้อ');
+
+        var mcqAnswers = {};
+        var mcqScore = 0;
+        var mcqSummaryParts = [];
+        for (var m = 1; m <= 8; m++) {
+          var qKey = 'q' + m;
+          var qSel = document.querySelector('input[name="' + qKey + '"]:checked');
+          if (!qSel) {
+            missing.push('แบบทดสอบปรนัย ข้อ ' + m);
+          } else {
+            mcqAnswers[String(m)] = qSel.value;
+            var isRight = qSel.value === answerKey[qKey].ans;
+            if (isRight) mcqScore++;
+            mcqSummaryParts.push(m + ':' + qSel.value + '(' + (isRight ? '✓' : '✗') + ')');
+          }
+        }
+
+        var q9 = getVal('q9'), q10 = getVal('q10');
+        if (!q9) missing.push('แบบทดสอบอัตนัย ข้อ 9');
+        if (!q10) missing.push('แบบทดสอบอัตนัย ข้อ 10');
+
+        if (!document.getElementById('integrityPledge').checked) {
+          missing.push('ติ๊กช่องยืนยันความซื่อสัตย์ทางวิชาการ');
+        }
+
+        if (missing.length > 0) {
+          showStatus('err', '<strong>ยังกรอกข้อมูลไม่ครบค่ะ</strong> กรุณาตรวจสอบรายการต่อไปนี้ก่อนกดส่ง:<br>• ' + missing.join('<br>• '));
+          return;
+        }
+
+        if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.indexOf('https://script.google.com/') !== 0) {
+          showStatus('err', 'ระบบยังไม่ได้เชื่อมต่อลิงก์ Google Sheet ของอาจารย์ กรุณาแจ้งอาจารย์ผู้สอนหรือกดปุ่ม “บันทึกสำเนาเป็น PDF เก็บไว้เอง” ไว้ก่อนนะคะ');
+          return;
+        }
+
+        var now = new Date();
+        var deadline = new Date(DEADLINE_ISO);
+        var isLate = now.getTime() > deadline.getTime();
+        var submissionStatus = isLate ? 'ส่งช้า (หลัง 20 ธ.ค. 2569 23:59 น.)' : 'ตรงเวลา (นับเข้าเรียนสัปดาห์ที่ 3)';
+
+        var payload = {
+          courseCode: '713221-167',
+          week: 'Week3',
+          studentId: stuId,
+          studentName: stuName,
+          studentGroup: stuGroup,
+          selfCheckSummary: 'ทำได้ดี ' + ckOk + '/8 | ปรับเพิ่ม ' + ckFix + '/8',
+          selfCheckDetails: ckDetailArr.join(' ; '),
+          practiceStand: st1,
+          practiceWalk: st2,
+          practiceSit: st3,
+          practiceBodyLang: st4,
+          planScenario: ws1,
+          plan4C: ws2,
+          planProxemicsBody: ws3,
+          planImprove2: ws4,
+          mcqAnswers: mcqAnswers,
+          mcqSummary: mcqSummaryParts.join(' '),
+          mcqScore: mcqScore,
+          q9: q9,
+          q10: q10,
+          submissionStatus: submissionStatus,
+          integrityPledge: true
+        };
+
+        var btn = document.getElementById('btnSubmitSheet');
+        btn.disabled = true;
+        btn.textContent = 'กำลังส่งงานเข้าสู่ Google Sheet...';
+        showStatus('info', 'กำลังส่งข้อมูลของ <strong>' + stuName + ' (' + stuId + ')</strong> ไปยัง Google Sheet ของอาจารย์ กรุณารอสักครู่ค่ะ...');
+
+        try {
+          var res = await fetch(APPS_SCRIPT_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          });
+
+          var timeText = now.toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short' });
+          revealPostTestFeedback();
+          showStatus(
+            'ok',
+            '<strong>ส่งงานเรียบร้อยแล้วค่ะ!</strong> ข้อมูลถูกส่งไปยัง Google Sheet ของอาจารย์ผู้สอนแล้ว<br>' +
+            '• ผู้ส่ง: <strong>' + stuName + '</strong> (รหัส ' + stuId + ')<br>' +
+            '• เวลาที่ส่ง: ' + timeText + ' | สถานะ: <strong>' + submissionStatus + '</strong><br>' +
+            '• คะแนนแบบทดสอบปรนัยตอนที่ 1: <strong>' + mcqScore + ' / 8 คะแนน</strong> (เลื่อนขึ้นไปดูคำอธิบายเฉลยตอนที่ 1 ได้เลยค่ะ ส่วนใบกิจกรรม 3.1–3.3 และอัตนัยข้อ 9–10 อาจารย์จะตรวจและแจ้งคะแนนต่อไป)'
+          );
+          btn.textContent = 'ส่งงานแล้ว (กดส่งแก้ไขได้อีกครั้งหากจำเป็น)';
+          btn.disabled = false;
+        } catch (err) {
+          // กรณีเบราว์เซอร์ติด CORS redirect หลังส่งข้อมูลสำเร็จ ให้ลองส่งแบบ no-cors เพื่อความชัวร์
+          try {
+            await fetch(APPS_SCRIPT_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify(payload)
+            });
+            var timeText2 = now.toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short' });
+            revealPostTestFeedback();
+            showStatus(
+              'ok',
+              '<strong>ส่งข้อมูลเข้าสู่ Google Sheet ของอาจารย์เรียบร้อยแล้วค่ะ!</strong><br>' +
+              '• ผู้ส่ง: <strong>' + stuName + '</strong> (รหัส ' + stuId + ')<br>' +
+              '• เวลาที่ส่ง: ' + timeText2 + ' | สถานะ: <strong>' + submissionStatus + '</strong><br>' +
+              '• คะแนนแบบทดสอบปรนัยตอนที่ 1: <strong>' + mcqScore + ' / 8 คะแนน</strong> (แนะนำให้กด “บันทึกสำเนาเป็น PDF เก็บไว้เอง” เผื่อไว้เป็นหลักฐานด้วยนะคะ)'
+            );
+            btn.textContent = 'ส่งงานแล้ว (กดส่งแก้ไขได้อีกครั้งหากจำเป็น)';
+            btn.disabled = false;
+          } catch (err2) {
+            showStatus('err', 'เกิดปัญหาการเชื่อมต่ออินเทอร์เน็ตขณะส่งงานค่ะ กรุณาตรวจสอบสัญญาณแล้วลองกดส่งใหม่อีกครั้ง (คำตอบทั้งหมดยังถูกบันทึกไว้ในหน้านี้ไม่หายค่ะ)');
+            btn.textContent = 'ส่งงานสัปดาห์ที่ 3 เข้าสู่ Google Sheet ของอาจารย์';
+            btn.disabled = false;
+          }
+        }
+      };
+
+      loadDraft();
+      updateSummary();
+
+      document.querySelectorAll('.persist').forEach(function (el) {
+        el.addEventListener('input', saveDraft);
+      });
+      document.querySelectorAll('.persist-radio').forEach(function (r) {
+        r.addEventListener('change', function () {
+          updateSummary();
+          saveDraft();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
