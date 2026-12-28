@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 5: จิตวิทยาการสื่อสารและการใช้ภาษาพูด–ภาษากาย | 713221-167</title>
+  <style>
+    :root {
+      --primary: #00684a;
+      --primary-dark: #004e37;
+      --primary-light: #e8f5ee;
+      --primary-soft: #f2faf5;
+      --accent-amber: #d97706;
+      --accent-amber-bg: #fef3c7;
+      --accent-amber-border: #fde68a;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --danger-border: #fecaca;
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --text: #1a2b24;
+      --text-muted: #4b5e56;
+      --border: #dce7e1;
+      --radius: 18px;
+      --radius-sm: 12px;
+      --shadow: 0 2px 12px rgba(0, 56, 40, 0.05);
+      --shadow-hover: 0 6px 20px rgba(0, 56, 40, 0.09);
+      --font-base: 16px;
+    }
+
+    html {
+      font-size: var(--font-base);
+      scroll-behavior: smooth;
+    }
+
+    html.font-large {
+      --font-base: 19px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Sarabun", "Noto Sans Thai", "Prompt", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Reading Progress Bar */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(0, 104, 74, 0.12);
+      z-index: 1000;
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), #10b981);
+      transition: width 0.12s ease-out;
+    }
+
+    /* Top Navigation Bar matching 713221-167syllabus */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.7rem 1.25rem;
+    }
+
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 104, 74, 0.25);
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.2;
+    }
+
+    .nav-pills {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: var(--bg);
+      padding: 0.28rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      overflow-x: auto;
+      max-width: 100%;
+    }
+
+    .nav-pill {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .nav-pill:hover {
+      color: var(--primary);
+      background: rgba(0, 104, 74, 0.07);
+    }
+
+    .nav-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 104, 74, 0.25);
+    }
+
+    .font-control {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: var(--bg);
+      padding: 0.25rem 0.35rem 0.25rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .font-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .font-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.6rem 1.15rem 3.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      margin-bottom: 1.35rem;
+      box-shadow: var(--shadow);
+    }
+
+    /* Hero Card */
+    .hero-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.1rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .week-badge {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      color: var(--primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 700;
+      border: 2px solid #c6e6d5;
+    }
+
+    .week-badge span.w-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .week-badge span.w-num {
+      font-size: 1.45rem;
+      line-height: 1.1;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.24rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    .tag-green {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .tag-amber {
+      background: var(--accent-amber-bg);
+      color: #92400e;
+      border: 1px solid var(--accent-amber-border);
+    }
+
+    .tag-outline {
+      background: #ffffff;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 1.45rem;
+      line-height: 1.38;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .notice-banner {
+      background: var(--primary-soft);
+      border: 1px solid #cce6d8;
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.15rem;
+      margin-top: 1.1rem;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .notice-banner strong {
+      color: var(--primary-dark);
+    }
+
+    /* Section Headings */
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin: 1.25rem 0 0.6rem;
+    }
+
+    p {
+      margin-bottom: 0.8rem;
+      color: var(--text);
+    }
+
+    /* Objectives List */
+    .obj-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .obj-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      background: var(--bg);
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    .obj-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    /* 4-Stage Selective Perception Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin: 0.9rem 0 1.2rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: 0.9rem 0 1.2rem;
+    }
+
+    .step-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.05rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .step-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .step-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.25rem;
+    }
+
+    .step-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+
+    .step-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+
+    /* Contrast Dialogue Comparison */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.95rem;
+      margin: 0.9rem 0 1.15rem;
+    }
+
+    .compare-box {
+      border-radius: var(--radius-sm);
+      padding: 1.05rem 1.15rem;
+      border: 1px solid transparent;
+    }
+
+    .compare-bad {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+    }
+
+    .compare-good {
+      background: var(--primary-soft);
+      border-color: #bbf7d0;
+    }
+
+    .compare-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .compare-bad .compare-title {
+      color: var(--danger);
+    }
+
+    .compare-good .compare-title {
+      color: var(--primary-dark);
+    }
+
+    .quote-bubble {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.92rem;
+      font-style: italic;
+      margin-bottom: 0.6rem;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .compare-result {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+
+    /* Audience Interactive Tabs */
+    .audience-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin: 0.85rem 0 0.9rem;
+    }
+
+    .aud-tab {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .aud-tab:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .aud-tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .audience-panel {
+      background: var(--primary-soft);
+      border: 1px solid #cce6d8;
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .audience-panel h4 {
+      font-size: 1rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .audience-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+
+    .audience-meta-item {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 0.8rem 0.95rem;
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+
+    .audience-meta-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      margin: 0.85rem 0 1.1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      background: #ffffff;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.75rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover td {
+      background: #fafdfb;
+    }
+
+    /* Mehrabian 55-38-7 Visual Bar */
+    .mehrabian-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.2rem;
+      margin: 0.9rem 0 1.15rem;
+    }
+
+    .m-bar-wrap {
+      display: flex;
+      height: 36px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 0.65rem 0 0.75rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .m-seg-55 {
+      width: 55%;
+      background: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .m-seg-38 {
+      width: 38%;
+      background: #10b981;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .m-seg-7 {
+      width: 7%;
+      background: #f59e0b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 38px;
+    }
+
+    .m-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .m-dot {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      margin-right: 0.35rem;
+      vertical-align: middle;
+    }
+
+    /* Self-Check Interactive Section */
+    .quiz-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: var(--primary-soft);
+      border: 1px solid #cce6d8;
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 1.05rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .quiz-status {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      border: none;
+      border-radius: 999px;
+      padding: 0.48rem 1rem;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid #b5d6c5;
+    }
+
+    .btn-outline:hover {
+      background: var(--primary-light);
+    }
+
+    .btn-check {
+      background: #ffffff;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .btn-check.checked {
+      background: #dcfce7;
+      color: #166534;
+      border-color: #86efac;
+    }
+
+    .q-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.15rem;
+      margin-bottom: 0.9rem;
+      background: #ffffff;
+      transition: border-color 0.2s ease;
+    }
+
+    .q-card.done {
+      border-color: #86efac;
+      background: #fcfefd;
+    }
+
+    .q-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .q-num {
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 8px;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .q-text {
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+
+    .q-note {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.6rem 0.85rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: var(--bg);
+      resize: vertical;
+      min-height: 54px;
+      margin-bottom: 0.7rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .q-note:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #ffffff;
+    }
+
+    .q-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .answer-box {
+      display: none;
+      margin-top: 0.8rem;
+      padding: 0.85rem 1rem;
+      background: var(--primary-soft);
+      border: 1px solid #bbf7d0;
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .answer-box.open {
+      display: block;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .answer-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Week 6 Prep Interactive Section */
+    .topic-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin: 0.85rem 0 1rem;
+    }
+
+    .topic-choice {
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.9rem 1rem;
+      background: #ffffff;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+
+    .topic-choice:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .topic-choice.selected {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      box-shadow: 0 0 0 3px rgba(0, 104, 74, 0.12);
+    }
+
+    .topic-choice-num {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.2rem;
+    }
+
+    .topic-choice-title {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.2rem;
+    }
+
+    .topic-choice-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .prep-checklist {
+      display: grid;
+      gap: 0.6rem;
+      margin-top: 0.9rem;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding: 0.75rem 0.95rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-size: 0.92rem;
+    }
+
+    .check-row input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      margin-top: 0.22rem;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .prep-summary {
+      margin-top: 0.9rem;
+      padding: 0.8rem 1rem;
+      background: var(--accent-amber-bg);
+      border: 1px solid var(--accent-amber-border);
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      color: #78350f;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    /* References & Footer */
+    .ref-list {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      padding-left: 1.2rem;
+    }
+
+    .ref-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .grid-2, .grid-3, .compare-grid, .audience-meta, .topic-grid {
+        grid-template-columns: 1fr;
+      }
+      .topbar-inner {
+        justify-content: space-between;
+      }
+      .nav-pills {
+        order: 3;
+        width: 100%;
+      }
+      .card {
+        padding: 1.2rem;
+      }
+      .hero-top {
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      h1 {
+        font-size: 1.25rem;
+      }
+    }
+
+    @media print {
+      .topbar, .progress-track, .quiz-toolbar .btn-group, .q-actions, .prep-summary button {
+        display: none !important;
+      }
+      .answer-box {
+        display: block !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="readingProgress"></div>
+  </div>
+
+  <!-- Top Navigation matching 713221-167syllabus -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#overview" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">713221-167</div>
+          <div class="brand-sub">ส่งเสริมการเกษตร • ม.ศิลปากร</div>
+        </div>
+      </a>
+
+      <nav class="nav-pills" aria-label="เมนูบทเรียนสัปดาห์ที่ 5">
+        <a href="#overview" class="nav-pill active" data-section="overview">ภาพรวมบทที่ 5</a>
+        <a href="#lecture" class="nav-pill" data-section="lecture">เนื้อหาบรรยาย</a>
+        <a href="#selfcheck" class="nav-pill" data-section="selfcheck">ทบทวนตนเอง 5 ข้อ</a>
+        <a href="#week6prep" class="nav-pill" data-section="week6prep">เตรียมตัวสัปดาห์ที่ 6</a>
+      </nav>
+
+      <div class="font-control" role="group" aria-label="ปรับขนาดตัวอักษร">
+        <span>ขนาดอักษร:</span>
+        <button type="button" class="font-btn active" id="fontNormalBtn">ปกติ</button>
+        <button type="button" class="font-btn" id="fontLargeBtn">ใหญ่</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero & Overview -->
+    <section id="overview" class="card">
+      <div class="hero-top">
+        <div class="week-badge" aria-label="สัปดาห์ที่ 5">
+          <span class="w-label">W</span>
+          <span class="w-num">5</span>
+        </div>
+        <div>
+          <div class="tag-row">
+            <span class="tag tag-green">สัปดาห์ที่ 5 • อ่านทบทวนด้วยตนเอง</span>
+            <span class="tag tag-green">CLO 1</span>
+            <span class="tag tag-amber">ช่วงเทศกาลปีใหม่ • ไม่เช็คชื่อ / ไม่เก็บคะแนน</span>
+            <span class="tag tag-outline">พุธ 30 ธ.ค. 2569</span>
+          </div>
+          <h1>บทที่ 5: จิตวิทยาการสื่อสาร การเข้าใจผู้รับสาร และการใช้ภาษาพูดและภาษากาย (Verbal &amp; Nonverbal Language) อย่างเหมาะสม</h1>
+        </div>
+      </div>
+
+      <div class="notice-banner">
+        <strong>คำชี้แจงสำหรับนักศึกษา:</strong> สัปดาห์ที่ 5 ปรับรูปแบบเป็น <strong>การศึกษาและอ่านทบทวนด้วยตนเอง (Asynchronous Self-Study Reading)</strong> เนื่องจากนักศึกษาเดินทางกลับภูมิลำเนาช่วงเทศกาลปีใหม่ ไม่มีเรียนในชั้นเรียน ไม่เช็คชื่อ และไม่เก็บคะแนนใบงาน ให้นักศึกษาอ่านทำความเข้าใจพร้อมตัวอย่างด้านล่าง เพื่อใช้เป็นพื้นฐานโดยตรงสำหรับการฝึกพูดหน้าชั้นเรียนใน <strong>สัปดาห์ที่ 6 (วันพุธที่ 6 มกราคม 2570)</strong> และเป็นขอบเขตเนื้อหาในแบบทดสอบย่อยครั้งที่ 1 (สัปดาห์ที่ 8)
+      </div>
+
+      <h3>5.1 จุดประสงค์การเรียนรู้ประจำบท</h3>
+      <ul class="obj-list">
+        <li class="obj-item">
+          <span class="obj-dot">1</span>
+          <span>อธิบายกลไกจิตวิทยาการสื่อสารและกระบวนการรับรู้แบบเลือกสรรของผู้รับสารในบริบทงานส่งเสริมการเกษตรได้</span>
+        </li>
+        <li class="obj-item">
+          <span class="obj-dot">2</span>
+          <span>วิเคราะห์ลักษณะความแตกต่างของผู้รับสาร 3 มิติ เพื่อปรับระดับภาษา ตัวอย่าง และท่าทีการสื่อสารได้อย่างเหมาะสม</span>
+        </li>
+        <li class="obj-item">
+          <span class="obj-dot">3</span>
+          <span>อธิบายหลักความสอดคล้องระหว่างวัจนภาษา น้ำเสียง และอวัจนภาษา เพื่อเตรียมความพร้อมสู่การฝึกพูดในที่สาธารณะสัปดาห์ที่ 6</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Lecture Section 5.2 -->
+    <section id="lecture" class="card">
+      <div class="section-header">
+        <span class="section-num">5.2</span>
+        <h2>เนื้อหาบรรยายและตัวอย่างประกอบการเรียนรู้</h2>
+      </div>
+
+      <!-- 5.2.1 -->
+      <h3>5.2.1 จิตวิทยาการสื่อสารและการรับรู้แบบเลือกสรร (Selective Perception)</h3>
+      <p>
+        การสื่อสารที่มีประสิทธิภาพไม่ได้เริ่มจาก <strong>"ผู้พูดอยากเล่าอะไร"</strong> แต่เริ่มจากความเข้าใจว่า <strong>"ผู้ฟังรับรู้และตีความสารอย่างไร"</strong> ในทางจิตวิทยาการสื่อสาร มนุษย์ไม่ได้เปิดรับข้อมูลทุกอย่างที่ผ่านเข้ามาอย่างตรงไปตรงมา แต่สมองจะทำหน้าที่เหมือนตัวกรอง 4 ขั้นตอน (DeVito, 2016) ดังนี้
+      </p>
+
+      <div class="grid-2">
+        <div class="step-card">
+          <div class="step-label">ขั้นตอนที่ 1 • Selective Exposure</div>
+          <div class="step-title">การเลือกรับสาร</div>
+          <p>ผู้รับสารมักเลือกเข้าหาหรือรับฟังเรื่องที่ตรงกับความสนใจและปัญหาเฉพาะหน้า เช่น เกษตรกรที่เจอปัญหาปุ๋ยแพงจะสนใจฟัง "วิธีลดต้นทุนปุ๋ยเคมี" มากกว่าทฤษฎีทั่วไป</p>
+        </div>
+        <div class="step-card">
+          <div class="step-label">ขั้นตอนที่ 2 • Selective Attention</div>
+          <div class="step-title">การเลือกสนใจ</div>
+          <p>แม้จะนั่งฟังในห้องเดียวกัน ผู้ฟังจะโฟกัสเฉพาะช่วงที่รู้สึกว่า "เกี่ยวกับชีวิตและรายได้ของฉัน" หากเกริ่นนำยาวหรือใช้ศัพท์ยากเกินไป ผู้ฟังจะหลุดความสนใจทันที</p>
+        </div>
+        <div class="step-card">
+          <div class="step-label">ขั้นตอนที่ 3 • Selective Interpretation</div>
+          <div class="step-title">การเลือกตีความ</div>
+          <p>ผู้รับสารจะแปลความหมายของคำพูดผ่านกรอบประสบการณ์เดิมและความเชื่อของตนเอง คำพูดเดียวกันจึงอาจถูกตีความต่างกันในแต่ละบุคคล</p>
+        </div>
+        <div class="step-card">
+          <div class="step-label">ขั้นตอนที่ 4 • Selective Retention</div>
+          <div class="step-title">การเลือกจดจำ</div>
+          <p>ผู้รับสารจะจดจำเฉพาะข้อมูลที่สอดคล้องกับความเชื่อเดิม หรือข้อมูลที่เห็นภาพชัดเจน มีตัวอย่างเปรียบเทียบที่จับต้องได้ในชีวิตจริง</p>
+        </div>
+      </div>
+
+      <p><strong>ตัวอย่างสถานการณ์จริงในงานส่งเสริมการเกษตร:</strong> เปรียบเทียบการเปิดเวทีอบรมเรื่องการลดใช้ปุ๋ยเคมี</p>
+      <div class="compare-grid">
+        <div class="compare-box compare-bad">
+          <div class="compare-title">✕ กรณีที่เกิดแรงต้าน (มองข้ามจิตวิทยาผู้ฟัง)</div>
+          <div class="quote-bubble">"ลุงครับ การใส่ปุ๋ยเคมีสูตรเดิมที่ลุงทำมานานมันผิดหลักวิชาการ ทำให้ดินเสีย ต้องเปลี่ยนมาทำปุ๋ยหมักทั้งหมดครับ"</div>
+          <p class="compare-result"><strong>ผลลัพธ์:</strong> เกษตรกรตีความผ่านประสบการณ์เดิมว่าผู้พูดกำลังดูถูกภูมิปัญญาและกลัวผลผลิตตก (Selective Interpretation) จึงเกิดกลไกป้องกันตัวและไม่เปิดใจฟังต่อ</p>
+        </div>
+        <div class="compare-box compare-good">
+          <div class="compare-title">✓ กรณีที่สอดคล้องหลักจิตวิทยาผู้รับสาร</div>
+          <div class="quote-bubble">"ผมชื่นชมที่ลุงดูแลแปลงนี้จนได้ผลผลิตสม่ำเสมอทุกปีนะครับ วันนี้ผมนำวิธีผสมปุ๋ยอินทรีย์ร่วมกับปุ๋ยเคมีที่ช่วยลดค่าปุ๋ยลงได้ประมาณไร่ละ 400–500 บาท มาแลกเปลี่ยนกัน เผื่อลุงจะลองแบ่งทำสัก 1 งานดูก่อนครับ"</div>
+          <p class="compare-result"><strong>ผลลัพธ์:</strong> เชื่อมโยงกับความกังวลเรื่องต้นทุนโดยตรง ไม่ตำหนิวิธีเดิม และลดความเสี่ยงในใจของผู้ฟัง ทำให้ผู้ฟังเปิดใจรับฟังและจดจำได้ดีขึ้น</p>
+        </div>
+      </div>
+
+      <!-- 5.2.2 -->
+      <h3>5.2.2 การวิเคราะห์ผู้รับสาร (Audience Analysis) เพื่อเตรียมการพูดในที่สาธารณะ</h3>
+      <p>
+        Beebe และ Beebe (2018) เสนอหลักการสื่อสารแบบ <strong>ยึดผู้ฟังเป็นศูนย์กลาง (Audience-Centered Approach)</strong> ซึ่งเป็นขั้นตอนแรกสุดที่นักศึกษาต้องใช้ก่อนเขียนบทพูดในสัปดาห์ที่ 6 โดยวิเคราะห์ผู้รับสารให้ครบ 3 มิติ
+      </p>
+
+      <div class="grid-3">
+        <div class="step-card">
+          <div class="step-label">มิติที่ 1 • Demographic</div>
+          <div class="step-title">มิติประชากรศาสตร์</div>
+          <p>ช่วงวัย ระดับการศึกษา อาชีพ ประสบการณ์ทำเกษตร และบทบาทในชุมชน เช่น ผู้สูงอายุควรพูดจังหวะช้าลง ชัดถ้อยชัดคำ และเทียบกับสิ่งที่คุ้นเคยในท้องถิ่น</p>
+        </div>
+        <div class="step-card">
+          <div class="step-label">มิติที่ 2 • Psychological</div>
+          <div class="step-title">มิติจิตวิทยา</div>
+          <p>ทัศนคติ ความเชื่อ ค่านิยม ความคาดหวัง และข้อกังวลหลักของผู้ฟัง เช่น ความกังวลเรื่องต้นทุน แรงงาน หรือตลาดรับซื้อผลผลิต</p>
+        </div>
+        <div class="step-card">
+          <div class="step-label">มิติที่ 3 • Situational</div>
+          <div class="step-title">มิติสถานการณ์</div>
+          <p>สถานที่จัดกิจกรรม (ศาลาประชาคม แปลงสาธิต ห้องประชุม) ขนาดกลุ่มผู้ฟัง ช่วงเวลา (เช้า/บ่าย/หลังทำงานหนัก) และอุปกรณ์ที่มีอยู่จริง</p>
+        </div>
+      </div>
+
+      <p><strong>ลองคลิกเลือกกลุ่มผู้รับสาร</strong> เพื่อดูแนวทางการปรับสารเรื่องเดียวกัน (<em>"การลดต้นทุนปุ๋ยเคมีด้วยปุ๋ยอินทรีย์คุณภาพสูง"</em>) ให้เหมาะกับผู้ฟังแต่ละกลุ่ม:</p>
+
+      <div class="audience-tabs" role="tablist" aria-label="เลือกกลุ่มผู้รับสาร">
+        <button type="button" class="aud-tab active" data-aud="0">1. เกษตรกรผู้สูงอายุ</button>
+        <button type="button" class="aud-tab" data-aud="1">2. Young Smart Farmer</button>
+        <button type="button" class="aud-tab" data-aud="2">3. ผู้นำชุมชน / สหกรณ์</button>
+        <button type="button" class="aud-tab" data-aud="3">4. นักเรียนมัธยมศึกษา</button>
+        <button type="button" class="aud-tab" data-aud="all">ดูตารางเปรียบเทียบทั้งหมด</button>
+      </div>
+
+      <div id="audienceFocusPanel" class="audience-panel">
+        <h4 id="audTitle">1. เกษตรกรผู้สูงอายุในหมู่บ้าน</h4>
+        <div class="audience-meta">
+          <div class="audience-meta-item">
+            <div class="audience-meta-label">ลักษณะเด่นและความกังวล</div>
+            <div id="audTrait">มีประสบการณ์ภาคสนามสูง คุ้นเคยภาษาพูดง่าย ๆ กังวลเรื่องแรงงานและผลผลิตตก</div>
+          </div>
+          <div class="audience-meta-item">
+            <div class="audience-meta-label">แนวทางการปรับระดับภาษาและตัวอย่างประกอบ</div>
+            <div id="audStrategy">ใช้ภาษาพูดสุภาพ อบอุ่น ไม่ใช้ศัพท์อังกฤษ เน้นเปรียบเทียบตัวเลขต้นทุนเป็น "บาทต่อไร่" และยกตัวอย่างแปลงเพื่อนบ้านที่ทำสำเร็จจริง</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="audienceTableWrap" class="table-wrap hidden">
+        <table>
+          <thead>
+            <tr>
+              <th>กลุ่มผู้รับสาร</th>
+              <th>ลักษณะเด่นและความกังวล</th>
+              <th>แนวทางการปรับระดับภาษาและตัวอย่างประกอบ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. เกษตรกรผู้สูงอายุในหมู่บ้าน</strong></td>
+              <td>มีประสบการณ์ภาคสนามสูง คุ้นเคยภาษาพูดง่าย ๆ กังวลเรื่องแรงงานและผลผลิตตก</td>
+              <td>ใช้ภาษาพูดสุภาพ อบอุ่น ไม่ใช้ศัพท์อังกฤษ เน้นเปรียบเทียบตัวเลขต้นทุนเป็น "บาทต่อไร่" และยกตัวอย่างแปลงเพื่อนบ้านที่ทำสำเร็จจริง</td>
+            </tr>
+            <tr>
+              <td><strong>2. เกษตรกรรุ่นใหม่ (Young Smart Farmer)</strong></td>
+              <td>สนใจนวัตกรรม ตัวเลขคุ้มทุน และโอกาสสร้างแบรนด์สินค้าปลอดภัย</td>
+              <td>ใช้ภาษากึ่งทางการ กระชับ แสดงกราฟเปรียบเทียบต้นทุน–กำไร และเชื่อมโยงกับมาตรฐานเกษตรปลอดภัย (GAP) เพื่อเพิ่มมูลค่าขายออนไลน์</td>
+            </tr>
+            <tr>
+              <td><strong>3. ผู้นำชุมชน / คณะกรรมการสหกรณ์</strong></td>
+              <td>มองภาพรวมความคุ้มค่าของชุมชน การบริหารงบประมาณ และการขยายผล</td>
+              <td>เน้นข้อมูลเชิงระบบ แผนการสนับสนุนจากหน่วยงาน แนวทางจัดตั้งจุดผลิตปุ๋ยประจำหมู่บ้าน และประโยชน์ร่วมกันของสมาชิก</td>
+            </tr>
+            <tr>
+              <td><strong>4. นักเรียนมัธยมศึกษาที่มาเยี่ยมชมแปลง</strong></td>
+              <td>ชอบเรื่องสนุก เข้าใจง่าย เห็นภาพจริง ไม่ชอบการบรรยายยาว</td>
+              <td>ใช้ภาษากันเองสุภาพ ตั้งคำถามชวนตอบ เปรียบเทียบดินเหมือน "กระเพาะอาหารของพืช" และให้ลองสัมผัสตัวอย่างปุ๋ยจริง</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 5.2.3 -->
+      <h3>5.2.3 การใช้ภาษาพูด (Verbal Language) และภาษากาย (Nonverbal Language) ให้สอดคล้องกัน</h3>
+      <p>
+        การสื่อสารต่อหน้าผู้ฟังประกอบด้วย 2 ช่องทางที่ทำงานควบคู่กันเสมอ คือ <strong>วัจนภาษา (Verbal Language)</strong> ได้แก่ ถ้อยคำ โครงสร้างประโยค และระดับภาษา และ <strong>อวัจนภาษา (Nonverbal Language)</strong> ได้แก่ สีหน้า แววตา ท่าทาง การใช้มือ ระยะห่างระหว่างบุคคล รวมถึง <strong>ปริภาษา (Paralanguage)</strong> ซึ่งหมายถึงน้ำเสียง ความดัง ความเร็ว และจังหวะการเว้นวรรค (Knapp et al., 2014; ปราณี สุรสิทธิ์, 2556)
+      </p>
+
+      <div class="mehrabian-box">
+        <strong>หลักความสอดคล้อง 55–38–7 (Mehrabian, 1971)</strong>
+        <div class="m-bar-wrap" role="img" aria-label="สัดส่วนการรับรู้เมื่อคำพูดขัดแย้งกับท่าทาง: สีหน้าและภาษากาย 55 เปอร์เซ็นต์ น้ำเสียง 38 เปอร์เซ็นต์ ถ้อยคำ 7 เปอร์เซ็นต์">
+          <div class="m-seg-55">55% สีหน้า</div>
+          <div class="m-seg-38">38% น้ำเสียง</div>
+          <div class="m-seg-7">7%</div>
+        </div>
+        <div class="m-legend">
+          <span><span class="m-dot" style="background: var(--primary);"></span>สีหน้าและภาษากาย 55%</span>
+          <span><span class="m-dot" style="background: #10b981;"></span>น้ำเสียงและปริภาษา 38%</span>
+          <span><span class="m-dot" style="background: #f59e0b;"></span>ถ้อยคำ 7%</span>
+        </div>
+        <p style="font-size: 0.9rem; margin-bottom: 0; color: var(--text-muted);">
+          <strong>ข้อควรเข้าใจให้ถูกต้อง:</strong> สัดส่วน 55-38-7 <em>ไม่ได้แปลว่าเนื้อหาวิชาการไม่สำคัญ</em> แต่ย้ำว่าเมื่อสื่อสารเรื่องทัศนคติหรือความจริงใจ หากคำพูดขัดแย้งกับสีหน้าและน้ำเสียง ผู้ฟังจะเชื่อภาษากายและน้ำเสียงมากกว่า ดังนั้นผู้พูดจึงต้องสร้าง <strong>Verbal–Nonverbal Congruence</strong> ให้ทั้ง 3 ส่วนไปในทิศทางเดียวกัน
+        </p>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-box compare-bad">
+          <div class="compare-title">✕ สัญญาณขัดแย้งกัน (Incongruent)</div>
+          <div class="quote-bubble">"ยินดีมากเลยครับที่ได้มารับฟังปัญหาของพี่น้องเกษตรกรวันนี้ มีอะไรเสนอได้เลยนะครับ"</div>
+          <p class="compare-result"><strong>ภาษากาย:</strong> น้ำเสียงห้วน กอดอก ยืนเอียงตัวหนี และก้มมองนาฬิกาบ่อยครั้ง → ผู้ฟังรู้สึกว่าผู้พูดรีบร้อนหรือไม่จริงใจ</p>
+        </div>
+        <div class="compare-box compare-good">
+          <div class="compare-title">✓ สัญญาณสอดคล้องกัน (Congruent)</div>
+          <div class="quote-bubble">"ยินดีมากเลยครับที่ได้มารับฟังปัญหาของพี่น้องเกษตรกรวันนี้ มีอะไรเสนอได้เลยนะครับ"</div>
+          <p class="compare-result"><strong>ภาษากาย:</strong> น้ำเสียงนุ่มนวลชัดเจน ผายมือเปิดฝ่ามือระดับอก สบตาอย่างเป็นมิตร พยักหน้ารับฟัง และจดประเด็นสำคัญ → ผู้ฟังรู้สึกได้รับเกียรติและกล้าแลกเปลี่ยน</p>
+        </div>
+      </div>
+
+      <p><strong>5 องค์ประกอบภาษากายและน้ำเสียงที่ควรฝึกก่อนเข้าชั้นเรียนสัปดาห์ที่ 6</strong></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>องค์ประกอบ</th>
+              <th>พฤติกรรมที่สร้างความน่าเชื่อถือ</th>
+              <th>พฤติกรรมที่ควรหลีกเลี่ยงในงานชุมชน</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. สายตา (Eye Contact)</strong></td>
+              <td>มองกวาดทั่วกลุ่มแบบรูปตัว Z สบตาผู้ฟังกลุ่มละ 3–5 วินาที</td>
+              <td>ก้มอ่านสคริปต์ตลอดเวลา หรือจ้องเพดาน/พื้น</td>
+            </tr>
+            <tr>
+              <td><strong>2. สีหน้า (Facial Expression)</strong></td>
+              <td>ยิ้มรับอย่างจริงใจ สีหน้าสอดคล้องกับน้ำเสียงและเรื่องที่เล่า</td>
+              <td>หน้าบึ้งตึง เกร็ง หรือยิ้มในจังหวะที่กำลังรับฟังปัญหาเดือดร้อน</td>
+            </tr>
+            <tr>
+              <td><strong>3. การใช้มือ (Gestures)</strong></td>
+              <td>ผายมือเปิดฝ่ามือระดับอก เน้นจังหวะสำคัญอย่างพอเหมาะ</td>
+              <td>กอดอก เอามือไขว้หลัง ล้วงกระเป๋า หรือชี้นิ้วสั่ง</td>
+            </tr>
+            <tr>
+              <td><strong>4. น้ำเสียงและปริภาษา (Paralanguage)</strong></td>
+              <td>ระดับเสียงดังชัดเจน เว้นวรรคหายใจ ปรับโทนสูงต่ำตามใจความ</td>
+              <td>พูดรัวเร็ว น้ำเสียงราบเรียบ (Monotone) หรือพูดหางเสียงห้วน</td>
+            </tr>
+            <tr>
+              <td><strong>5. ระยะห่างและท่วงท่า (Proxemics &amp; Posture)</strong></td>
+              <td>ยืนหรือนั่งหันหน้าเปิดเข้าหาผู้ฟัง รักษาระยะสังคมที่เหมาะสม (1.2–3.6 เมตร)</td>
+              <td>ยืนหันหลังให้ผู้ฟัง หรือก้มค้ำศีรษะผู้สูงอายุในศาลาประชาคม</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Interactive Self-Check Section 5.3 -->
+    <section id="selfcheck" class="card">
+      <div class="section-header">
+        <span class="section-num">5.3</span>
+        <h2>แบบฝึกทบทวนความเข้าใจด้วยตนเอง (Self-Check — ไม่เก็บคะแนน)</h2>
+      </div>
+
+      <p>ลองคิดคำตอบหรือจดโน้ตสั้น ๆ ในแต่ละข้อ แล้วกดปุ่ม <strong>"ดูเฉลย"</strong> เพื่อตรวจความเข้าใจของตนเอง</p>
+
+      <div class="quiz-toolbar">
+        <div class="quiz-status" id="quizCounter">ทบทวนเข้าใจแล้ว: 0 / 5 ข้อ</div>
+        <div class="btn-group">
+          <button type="button" class="btn btn-primary" id="showAllAnswersBtn">เปิดเฉลยทั้งหมด</button>
+          <button type="button" class="btn btn-outline" id="hideAllAnswersBtn">ซ่อนเฉลยทั้งหมด</button>
+        </div>
+      </div>
+
+      <div id="quizContainer"></div>
+    </section>
+
+    <!-- Week 6 Preparation Section 5.4 -->
+    <section id="week6prep" class="card">
+      <div class="section-header">
+        <span class="section-num">5.4</span>
+        <h2>การเตรียมความพร้อมก่อนเข้าชั้นเรียนสัปดาห์ที่ 6 (พุธ 6 ม.ค. 2570)</h2>
+      </div>
+
+      <p>
+        เพื่อให้นักศึกษาฝึกปฏิบัติการพูดในที่สาธารณะสัปดาห์ที่ 6 ได้อย่างราบรื่น ขอให้เตรียมตัวล่วงหน้า 2 ข้อ (ยังไม่ต้องส่งไฟล์ออนไลน์ นำมาใช้ในห้องเรียนวันที่ 6 ม.ค. 2570)
+      </p>
+
+      <p><strong>ขั้นตอนที่ 1:</strong> ลองคลิกเลือกประเภท <strong>การพูดในโอกาสต่าง ๆ</strong> ที่คุณสนใจฝึกปฏิบัติ 1 ประเภท</p>
+      <div class="topic-grid" id="topicGrid">
+        <button type="button" class="topic-choice" data-topic="1">
+          <div class="topic-choice-num">ตัวเลือกที่ 1</div>
+          <div class="topic-choice-title">กล่าวต้อนรับ / กล่าวเปิดงานอบรมเกษตรกร</div>
+          <div class="topic-choice-desc">สร้างบรรยากาศอบอุ่น ชี้แจงเป้าหมายและคำอวยพร</div>
+        </button>
+        <button type="button" class="topic-choice" data-topic="2">
+          <div class="topic-choice-num">ตัวเลือกที่ 2</div>
+          <div class="topic-choice-title">กล่าวแนะนำวิทยากร / ปราชญ์ชาวบ้าน</div>
+          <div class="topic-choice-desc">สร้างความน่าเชื่อถือ สรุปความเชี่ยวชาญ และเชิญปรบมือ</div>
+        </button>
+        <button type="button" class="topic-choice" data-topic="3">
+          <div class="topic-choice-num">ตัวเลือกที่ 3</div>
+          <div class="topic-choice-title">กล่าวขอบคุณผู้นำชุมชนเจ้าของแปลงสาธิต</div>
+          <div class="topic-choice-desc">แสดงความซาบซึ้ง ระบุประโยชน์ที่ได้รับ และสร้างสัมพันธ์อันดี</div>
+        </button>
+        <button type="button" class="topic-choice" data-topic="4">
+          <div class="topic-choice-num">ตัวเลือกที่ 4</div>
+          <div class="topic-choice-title">กล่าวแสดงความยินดีกับวิสาหกิจชุมชนดีเด่น</div>
+          <div class="topic-choice-desc">ยกย่องความสำเร็จ คุณค่าของความพยายาม และคำอวยพร</div>
+        </button>
+      </div>
+
+      <p><strong>ขั้นตอนที่ 2:</strong> เช็กลิสต์เตรียมพร้อมก่อนเข้าห้องเรียน</p>
+      <div class="prep-checklist">
+        <label class="check-row">
+          <input type="checkbox" id="prepCheck1" />
+          <span>เลือกหัวข้อการพูดในโอกาสต่าง ๆ ไว้ในใจแล้ว 1 ประเภท (สำหรับทำใบงานชิ้นที่ 5 และฝึกพูดจริงหน้าชั้นเรียน)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" id="prepCheck2" />
+          <span>ร่างข้อมูลผู้ฟังเป้าหมายตามหลัก Audience Analysis 3 มิติ (ประชากรศาสตร์ จิตวิทยา สถานการณ์) เพื่อเตรียมเขียนโครงร่างบทพูด 3 ส่วนในห้องเรียน</span>
+        </label>
+      </div>
+
+      <div class="prep-summary">
+        <span id="prepStatusText">ยังไม่ได้เลือกหัวข้อฝึกพูดสำหรับสัปดาห์ที่ 6</span>
+        <button type="button" class="btn btn-outline" id="printBtn">พิมพ์ / บันทึก PDF</button>
+      </div>
+    </section>
+
+    <!-- References -->
+    <section class="card">
+      <h3 style="margin-top: 0;">เอกสารอ้างอิงประจำบท (APA 7)</h3>
+      <ul class="ref-list">
+        <li>ปราณี สุรสิทธิ์. (2556). <em>การพูดในที่ชุมชนและการพัฒนาบุคลิกภาพ</em>. สำนักพิมพ์แห่งจุฬาลงกรณ์มหาวิทยาลัย.</li>
+        <li>Beebe, S. A., &amp; Beebe, S. J. (2018). <em>Public speaking: An audience-centered approach</em> (10th ed.). Pearson.</li>
+        <li>DeVito, J. A. (2016). <em>The interpersonal communication book</em> (14th ed.). Pearson.</li>
+        <li>Knapp, M. L., Hall, J. A., &amp; Horgan, T. G. (2014). <em>Nonverbal communication in human interaction</em> (8th ed.). Wadsworth Cengage Learning.</li>
+        <li>Mehrabian, A. (1971). <em>Silent messages</em>. Wadsworth.</li>
+      </ul>
+      <footer>
+        รายวิชา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ • ภาคการศึกษาที่ 2/2569<br />
+        อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์ • คณะสัตวศาสตร์และเทคโนโลยีการเกษตร มหาวิทยาลัยศิลปากร
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "su_713221_167_week5_state_v1";
+
+      const audienceData = [
+        {
+          title: "1. เกษตรกรผู้สูงอายุในหมู่บ้าน",
+          trait: "มีประสบการณ์ภาคสนามสูง คุ้นเคยภาษาพูดง่าย ๆ กังวลเรื่องแรงงานและผลผลิตตก",
+          strategy: 'ใช้ภาษาพูดสุภาพ อบอุ่น ไม่ใช้ศัพท์อังกฤษ เน้นเปรียบเทียบตัวเลขต้นทุนเป็น "บาทต่อไร่" และยกตัวอย่างแปลงเพื่อนบ้านที่ทำสำเร็จจริง'
+        },
+        {
+          title: "2. เกษตรกรรุ่นใหม่ (Young Smart Farmer)",
+          trait: "สนใจนวัตกรรม ตัวเลขคุ้มทุน และโอกาสสร้างแบรนด์สินค้าปลอดภัย",
+          strategy: "ใช้ภาษากึ่งทางการ กระชับ แสดงกราฟเปรียบเทียบต้นทุน–กำไร และเชื่อมโยงกับมาตรฐานเกษตรปลอดภัย (GAP) เพื่อเพิ่มมูลค่าขายออนไลน์"
+        },
+        {
+          title: "3. ผู้นำชุมชน / คณะกรรมการสหกรณ์",
+          trait: "มองภาพรวมความคุ้มค่าของชุมชน การบริหารงบประมาณ และการขยายผล",
+          strategy: "เน้นข้อมูลเชิงระบบ แผนการสนับสนุนจากหน่วยงาน แนวทางจัดตั้งจุดผลิตปุ๋ยประจำหมู่บ้าน และประโยชน์ร่วมกันของสมาชิก"
+        },
+        {
+          title: "4. นักเรียนมัธยมศึกษาที่มาเยี่ยมชมแปลง",
+          trait: "ชอบเรื่องสนุก เข้าใจง่าย เห็นภาพจริง ไม่ชอบการบรรยายยาว",
+          strategy: 'ใช้ภาษากันเองสุภาพ ตั้งคำถามชวนตอบ เปรียบเทียบดินเหมือน "กระเพาะอาหารของพืช" และให้ลองสัมผัสตัวอย่างปุ๋ยจริง'
+        }
+      ];
+
+      const topicNames = {
+        "1": "กล่าวต้อนรับ / กล่าวเปิดงานอบรมเกษตรกร",
+        "2": "กล่าวแนะนำวิทยากร / ปราชญ์ชาวบ้าน",
+        "3": "กล่าวขอบคุณผู้นำชุมชนเจ้าของแปลงสาธิต",
+        "4": "กล่าวแสดงความยินดีกับวิสาหกิจชุมชนดีเด่น"
+      };
+
+      const quizItems = [
+        {
+          id: "q1",
+          num: "ข้อที่ 1",
+          q: "หากเกษตรกรไม่ยอมฟังคำแนะนำเรื่องลดสารเคมีเพราะเคยมีประสบการณ์ผลผลิตตกต่ำในอดีต ปรากฏการณ์นี้ตรงกับกระบวนการใดในการรับรู้แบบเลือกสรร?",
+          a: "การเลือกตีความตามประสบการณ์เดิม (Selective Interpretation) — ผู้พูดควรเปิดประเด็นด้วยการชื่นชมประสบการณ์เดิม และชี้ให้เห็นความคุ้มทุนที่จับต้องได้เพื่อลดแรงต้าน"
+        },
+        {
+          id: "q2",
+          num: "ข้อที่ 2",
+          q: "ก่อนเตรียมบทพูดเรื่องการเกษตร นักศึกษาต้องวิเคราะห์ผู้รับสาร 3 มิติใดบ้าง?",
+          a: "มิติประชากรศาสตร์ (วัย/การศึกษา/ประสบการณ์), มิติจิตวิทยา (ทัศนคติ/ความเชื่อ/ความกังวล) และมิติสถานการณ์ (สถานที่/ขนาดกลุ่ม/ช่วงเวลา/อุปกรณ์)"
+        },
+        {
+          id: "q3",
+          num: "ข้อที่ 3",
+          q: "กฎ 55–38–7 ของ Mehrabian (1971) สอนเรื่องใดที่สำคัญที่สุดสำหรับผู้พูดในที่สาธารณะ?",
+          a: 'ไม่ได้สอนให้ละเลยเนื้อหา แต่ย้ำให้ผู้พูดทำให้ "ถ้อยคำ น้ำเสียง และสีหน้า/ท่าทาง" สอดคล้องไปในทิศทางเดียวกัน (Verbal–Nonverbal Congruence) โดยเฉพาะเวลาสื่อสารความจริงใจและทัศนคติ'
+        },
+        {
+          id: "q4",
+          num: "ข้อที่ 4",
+          q: '"ปริภาษา (Paralanguage)" หมายถึงองค์ประกอบใดในการพูด?',
+          a: "องค์ประกอบด้านเสียงที่ช่วยสื่อความหมายและอารมณ์ ได้แก่ ความดังของเสียง โทนเสียงสูงต่ำ ความเร็ว และจังหวะการเว้นวรรคในการพูด"
+        },
+        {
+          id: "q5",
+          num: "ข้อที่ 5",
+          q: "หากสังเกตเห็นผู้ฟังในศาลาประชาคมเริ่มขมวดคิ้ว หันไปกระซิบถามกัน หรือก้มเล่นโทรศัพท์ ผู้พูดควรตีความและปรับตัวอย่างไร?",
+          a: "ตีความว่าเป็นข้อมูลป้อนกลับ (Feedback) ว่าเนื้อหายากเกินไปหรือยืดเยื้อ ผู้พูดควรชะลอจังหวะ พักยกตัวอย่างใกล้ตัว หรือตั้งคำถามชวนผู้ฟังมีส่วนร่วมทันที"
+        }
+      ];
+
+      let state = {
+        fontLarge: false,
+        checkedIds: [],
+        notes: {},
+        selectedTopic: "",
+        prep1: false,
+        prep2: false
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            state = Object.assign(state, parsed);
+          }
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      }
+
+      // Font size toggle
+      const fontNormalBtn = document.getElementById("fontNormalBtn");
+      const fontLargeBtn = document.getElementById("fontLargeBtn");
+
+      function applyFontSize() {
+        document.documentElement.classList.toggle("font-large", Boolean(state.fontLarge));
+        fontNormalBtn.classList.toggle("active", !state.fontLarge);
+        fontLargeBtn.classList.toggle("active", Boolean(state.fontLarge));
+      }
+
+      fontNormalBtn.addEventListener("click", function () {
+        state.fontLarge = false;
+        applyFontSize();
+        saveState();
+      });
+
+      fontLargeBtn.addEventListener("click", function () {
+        state.fontLarge = true;
+        applyFontSize();
+        saveState();
+      });
+
+      // Audience Tabs
+      const audTabs = document.querySelectorAll(".aud-tab");
+      const audFocusPanel = document.getElementById("audienceFocusPanel");
+      const audTableWrap = document.getElementById("audienceTableWrap");
+      const audTitle = document.getElementById("audTitle");
+      const audTrait = document.getElementById("audTrait");
+      const audStrategy = document.getElementById("audStrategy");
+
+      audTabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          audTabs.forEach(function (t) { t.classList.remove("active"); });
+          tab.classList.add("active");
+          const key = tab.getAttribute("data-aud");
+          if (key === "all") {
+            audFocusPanel.classList.add("hidden");
+            audTableWrap.classList.remove("hidden");
+          } else {
+            const item = audienceData[Number(key)];
+            if (item) {
+              audTitle.textContent = item.title;
+              audTrait.textContent = item.trait;
+              audStrategy.textContent = item.strategy;
+            }
+            audTableWrap.classList.add("hidden");
+            audFocusPanel.classList.remove("hidden");
+          }
+        });
+      });
+
+      // Build Self-Check Quiz
+      const quizContainer = document.getElementById("quizContainer");
+      const quizCounter = document.getElementById("quizCounter");
+
+      function updateQuizCounter() {
+        const count = state.checkedIds.length;
+        quizCounter.textContent = "ทบทวนเข้าใจแล้ว: " + count + " / " + quizItems.length + " ข้อ";
+      }
+
+      function renderQuiz() {
+        quizContainer.innerHTML = "";
+        quizItems.forEach(function (item) {
+          const isChecked = state.checkedIds.indexOf(item.id) !== -1;
+          const card = document.createElement("div");
+          card.className = "q-card" + (isChecked ? " done" : "");
+          card.setAttribute("data-qid", item.id);
+
+          const head = document.createElement("div");
+          head.className = "q-head";
+          const numSpan = document.createElement("span");
+          numSpan.className = "q-num";
+          numSpan.textContent = item.num;
+          const textDiv = document.createElement("div");
+          textDiv.className = "q-text";
+          textDiv.textContent = item.q;
+          head.appendChild(numSpan);
+          head.appendChild(textDiv);
+
+          const textarea = document.createElement("textarea");
+          textarea.className = "q-note";
+          textarea.placeholder = "ลองคิดหรือพิมพ์คำตอบสั้น ๆ ของคุณก่อนกดดูเฉลย...";
+          textarea.value = state.notes[item.id] || "";
+          textarea.addEventListener("input", function () {
+            state.notes[item.id] = textarea.value;
+            saveState();
+          });
+
+          const actions = document.createElement("div");
+          actions.className = "q-actions";
+
+          const toggleBtn = document.createElement("button");
+          toggleBtn.type = "button";
+          toggleBtn.className = "btn btn-outline toggle-ans-btn";
+          toggleBtn.textContent = "ดูเฉลย";
+
+          const checkBtn = document.createElement("button");
+          checkBtn.type = "button";
+          checkBtn.className = "btn btn-check" + (isChecked ? " checked" : "");
+          checkBtn.textContent = isChecked ? "✓ เข้าใจแล้ว" : "ทำเครื่องหมายว่าเข้าใจแล้ว";
+
+          const ansBox = document.createElement("div");
+          ansBox.className = "answer-box";
+          const ansLabel = document.createElement("div");
+          ansLabel.className = "answer-label";
+          ansLabel.textContent = "แนวคำตอบสำหรับตรวจตนเอง";
+          const ansText = document.createElement("div");
+          ansText.textContent = item.a;
+          ansBox.appendChild(ansLabel);
+          ansBox.appendChild(ansText);
+
+          toggleBtn.addEventListener("click", function () {
+            const isOpen = ansBox.classList.toggle("open");
+            toggleBtn.textContent = isOpen ? "ซ่อนเฉลย" : "ดูเฉลย";
+          });
+
+          checkBtn.addEventListener("click", function () {
+            const idx = state.checkedIds.indexOf(item.id);
+            if (idx === -1) {
+              state.checkedIds.push(item.id);
+              card.classList.add("done");
+              checkBtn.classList.add("checked");
+              checkBtn.textContent = "✓ เข้าใจแล้ว";
+            } else {
+              state.checkedIds.splice(idx, 1);
+              card.classList.remove("done");
+              checkBtn.classList.remove("checked");
+              checkBtn.textContent = "ทำเครื่องหมายว่าเข้าใจแล้ว";
+            }
+            updateQuizCounter();
+            saveState();
+          });
+
+          actions.appendChild(toggleBtn);
+          actions.appendChild(checkBtn);
+
+          card.appendChild(head);
+          card.appendChild(textarea);
+          card.appendChild(actions);
+          card.appendChild(ansBox);
+          quizContainer.appendChild(card);
+        });
+        updateQuizCounter();
+      }
+
+      document.getElementById("showAllAnswersBtn").addEventListener("click", function () {
+        document.querySelectorAll(".answer-box").forEach(function (box) {
+          box.classList.add("open");
+        });
+        document.querySelectorAll(".toggle-ans-btn").forEach(function (btn) {
+          btn.textContent = "ซ่อนเฉลย";
+        });
+      });
+
+      document.getElementById("hideAllAnswersBtn").addEventListener("click", function () {
+        document.querySelectorAll(".answer-box").forEach(function (box) {
+          box.classList.remove("open");
+        });
+        document.querySelectorAll(".toggle-ans-btn").forEach(function (btn) {
+          btn.textContent = "ดูเฉลย";
+        });
+      });
+
+      // Week 6 Prep Interactive State
+      const topicBtns = document.querySelectorAll(".topic-choice");
+      const prepCheck1 = document.getElementById("prepCheck1");
+      const prepCheck2 = document.getElementById("prepCheck2");
+      const prepStatusText = document.getElementById("prepStatusText");
+
+      function updatePrepUI() {
+        topicBtns.forEach(function (btn) {
+          const isSel = btn.getAttribute("data-topic") === state.selectedTopic;
+          btn.classList.toggle("selected", isSel);
+        });
+        prepCheck1.checked = Boolean(state.prep1);
+        prepCheck2.checked = Boolean(state.prep2);
+
+        if (state.selectedTopic && topicNames[state.selectedTopic]) {
+          prepStatusText.textContent = "หัวข้อที่เลือกเตรียมตัวสำหรับสัปดาห์ที่ 6: " + topicNames[state.selectedTopic];
+        } else {
+          prepStatusText.textContent = "ยังไม่ได้เลือกหัวข้อฝึกพูดสำหรับสัปดาห์ที่ 6";
+        }
+      }
+
+      topicBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.selectedTopic = btn.getAttribute("data-topic");
+          state.prep1 = true;
+          updatePrepUI();
+          saveState();
+        });
+      });
+
+      prepCheck1.addEventListener("change", function () {
+        state.prep1 = prepCheck1.checked;
+        saveState();
+      });
+
+      prepCheck2.addEventListener("change", function () {
+        state.prep2 = prepCheck2.checked;
+        saveState();
+      });
+
+      document.getElementById("printBtn").addEventListener("click", function () {
+        window.print();
+      });
+
+      // Scroll progress + Active nav pill
+      const progressBar = document.getElementById("readingProgress");
+      const navPills = document.querySelectorAll(".nav-pill");
+      const sections = ["overview", "lecture", "selfcheck", "week6prep"].map(function (id) {
+        return document.getElementById(id);
+      });
+
+      function onScroll() {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+        progressBar.style.width = pct + "%";
+
+        let currentId = "overview";
+        const offset = window.scrollY + 130;
+        sections.forEach(function (sec) {
+          if (sec && sec.offsetTop <= offset) {
+            currentId = sec.id;
+          }
+        });
+        navPills.forEach(function (pill) {
+          pill.classList.toggle("active", pill.getAttribute("data-section") === currentId);
+        });
+      }
+
+      window.addEventListener("scroll", onScroll, { passive: true });
+
+      // Initialize
+      loadState();
+      applyFontSize();
+      renderQuiz();
+      updatePrepUI();
+      onScroll();
+    })();
+  </script>
+</body>
+</html>

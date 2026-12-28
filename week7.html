@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 7: การพูดโดยไม่เตรียมตัวล่วงหน้าและการแก้ไขปัญหาเฉพาะหน้า | 713221-167</title>
+  <style>
+    :root {
+      --primary: #00684a;
+      --primary-dark: #004e37;
+      --primary-light: #e8f5ee;
+      --primary-soft: #f2faf5;
+      --accent-amber: #d97706;
+      --accent-amber-bg: #fef3c7;
+      --accent-amber-border: #fde68a;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --danger-border: #fecaca;
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --text: #1a2b24;
+      --text-muted: #4b5e56;
+      --border: #dce7e1;
+      --radius: 18px;
+      --radius-sm: 12px;
+      --shadow: 0 2px 12px rgba(0, 56, 40, 0.05);
+      --font-base: 16px;
+    }
+
+    html {
+      font-size: var(--font-base);
+      scroll-behavior: smooth;
+    }
+
+    html.font-large {
+      --font-base: 19px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Sarabun", "Noto Sans Thai", "Prompt", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Reading Progress Bar */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(0, 104, 74, 0.12);
+      z-index: 1000;
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), #10b981);
+      transition: width 0.12s ease-out;
+    }
+
+    /* Top Navigation matching 713221-167syllabus */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.7rem 1.25rem;
+    }
+
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 104, 74, 0.25);
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.2;
+    }
+
+    .nav-pills {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: var(--bg);
+      padding: 0.28rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      overflow-x: auto;
+      max-width: 100%;
+    }
+
+    .nav-pill {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .nav-pill:hover {
+      color: var(--primary);
+      background: rgba(0, 104, 74, 0.07);
+    }
+
+    .nav-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 104, 74, 0.25);
+    }
+
+    .font-control {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: var(--bg);
+      padding: 0.25rem 0.35rem 0.25rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .font-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .font-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.6rem 1.15rem 3.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      margin-bottom: 1.35rem;
+      box-shadow: var(--shadow);
+    }
+
+    /* Hero */
+    .hero-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    .week-badge {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      color: var(--primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 700;
+      border: 2px solid #c6e6d5;
+    }
+
+    .week-badge span.w-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .week-badge span.w-num {
+      font-size: 1.45rem;
+      line-height: 1.1;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.24rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    .tag-green {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .tag-amber {
+      background: var(--accent-amber-bg);
+      color: #92400e;
+      border: 1px solid var(--accent-amber-border);
+    }
+
+    .tag-outline {
+      background: #ffffff;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 1.45rem;
+      line-height: 1.38;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .ta-la-box {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      background: var(--primary-soft);
+      border: 1px solid #cce6d8;
+      border-radius: var(--radius-sm);
+      padding: 0.9rem 1.05rem;
+      margin: 1rem 0 0.75rem;
+      font-size: 0.88rem;
+    }
+
+    .ta-la-box strong {
+      color: var(--primary-dark);
+    }
+
+    .note-strip {
+      background: var(--accent-amber-bg);
+      border: 1px solid var(--accent-amber-border);
+      border-left: 4px solid var(--accent-amber);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 1rem;
+      font-size: 0.88rem;
+      color: #78350f;
+      margin-bottom: 0.4rem;
+    }
+
+    /* Section Headings */
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin: 1.25rem 0 0.6rem;
+    }
+
+    p {
+      margin-bottom: 0.8rem;
+      color: var(--text);
+    }
+
+    /* Objectives */
+    .obj-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .obj-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      background: var(--bg);
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+
+    .obj-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    /* Pill Tabs */
+    .pill-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin: 0.75rem 0 0.9rem;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.44rem 0.9rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Framework Focus Card */
+    .fw-panel {
+      background: var(--primary-soft);
+      border: 1px solid #cce6d8;
+      border-radius: var(--radius-sm);
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .fw-steps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin: 0.7rem 0 0.8rem;
+    }
+
+    .fw-step-pill {
+      background: #ffffff;
+      border: 1px solid #b5d6c5;
+      color: var(--primary-dark);
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 0.35rem 0.8rem;
+      border-radius: 10px;
+    }
+
+    /* Crisis 5 Cards */
+    .crisis-list {
+      display: grid;
+      gap: 0.65rem;
+      margin: 0.85rem 0 0.4rem;
+    }
+
+    .crisis-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    .crisis-trigger {
+      width: 100%;
+      border: none;
+      background: transparent;
+      padding: 0.85rem 1.05rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      text-align: left;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .crisis-trigger:hover {
+      background: var(--primary-soft);
+    }
+
+    .crisis-body {
+      display: none;
+      padding: 0 1.05rem 0.9rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+
+    .crisis-item.open .crisis-body {
+      display: block;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      margin: 0.85rem 0 1.1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      background: #ffffff;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.72rem 0.88rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td.num-cell, th.num-cell {
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      border: none;
+      border-radius: 999px;
+      padding: 0.5rem 1.05rem;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-amber {
+      background: var(--accent-amber);
+      color: #ffffff;
+    }
+
+    .btn-amber:hover {
+      background: #b45309;
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid #b5d6c5;
+    }
+
+    .btn-outline:hover {
+      background: var(--primary-light);
+    }
+
+    /* Impromptu Practice Arena (7.1) */
+    .arena-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.2rem;
+      margin: 0.9rem 0 1.2rem;
+    }
+
+    .topic-stage {
+      background: #ffffff;
+      border: 2px solid #b5d6c5;
+      border-radius: var(--radius-sm);
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .topic-stage-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.3rem;
+    }
+
+    .topic-stage-text {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.45;
+      margin-bottom: 0.85rem;
+    }
+
+    .topic-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    select, input[type="text"], textarea {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.55rem 0.8rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: #ffffff;
+    }
+
+    select:focus, input[type="text"]:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .arena-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.95rem;
+    }
+
+    .sub-panel {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.1rem;
+    }
+
+    .sub-panel-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.45rem;
+    }
+
+    .timer-display {
+      font-size: 2.1rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--primary-dark);
+      line-height: 1.15;
+      margin: 0.25rem 0;
+    }
+
+    .timer-display.prep-mode {
+      color: #b45309;
+    }
+
+    .timer-display.in-zone {
+      color: #15803d;
+    }
+
+    .timer-display.over-time {
+      color: var(--danger);
+    }
+
+    .timer-hint {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .kw-input {
+      width: 100%;
+      margin-bottom: 0.45rem;
+    }
+
+    .kw-counter {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .kw-counter.over {
+      color: var(--danger);
+    }
+
+    /* Crisis Card Deck (7.2) */
+    .crisis-deck {
+      background: var(--accent-amber-bg);
+      border: 1.5px solid var(--accent-amber-border);
+      border-radius: var(--radius-sm);
+      padding: 1.2rem;
+      margin: 0.85rem 0 1rem;
+    }
+
+    .crisis-card-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #78350f;
+      margin-bottom: 0.4rem;
+    }
+
+    .crisis-card-prompt {
+      font-size: 0.94rem;
+      color: #451a03;
+      margin-bottom: 0.85rem;
+    }
+
+    .crisis-tip-box {
+      display: none;
+      margin-top: 0.85rem;
+      background: #ffffff;
+      border: 1px solid var(--accent-amber-border);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    .crisis-tip-box.open {
+      display: block;
+    }
+
+    textarea.reflect-box {
+      width: 100%;
+      min-height: 88px;
+      resize: vertical;
+      margin: 0.5rem 0 0.75rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--primary-dark);
+      color: #ffffff;
+      padding: 0.65rem 1.1rem;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 1100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .ref-list {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      padding-left: 1.2rem;
+    }
+
+    .ref-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 768px) {
+      .ta-la-box, .arena-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-pills {
+        order: 3;
+        width: 100%;
+      }
+      .card {
+        padding: 1.2rem;
+      }
+      .hero-top {
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      h1 {
+        font-size: 1.25rem;
+      }
+    }
+
+    @media print {
+      .topbar, .progress-track, .topic-controls, .crisis-deck button, .toast {
+        display: none !important;
+      }
+      .crisis-body, .crisis-tip-box {
+        display: block !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .card {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="readingProgress"></div>
+  </div>
+
+  <!-- Top Navigation matching 713221-167syllabus -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#overview" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">713221-167</div>
+          <div class="brand-sub">ส่งเสริมการเกษตร • ม.ศิลปากร</div>
+        </div>
+      </a>
+
+      <nav class="nav-pills" aria-label="เมนูบทเรียนสัปดาห์ที่ 7">
+        <a href="#overview" class="nav-pill active" data-section="overview">ภาพรวมบทที่ 7</a>
+        <a href="#lecture" class="nav-pill" data-section="lecture">โครงสร้าง &amp; แก้ปัญหา</a>
+        <a href="#impromptu" class="nav-pill" data-section="impromptu">ฝึกพูดฉับพลัน 7.1</a>
+        <a href="#crisis" class="nav-pill" data-section="crisis">ฐานฉุกเฉิน 7.2</a>
+      </nav>
+
+      <div class="font-control" role="group" aria-label="ปรับขนาดตัวอักษร">
+        <span>ขนาดอักษร:</span>
+        <button type="button" class="font-btn active" id="fontNormalBtn">ปกติ</button>
+        <button type="button" class="font-btn" id="fontLargeBtn">ใหญ่</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero & Overview -->
+    <section id="overview" class="card">
+      <div class="hero-top">
+        <div class="week-badge" aria-label="สัปดาห์ที่ 7">
+          <span class="w-label">W</span>
+          <span class="w-num">7</span>
+        </div>
+        <div>
+          <div class="tag-row">
+            <span class="tag tag-green">สัปดาห์ที่ 7 • 5 ชม.</span>
+            <span class="tag tag-green">CLO 1, 2</span>
+            <span class="tag tag-amber">หมวด 3 ฝึกปฏิบัติพูดเดี่ยว (ส่วนหนึ่งของ 25%)</span>
+            <span class="tag tag-outline">พุธ 13 ม.ค. 2570</span>
+          </div>
+          <h1>บทที่ 7: การพูดโดยไม่เตรียมตัวล่วงหน้า (Impromptu Speaking) และการแก้ไขปัญหาเฉพาะหน้าในการพูดต่อสาธารณชน</h1>
+        </div>
+      </div>
+
+      <div class="ta-la-box">
+        <div><strong>กิจกรรมการสอน (TA):</strong> TA1 การบรรยาย, TA12 การสาธิต, TA17 การฝึกปฏิบัติ (บรรยาย 2 ชม. / ฝึกปฏิบัติ 3 ชม.)</div>
+        <div><strong>กิจกรรมการเรียนรู้ (LA):</strong> LA1 การฟังและจดบันทึก, LA17 การฝึกฝนและทำซ้ำ</div>
+      </div>
+
+      <div class="note-strip">
+        <strong>หมายเหตุตามแผนคะแนนเก็บ มคอ.3:</strong> สัปดาห์ที่ 7 เน้นการประเมินภาคปฏิบัติการพูดฉับพลันรายบุคคลเต็มรูปแบบ (หมวด 3 พูดเดี่ยว) จึงไม่มีแบบทดสอบหลังเรียนแยกต่างหากในหมวด 2
+      </div>
+
+      <h3>7.1 จุดประสงค์การเรียนรู้ประจำบท</h3>
+      <ul class="obj-list">
+        <li class="obj-item">
+          <span class="obj-dot">1</span>
+          <span>อธิบายหลักการและโครงสร้างช่วยจัดระเบียบความคิดอย่างรวดเร็วสำหรับการพูดโดยไม่เตรียมตัวล่วงหน้าได้</span>
+        </li>
+        <li class="obj-item">
+          <span class="obj-dot">2</span>
+          <span>เลือกใช้กลยุทธ์การแก้ไขปัญหาเฉพาะหน้าเมื่อเผชิญเหตุไม่คาดฝันระหว่างการพูดต่อสาธารณชนได้อย่างมีสติและสุภาพ</span>
+        </li>
+        <li class="obj-item">
+          <span class="obj-dot">3</span>
+          <span>ปฏิบัติการพูดฉับพลันความยาว 2 นาที และการตอบคำถามเฉพาะหน้าในบริบทงานส่งเสริมการเกษตรได้อย่างมีโครงสร้าง</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 7.2 Lecture Content -->
+    <section id="lecture" class="card">
+      <div class="section-header">
+        <span class="section-num">7.2</span>
+        <h2>สาระสำคัญทางวิชาการ</h2>
+      </div>
+
+      <h3>7.2.1 ธรรมชาติและความสำคัญของการพูดฉับพลันในงานส่งเสริมการเกษตร</h3>
+      <p>
+        ในการลงพื้นที่ชุมชน นักส่งเสริมการเกษตรมักถูกเชิญให้กล่าวแสดงความคิดเห็น ตอบคำถามเกษตรกร หรือสรุปประเด็นหน้าเวทีโดยไม่ได้เตรียมบทล่วงหน้า <strong>การพูดฉับพลัน (Impromptu Speaking)</strong> ไม่ใช่การพูดแบบไร้ทิศทาง แต่เป็นการดึงคลังความรู้ที่มีอยู่มาจัดวางลงใน <strong>"โครงสร้างสำเร็จรูป"</strong> ภายในเวลา 15–30 วินาที (Beebe &amp; Beebe, 2018; Lucas, 2020)
+      </p>
+
+      <h3>7.2.2 โครงสร้างช่วยคิดเร็ว 3 รูปแบบ (Quick Frameworks)</h3>
+      <p>คลิกเลือกโครงสร้างเพื่อดูลำดับขั้นและสถานการณ์ที่เหมาะสมในงานส่งเสริมการเกษตร:</p>
+
+      <div class="pill-tabs" role="tablist" aria-label="โครงสร้างช่วยคิดเร็ว">
+        <button type="button" class="tab-btn active" data-fw="0">1. PREP</button>
+        <button type="button" class="tab-btn" data-fw="1">2. อดีต–ปัจจุบัน–อนาคต</button>
+        <button type="button" class="tab-btn" data-fw="2">3. ปัญหา–สาเหตุ–ทางออก</button>
+        <button type="button" class="tab-btn" data-fw="all">ดูตารางเปรียบเทียบทั้งหมด</button>
+      </div>
+
+      <div id="fwFocusPanel" class="fw-panel">
+        <div style="font-weight: 700; color: var(--primary-dark); font-size: 1rem;" id="fwTitle">1. โครงสร้าง PREP</div>
+        <div class="fw-steps" id="fwSteps"></div>
+        <div style="font-size: 0.9rem; color: var(--text);" id="fwUsage"></div>
+      </div>
+
+      <div id="fwTableWrap" class="table-wrap hidden">
+        <table>
+          <thead>
+            <tr>
+              <th>โครงสร้าง</th>
+              <th>ลำดับขั้นการพูด</th>
+              <th>สถานการณ์ที่เหมาะสมในงานเกษตร</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. PREP</strong></td>
+              <td>P (Point: ประเด็นหลัก) → R (Reason: เหตุผล) → E (Example: ตัวอย่างจริง) → P (Point: ย้ำสรุป)</td>
+              <td>ตอบคำถามแสดงความคิดเห็น หรือสรุปข้อเสนอแนะสั้น ๆ</td>
+            </tr>
+            <tr>
+              <td><strong>2. อดีต–ปัจจุบัน–อนาคต (Past–Present–Future)</strong></td>
+              <td>เล่าสภาพเดิม → สถานการณ์ปัจจุบัน → แนวทางข้างหน้า</td>
+              <td>เล่าพัฒนาการกลุ่มวิสาหกิจ หรือกล่าวอวยพร/ให้กำลังใจ</td>
+            </tr>
+            <tr>
+              <td><strong>3. ปัญหา–สาเหตุ–ทางออก (Problem–Cause–Solution)</strong></td>
+              <td>ระบุปัญหาที่พบ → วิเคราะห์สาเหตุหลัก → เสนอแนวทางแก้ไขที่ทำได้จริง</td>
+              <td>ตอบข้อกังวลเกษตรกรเรื่องศัตรูพืช ราคาผลผลิต หรือภัยแล้ง</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>7.2.3 กลยุทธ์การแก้ไขปัญหาเฉพาะหน้า 5 สถานการณ์ (Crisis &amp; Recovery Strategies)</h3>
+      <p>คลิกแต่ละสถานการณ์เพื่อดูแนวทางรับมืออย่างมืออาชีพ:</p>
+
+      <div class="crisis-list" id="crisisAccordion">
+        <div class="crisis-item open">
+          <button type="button" class="crisis-trigger">
+            <span>1. ลืมบทหรือคิดไม่ออกกลางเวที (Blank Mind)</span>
+            <span class="crisis-arrow">−</span>
+          </button>
+          <div class="crisis-body">
+            หยุดนิ่งหายใจเข้าลึก ทวนประโยคสุดท้ายที่เพิ่งพูดเพื่อเชื่อมความคิด หรือตั้งคำถามชวนผู้ฟังคิดสั้น ๆ เพื่อซื้อเวลา 3–5 วินาทีอย่างเป็นธรรมชาติ
+          </div>
+        </div>
+        <div class="crisis-item">
+          <button type="button" class="crisis-trigger">
+            <span>2. ถูกถามคำถามที่ไม่ทราบคำตอบแน่นอน</span>
+            <span class="crisis-arrow">+</span>
+          </button>
+          <div class="crisis-body">
+            ห้ามเดาหรือให้ข้อมูลเท็จ ให้ขอบคุณผู้ถาม ยอมรับอย่างตรงไปตรงมาด้วยท่าทีสุภาพ ระบุว่าจะไปตรวจสอบข้อมูลที่ถูกต้องจากหน่วยงานที่เกี่ยวข้อง และแจ้งช่องทางส่งคำตอบกลับอย่างชัดเจน
+          </div>
+        </div>
+        <div class="crisis-item">
+          <button type="button" class="crisis-trigger">
+            <span>3. ถูกผู้ฟังคัดค้านหรือแสดงอารมณ์ไม่พอใจ</span>
+            <span class="crisis-arrow">+</span>
+          </button>
+          <div class="crisis-body">
+            ใช้หลัก <strong>รับฟัง–ยอมรับความรู้สึก–ชี้แจงด้วยข้อเท็จจริง (Acknowledge–Empathize–Clarify)</strong> ไม่โต้เถียงด้วยอารมณ์ และไม่ทำให้ผู้ฟังเสียหน้ากลางชุมชน
+          </div>
+        </div>
+        <div class="crisis-item">
+          <button type="button" class="crisis-trigger">
+            <span>4. อุปกรณ์ขัดข้อง (ไมโครโฟนดับ ไฟดับ สไลด์ไม่ขึ้น)</span>
+            <span class="crisis-arrow">+</span>
+          </button>
+          <div class="crisis-body">
+            ยิ้มรับอย่างใจเย็น ปรับระดับเสียงพูดให้ดังชัดเจน ขยับเข้าใกล้ผู้ฟังมากขึ้น หรือเปลี่ยนเป็นการเล่าเรื่องและใช้ตัวอย่างจริงรอบตัวแทนสไลด์
+          </div>
+        </div>
+        <div class="crisis-item">
+          <button type="button" class="crisis-trigger">
+            <span>5. เวลาถูกตัดทอนกะทันหัน</span>
+            <span class="crisis-arrow">+</span>
+          </button>
+          <div class="crisis-body">
+            ตัดรายละเอียดรองออกทันที คงไว้เฉพาะประเด็นหลัก 1–2 ข้อ และปิดท้ายด้วยบทสรุปที่ชัดเจนโดยไม่เร่งพูดรัวจนฟังไม่รู้เรื่อง
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7.3.1 Impromptu Arena -->
+    <section id="impromptu" class="card">
+      <div class="section-header">
+        <span class="section-num">7.1</span>
+        <h2>ใบกิจกรรม 7.1: เวทีพูดฉับพลัน 2 นาทีด้วยโครงสร้าง PREP (10 คะแนน — หมวด 3 พูดเดี่ยว)</h2>
+      </div>
+
+      <p>
+        <strong>กติกา:</strong> สุ่มโจทย์ด้านการเกษตรและชุมชน 1 หัวข้อ มีเวลาวางโครงสร้างเงียบ ๆ <strong>30 วินาที</strong> (จดคำสำคัญได้ไม่เกิน <strong>5 คำ</strong>) แล้วขึ้นพูดหน้าชั้นเรียนความยาว <strong>1.30–2.00 นาที</strong>
+      </p>
+
+      <div class="arena-box">
+        <div class="topic-stage">
+          <div class="topic-stage-label">คลังโจทย์พูดฉับพลัน (10 หัวข้อด้านการส่งเสริมการเกษตร)</div>
+          <div class="topic-stage-text" id="currentTopicText">กดปุ่ม "สุ่มโจทย์ใหม่" หรือเลือกหัวข้อด้านล่างเพื่อเริ่มฝึก</div>
+          <div class="topic-controls">
+            <button type="button" class="btn btn-primary" id="randomTopicBtn">สุ่มโจทย์ใหม่</button>
+            <select id="topicSelect" aria-label="เลือกโจทย์พูดฉับพลันจาก 10 หัวข้อ"></select>
+          </div>
+        </div>
+
+        <div class="arena-grid">
+          <div class="sub-panel">
+            <div class="sub-panel-title">นาฬิกาซ้อมพูดฉับพลัน (วางโครง 30 วิ → พูด 1:30–2:00 นาที)</div>
+            <div class="timer-display" id="arenaTimer">00:30</div>
+            <div class="timer-hint" id="arenaHint">เลือกเริ่มจับเวลา "วางโครงสร้าง 30 วิ" หรือข้ามไป "เริ่มพูด 2 นาที"</div>
+            <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+              <button type="button" class="btn btn-amber" id="startPrepBtn">วางโครง 30 วิ</button>
+              <button type="button" class="btn btn-primary" id="startSpeakBtn">เริ่มพูด 2 นาที</button>
+              <button type="button" class="btn btn-outline" id="resetArenaBtn">รีเซ็ต</button>
+            </div>
+          </div>
+
+          <div class="sub-panel">
+            <div class="sub-panel-title">กระดาษโน้ตคำสำคัญ (จดได้ไม่เกิน 5 คำ คั่นด้วยเว้นวรรค)</div>
+            <input type="text" class="kw-input" id="kwInput" placeholder="เช่น ต้นทุน ปุ๋ยอินทรีย์ ดินดี แปลงตัวอย่าง ลอง1งาน" />
+            <div class="kw-counter" id="kwCounter">คำสำคัญที่ใช้ไป: 0 / 5 คำ</div>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.55rem; margin-bottom: 0;">
+              <strong>ทริก PREP:</strong> P = ฟันธงประเด็นหลัก | R = เหตุผล 1–2 ข้อ | E = ยกตัวอย่างแปลง/ชุมชน | P = ย้ำสรุปจบสวย ๆ
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <p><strong>เกณฑ์การประเมินการพูดฉับพลัน (Rubric 10 คะแนน)</strong></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ประเด็นประเมินการพูดฉับพลัน (CLO1 &amp; CLO2)</th>
+              <th class="num-cell">ดีมาก</th>
+              <th class="num-cell">ดี</th>
+              <th class="num-cell">พอใช้</th>
+              <th class="num-cell">ควรปรับปรุง</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ความชัดเจนของโครงสร้าง (PREP หรือโครงสร้างที่เลือก)</strong> (3 คะแนน)</td>
+              <td class="num-cell">3</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">0</td>
+            </tr>
+            <tr>
+              <td><strong>ความตรงประเด็นและความสมเหตุสมผลของเนื้อหาเกษตร</strong> (3 คะแนน)</td>
+              <td class="num-cell">3</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">0</td>
+            </tr>
+            <tr>
+              <td><strong>สติ ความมั่นใจ น้ำเสียง และภาษากายขณะพูดฉับพลัน</strong> (2 คะแนน)</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">0</td>
+            </tr>
+            <tr>
+              <td><strong>การควบคุมเวลา (1.30–2.00 นาที) และการปิดท้ายอย่างสมบูรณ์</strong> (2 คะแนน)</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 7.3.2 Crisis Card Simulation -->
+    <section id="crisis" class="card">
+      <div class="section-header">
+        <span class="section-num">7.2</span>
+        <h2>ใบกิจกรรม 7.2: ฐานจำลองสถานการณ์แก้ปัญหาเฉพาะหน้าภาคสนาม</h2>
+      </div>
+
+      <p>
+        ระหว่างที่นักศึกษาพูดในกิจกรรม 7.1 หรือรอบเสริม อาจารย์และเพื่อนร่วมชั้นจะสุ่มยื่น <strong>"การ์ดสถานการณ์ฉุกเฉิน"</strong> 1 ใบ เพื่อฝึกไหวพริบและการแก้ไขปัญหาเฉพาะหน้าอย่างสุภาพ
+      </p>
+
+      <div class="crisis-deck">
+        <div class="crisis-card-title" id="crisisCardTitle">การ์ดสถานการณ์ฉุกเฉิน: กดปุ่มเพื่อสุ่มเหตุการณ์จำลอง</div>
+        <div class="crisis-card-prompt" id="crisisCardPrompt">ลองสุ่มการ์ดแล้วฝึกพูดโต้ตอบทันที ก่อนกดดูแนวทางรับมือแนะนำ</div>
+        <div style="display: flex; gap: 0.55rem; flex-wrap: wrap;">
+          <button type="button" class="btn btn-amber" id="drawCrisisBtn">สุ่มการ์ดสถานการณ์ฉุกเฉิน</button>
+          <button type="button" class="btn btn-outline" id="toggleCrisisTipBtn">ดูแนวทางรับมือแนะนำ</button>
+        </div>
+        <div class="crisis-tip-box" id="crisisTipBox">
+          <strong>แนวทางรับมือแนะนำ:</strong> <span id="crisisTipText"></span>
+        </div>
+      </div>
+
+      <h3 style="margin-top: 1rem;">บันทึกสะท้อนการเรียนรู้สั้น ๆ หลังจบกิจกรรม 7.1–7.2</h3>
+      <textarea class="reflect-box" id="reflectionInput" placeholder="จดสิ่งที่ทำได้ดีในวันนี้ และจุดที่อยากพัฒนาต่อเมื่อต้องพูดฉับพลันหรือเจอเหตุไม่คาดฝัน..."></textarea>
+      <div style="display: flex; gap: 0.55rem; flex-wrap: wrap;">
+        <button type="button" class="btn btn-primary" id="copyReflectBtn">คัดลอกบันทึกสะท้อนผล</button>
+        <button type="button" class="btn btn-outline" id="printBtn">พิมพ์ / บันทึก PDF</button>
+      </div>
+    </section>
+
+    <!-- References & Footer -->
+    <section class="card">
+      <h3 style="margin-top: 0;">เอกสารอ้างอิงประจำบท (APA 7)</h3>
+      <ul class="ref-list">
+        <li>Beebe, S. A., &amp; Beebe, S. J. (2018). <em>Public speaking: An audience-centered approach</em> (10th ed.). Pearson.</li>
+        <li>Lucas, S. E. (2020). <em>The art of public speaking</em> (13th ed.). McGraw-Hill Education.</li>
+      </ul>
+      <footer>
+        รายวิชา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ • ภาคการศึกษาที่ 2/2569<br />
+        อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์ • คณะสัตวศาสตร์และเทคโนโลยีการเกษตร มหาวิทยาลัยศิลปากร
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toastMsg" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "su_713221_167_week7_state_v1";
+
+      const frameworks = [
+        {
+          title: "1. โครงสร้าง PREP",
+          steps: ["P • Point (ประเด็นหลัก)", "R • Reason (เหตุผล)", "E • Example (ตัวอย่างจริง)", "P • Point (ย้ำสรุป)"],
+          usage: "เหมาะสำหรับ: ตอบคำถามแสดงความคิดเห็น หรือสรุปข้อเสนอแนะสั้น ๆ ต่อหน้าเกษตรกรและคณะกรรมการ"
+        },
+        {
+          title: "2. อดีต–ปัจจุบัน–อนาคต (Past–Present–Future)",
+          steps: ["1. เล่าสภาพเดิมในอดีต", "2. สถานการณ์ปัจจุบัน", "3. แนวทางข้างหน้าในอนาคต"],
+          usage: "เหมาะสำหรับ: เล่าพัฒนาการกลุ่มวิสาหกิจชุมชน หรือกล่าวอวยพร/ให้กำลังใจในเวทีชุมชน"
+        },
+        {
+          title: "3. ปัญหา–สาเหตุ–ทางออก (Problem–Cause–Solution)",
+          steps: ["1. ระบุปัญหาที่พบ", "2. วิเคราะห์สาเหตุหลัก", "3. เสนอแนวทางแก้ไขที่ทำได้จริง"],
+          usage: "เหมาะสำหรับ: ตอบข้อกังวลเกษตรกรเรื่องศัตรูพืช ราคาผลผลิต หรือภัยแล้งอย่างเป็นระบบ"
+        }
+      ];
+
+      const impromptuTopics = [
+        "1. ทำไมเกษตรกรรุ่นใหม่จึงควรเรียนรู้การตลาดออนไลน์",
+        "2. หากพืชผลในพื้นที่ราคาตกต่ำ ควรเริ่มต้นแก้ปัญหาจากจุดใด",
+        "3. ข้อดีและข้อจำกัดของการใช้ปุ๋ยอินทรีย์แทนปุ๋ยเคมี",
+        "4. บทบาทของกลุ่มวิสาหกิจชุมชนในการสร้างอำนาจต่อรอง",
+        "5. วิธีชวนเกษตรกรอาวุโสให้เปิดใจลองใช้เทคโนโลยีใหม่",
+        "6. ความสำคัญของการจดบันทึกบัญชีฟาร์มครัวเรือน",
+        "7. การรับมือภัยแล้งในแปลงเกษตรด้วยแนวคิดเกษตรผสมผสาน",
+        "8. ทำอย่างไรให้เยาวชนอยากกลับมาพัฒนาการเกษตรในบ้านเกิด",
+        "9. การใช้สื่อสังคมออนไลน์เพื่อสร้างเรื่องราวให้สินค้าเกษตรท้องถิ่น",
+        "10. สิ่งสำคัญที่สุดที่นักส่งเสริมการเกษตรควรมีเมื่อลงพื้นที่วันแรก"
+      ];
+
+      const crisisCards = [
+        {
+          title: "การ์ดฉุกเฉิน #1: ไมโครโฟนจำลองดับกะทันหัน!",
+          prompt: "ขณะคุณกำลังยกตัวอย่างสำคัญในศาลาประชาคม ไมโครโฟนเกิดเสียงดับและไฟหน้าจอสไลด์ดับลงพร้อมกัน",
+          tip: "ยิ้มรับอย่างใจเย็น ไม่แสดงอาการตกใจ วางไมโครโฟนลง ขยับก้าวเข้าใกล้ผู้ฟังมากขึ้น ปรับระดับเสียงพูดจากกระบังลมให้ดังชัดเจน และใช้ตัวอย่างจริงรอบตัวแทนสไลด์"
+        },
+        {
+          title: "การ์ดฉุกเฉิน #2: ผู้ฟังยกมือถามคำถามที่เกินขอบเขตความรู้!",
+          prompt: "เกษตรกรยกมือถามอัตราผสมสารชีวภัณฑ์เฉพาะทางและข้อกฎหมายส่งออกที่คุณไม่มั่นใจตัวเลขแน่นอน",
+          tip: "ห้ามเดาหรือให้ข้อมูลที่อาจคลาดเคลื่อน ให้ขอบคุณผู้ถาม ยอมรับอย่างสุภาพและตรงไปตรงมา ระบุว่าจะไปตรวจสอบข้อมูลจากผู้เชี่ยวชาญ/หน่วยงานที่เกี่ยวข้อง และแจ้งช่องทางส่งคำตอบกลับให้ชัดเจน"
+        },
+        {
+          title: "การ์ดฉุกเฉิน #3: ผู้ฟังแสดงความไม่เห็นด้วยเสียงดัง!",
+          prompt: 'เกษตรกรอาวุโสลุกขึ้นพูดว่า "พูดง่ายสิครับ ไม่ได้มาทำเองเหมือนพวกผม ลองทำแล้วขาดทุนใครจะรับผิดชอบ!"',
+          tip: "ใช้หลัก Acknowledge–Empathize–Clarify: รับฟังจนจบ ยอมรับความกังวลและประสบการณ์ของท่านอย่างให้เกียรติ ไม่โต้เถียงด้วยอารมณ์ แล้วชี้แจงทางเลือกที่ลดความเสี่ยง (เช่น แบ่งทดลองพื้นที่เล็ก ๆ ก่อน)"
+        },
+        {
+          title: "การ์ดฉุกเฉิน #4: ผู้จัดชูป้ายเหลือเวลาอีกเพียง 20 วินาที!",
+          prompt: "คุณเพิ่งพูดประเด็นแรกจบและยังมีตัวอย่างอีก 2 เรื่อง แต่ผู้จัดส่งสัญญาณว่าเหลือเวลาเพียง 20 วินาทีสุดท้าย",
+          tip: "ตัดรายละเอียดรองออกทันที ห้ามพูดรัวเร็ว ให้เชื่อมประโยคเข้าสู่บทสรุปอย่างสงบ ย้ำประเด็นสำคัญที่สุด 1 ข้อ และกล่าวปิดท้ายขอบคุณอย่างสมบูรณ์"
+        },
+        {
+          title: "การ์ดฉุกเฉิน #5: สมองว่างเปล่า ลืมประเด็นถัดไปกลางเวที!",
+          prompt: "คุณพูดจบเหตุผลข้อที่ 1 แล้วจู่ ๆ ก็นึกไม่ออกว่าจะยกตัวอย่างอะไรต่อในหัวข้อที่จับสลากได้",
+          tip: "หยุดนิ่งหายใจเข้าลึก 2 วินาที ทวนประโยคสุดท้ายที่เพิ่งพูดเพื่อกระตุ้นความจำ หรือโยนคำถามสั้น ๆ ให้ผู้ฟังมีส่วนร่วม (เช่น 'ทุกท่านเคยเจอสถานการณ์แบบนี้ไหมครับ?') เพื่อซื้อเวลา 3–5 วินาที"
+        }
+      ];
+
+      let state = {
+        fontLarge: false,
+        topicIdx: 0,
+        keywords: "",
+        reflection: ""
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) state = Object.assign(state, JSON.parse(raw));
+        } catch (e) {}
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      let toastTimer = null;
+      const toastEl = document.getElementById("toastMsg");
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2200);
+      }
+
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(successMsg);
+          }).catch(function () {
+            fallbackCopy(text, successMsg);
+          });
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(successMsg);
+        } catch (e) {
+          showToast("ไม่สามารถคัดลอกได้ กรุณาคัดลอกด้วยตนเอง");
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Font Size
+      const fontNormalBtn = document.getElementById("fontNormalBtn");
+      const fontLargeBtn = document.getElementById("fontLargeBtn");
+      function applyFontSize() {
+        document.documentElement.classList.toggle("font-large", Boolean(state.fontLarge));
+        fontNormalBtn.classList.toggle("active", !state.fontLarge);
+        fontLargeBtn.classList.toggle("active", Boolean(state.fontLarge));
+      }
+      fontNormalBtn.addEventListener("click", function () { state.fontLarge = false; applyFontSize(); saveState(); });
+      fontLargeBtn.addEventListener("click", function () { state.fontLarge = true; applyFontSize(); saveState(); });
+
+      // Framework Tabs
+      const fwBtns = document.querySelectorAll("[data-fw]");
+      const fwFocusPanel = document.getElementById("fwFocusPanel");
+      const fwTableWrap = document.getElementById("fwTableWrap");
+      const fwTitle = document.getElementById("fwTitle");
+      const fwSteps = document.getElementById("fwSteps");
+      const fwUsage = document.getElementById("fwUsage");
+
+      function renderFramework(key) {
+        fwBtns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-fw") === String(key)); });
+        if (key === "all") {
+          fwFocusPanel.classList.add("hidden");
+          fwTableWrap.classList.remove("hidden");
+        } else {
+          const item = frameworks[Number(key)] || frameworks[0];
+          fwTitle.textContent = item.title;
+          fwSteps.innerHTML = "";
+          item.steps.forEach(function (s) {
+            const pill = document.createElement("span");
+            pill.className = "fw-step-pill";
+            pill.textContent = s;
+            fwSteps.appendChild(pill);
+          });
+          fwUsage.textContent = item.usage;
+          fwTableWrap.classList.add("hidden");
+          fwFocusPanel.classList.remove("hidden");
+        }
+      }
+
+      fwBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          renderFramework(btn.getAttribute("data-fw"));
+        });
+      });
+
+      // Crisis 5 Accordion
+      document.querySelectorAll("#crisisAccordion .crisis-trigger").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const item = btn.parentElement;
+          const isOpen = item.classList.toggle("open");
+          const arrow = btn.querySelector(".crisis-arrow");
+          if (arrow) arrow.textContent = isOpen ? "−" : "+";
+        });
+      });
+
+      // Impromptu Topic Selector & Randomizer (7.1)
+      const topicSelect = document.getElementById("topicSelect");
+      const currentTopicText = document.getElementById("currentTopicText");
+      impromptuTopics.forEach(function (t, idx) {
+        const opt = document.createElement("option");
+        opt.value = String(idx);
+        opt.textContent = t;
+        topicSelect.appendChild(opt);
+      });
+
+      function setTopic(idx) {
+        state.topicIdx = idx;
+        topicSelect.value = String(idx);
+        currentTopicText.textContent = impromptuTopics[idx];
+        saveState();
+      }
+
+      topicSelect.addEventListener("change", function () {
+        setTopic(Number(topicSelect.value));
+      });
+
+      document.getElementById("randomTopicBtn").addEventListener("click", function () {
+        let next = Math.floor(Math.random() * impromptuTopics.length);
+        if (next === state.topicIdx && impromptuTopics.length > 1) {
+          next = (next + 1) % impromptuTopics.length;
+        }
+        setTopic(next);
+        showToast("สุ่มโจทย์ใหม่เรียบร้อยแล้ว");
+      });
+
+      // Keyword 5-word Counter
+      const kwInput = document.getElementById("kwInput");
+      const kwCounter = document.getElementById("kwCounter");
+      function updateKeywords() {
+        const words = kwInput.value.trim() ? kwInput.value.trim().split(/\s+/) : [];
+        kwCounter.textContent = "คำสำคัญที่ใช้ไป: " + words.length + " / 5 คำ" + (words.length > 5 ? " (เกินกติกา 5 คำ)" : "");
+        kwCounter.classList.toggle("over", words.length > 5);
+      }
+      kwInput.addEventListener("input", function () {
+        state.keywords = kwInput.value;
+        updateKeywords();
+        saveState();
+      });
+
+      // Arena 2-Phase Timer (30s Prep Countdown -> 2:00 Speech Countup)
+      let arenaInterval = null;
+      let arenaMode = "idle";
+      let arenaSec = 30;
+      const arenaTimer = document.getElementById("arenaTimer");
+      const arenaHint = document.getElementById("arenaHint");
+
+      function formatSec(s) {
+        const mm = String(Math.floor(s / 60)).padStart(2, "0");
+        const ss = String(s % 60).padStart(2, "0");
+        return mm + ":" + ss;
+      }
+
+      function clearArenaInterval() {
+        if (arenaInterval) {
+          clearInterval(arenaInterval);
+          arenaInterval = null;
+        }
+      }
+
+      function startSpeakPhase() {
+        clearArenaInterval();
+        arenaMode = "speak";
+        arenaSec = 0;
+        arenaTimer.className = "timer-display";
+        arenaTimer.textContent = "00:00";
+        arenaHint.textContent = "กำลังพูดฉับพลัน... เป้าหมายความยาว 1:30 – 2:00 นาที";
+        arenaInterval = setInterval(function () {
+          arenaSec += 1;
+          arenaTimer.textContent = formatSec(arenaSec);
+          arenaTimer.classList.remove("prep-mode", "in-zone", "over-time");
+          if (arenaSec >= 90 && arenaSec <= 120) {
+            arenaTimer.classList.add("in-zone");
+            arenaHint.textContent = "อยู่ในช่วงเวลาที่เหมาะสม (1:30–2:00 นาที) เตรียมย้ำสรุป (Point) จบได้เลย";
+          } else if (arenaSec > 120) {
+            arenaTimer.classList.add("over-time");
+            arenaHint.textContent = "เกินเวลา 2:00 นาทีแล้ว ปิดท้ายอย่างกระชับและสุภาพ";
+          }
+        }, 1000);
+      }
+
+      document.getElementById("startPrepBtn").addEventListener("click", function () {
+        clearArenaInterval();
+        arenaMode = "prep";
+        arenaSec = 30;
+        arenaTimer.className = "timer-display prep-mode";
+        arenaTimer.textContent = formatSec(arenaSec);
+        arenaHint.textContent = "ช่วงวางโครงสร้างเงียบ ๆ (30 วินาที) — จดคำสำคัญไม่เกิน 5 คำ";
+        arenaInterval = setInterval(function () {
+          arenaSec -= 1;
+          if (arenaSec <= 0) {
+            showToast("หมดเวลาวางโครงสร้าง 30 วินาที เริ่มพูดได้เลย!");
+            startSpeakPhase();
+          } else {
+            arenaTimer.textContent = formatSec(arenaSec);
+          }
+        }, 1000);
+      });
+
+      document.getElementById("startSpeakBtn").addEventListener("click", function () {
+        startSpeakPhase();
+      });
+
+      document.getElementById("resetArenaBtn").addEventListener("click", function () {
+        clearArenaInterval();
+        arenaMode = "idle";
+        arenaSec = 30;
+        arenaTimer.className = "timer-display";
+        arenaTimer.textContent = "00:30";
+        arenaHint.textContent = 'เลือกเริ่มจับเวลา "วางโครงสร้าง 30 วิ" หรือข้ามไป "เริ่มพูด 2 นาที"';
+      });
+
+      // Crisis Card Deck (7.2)
+      let currentCrisisIdx = -1;
+      const crisisCardTitle = document.getElementById("crisisCardTitle");
+      const crisisCardPrompt = document.getElementById("crisisCardPrompt");
+      const crisisTipBox = document.getElementById("crisisTipBox");
+      const crisisTipText = document.getElementById("crisisTipText");
+      const toggleCrisisTipBtn = document.getElementById("toggleCrisisTipBtn");
+
+      function showCrisisCard(idx) {
+        currentCrisisIdx = idx;
+        const c = crisisCards[idx];
+        crisisCardTitle.textContent = c.title;
+        crisisCardPrompt.textContent = c.prompt;
+        crisisTipText.textContent = c.tip;
+        crisisTipBox.classList.remove("open");
+        toggleCrisisTipBtn.textContent = "ดูแนวทางรับมือแนะนำ";
+      }
+
+      document.getElementById("drawCrisisBtn").addEventListener("click", function () {
+        let next = Math.floor(Math.random() * crisisCards.length);
+        if (next === currentCrisisIdx && crisisCards.length > 1) {
+          next = (next + 1) % crisisCards.length;
+        }
+        showCrisisCard(next);
+        showToast("สุ่มการ์ดสถานการณ์ฉุกเฉินใบใหม่แล้ว");
+      });
+
+      toggleCrisisTipBtn.addEventListener("click", function () {
+        if (currentCrisisIdx === -1) {
+          showCrisisCard(0);
+        }
+        const isOpen = crisisTipBox.classList.toggle("open");
+        toggleCrisisTipBtn.textContent = isOpen ? "ซ่อนแนวทางรับมือ" : "ดูแนวทางรับมือแนะนำ";
+      });
+
+      // Reflection Note
+      const reflectionInput = document.getElementById("reflectionInput");
+      reflectionInput.addEventListener("input", function () {
+        state.reflection = reflectionInput.value;
+        saveState();
+      });
+
+      document.getElementById("copyReflectBtn").addEventListener("click", function () {
+        const text = [
+          "บันทึกสะท้อนการเรียนรู้ บทที่ 7: การพูดฉับพลันและการแก้ปัญหาเฉพาะหน้า (713221-167)",
+          "โจทย์ที่ฝึก: " + impromptuTopics[state.topicIdx],
+          "คำสำคัญ 5 คำ: " + (kwInput.value.trim() || "-"),
+          "บันทึกสะท้อนผล:\n" + (reflectionInput.value.trim() || "-")
+        ].join("\n");
+        copyText(text, "คัดลอกบันทึกสะท้อนการเรียนรู้เรียบร้อยแล้ว");
+      });
+
+      document.getElementById("printBtn").addEventListener("click", function () {
+        window.print();
+      });
+
+      // Scroll Progress & Active Nav
+      const progressBar = document.getElementById("readingProgress");
+      const navPills = document.querySelectorAll(".nav-pill");
+      const sections = ["overview", "lecture", "impromptu", "crisis"].map(function (id) {
+        return document.getElementById(id);
+      });
+
+      function onScroll() {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+        progressBar.style.width = pct + "%";
+
+        let currentId = "overview";
+        const offset = window.scrollY + 130;
+        sections.forEach(function (sec) {
+          if (sec && sec.offsetTop <= offset) currentId = sec.id;
+        });
+        navPills.forEach(function (pill) {
+          pill.classList.toggle("active", pill.getAttribute("data-section") === currentId);
+        });
+      }
+
+      window.addEventListener("scroll", onScroll, { passive: true });
+
+      // Initialize
+      loadState();
+      applyFontSize();
+      renderFramework(0);
+      setTopic(state.topicIdx || 0);
+      kwInput.value = state.keywords || "";
+      updateKeywords();
+      reflectionInput.value = state.reflection || "";
+      showCrisisCard(0);
+      onScroll();
+    })();
+  </script>
+</body>
+</html>

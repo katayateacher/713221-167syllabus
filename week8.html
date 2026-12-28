@@ -1,0 +1,2371 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 8: การให้เหตุผล การอภิปรายกลุ่ม และแบบทดสอบย่อยครั้งที่ 1 | 713221-167</title>
+  <style>
+    :root {
+      --primary: #00684a;
+      --primary-dark: #004e37;
+      --primary-light: #e8f5ee;
+      --primary-soft: #f2faf5;
+      --accent-orange: #e07b24;
+      --accent-amber: #d97706;
+      --accent-amber-bg: #fef3c7;
+      --accent-amber-border: #fde68a;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --danger-border: #fecaca;
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --text: #1a2b24;
+      --text-muted: #4b5e56;
+      --border: #dce7e1;
+      --radius: 18px;
+      --radius-sm: 12px;
+      --shadow: 0 2px 12px rgba(0, 56, 40, 0.05);
+      --font-base: 16px;
+    }
+
+    html {
+      font-size: var(--font-base);
+      scroll-behavior: smooth;
+    }
+
+    html.font-large {
+      --font-base: 19px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Sarabun", "Noto Sans Thai", "Prompt", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(0, 104, 74, 0.12);
+      z-index: 1000;
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), #10b981);
+      transition: width 0.12s ease-out;
+    }
+
+    /* Top Navigation matching 713221-167syllabus */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.7rem 1.25rem;
+    }
+
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 104, 74, 0.25);
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.2;
+    }
+
+    .nav-pills {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: var(--bg);
+      padding: 0.28rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      overflow-x: auto;
+      max-width: 100%;
+    }
+
+    .nav-pill {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .nav-pill:hover {
+      color: var(--primary);
+      background: rgba(0, 104, 74, 0.07);
+    }
+
+    .nav-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 104, 74, 0.25);
+    }
+
+    .font-control {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: var(--bg);
+      padding: 0.25rem 0.35rem 0.25rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .font-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .font-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.6rem 1.15rem 3.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      margin-bottom: 1.35rem;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    .week-badge {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      color: var(--primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 700;
+      border: 2px solid #c6e6d5;
+    }
+
+    .week-badge span.w-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .week-badge span.w-num {
+      font-size: 1.45rem;
+      line-height: 1.1;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.24rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    .tag-green {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .tag-orange-solid {
+      background: var(--accent-orange);
+      color: #ffffff;
+    }
+
+    .tag-amber {
+      background: var(--accent-amber-bg);
+      color: #92400e;
+      border: 1px solid var(--accent-amber-border);
+    }
+
+    .tag-outline {
+      background: #ffffff;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 1.45rem;
+      line-height: 1.38;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .ta-la-box {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      background: var(--primary-soft);
+      border: 1px solid #cce6d8;
+      border-radius: var(--radius-sm);
+      padding: 0.9rem 1.05rem;
+      margin: 1rem 0 0.2rem;
+      font-size: 0.88rem;
+    }
+
+    .ta-la-box strong {
+      color: var(--primary-dark);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    .section-num.orange {
+      background: var(--accent-orange);
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin: 1.25rem 0 0.6rem;
+    }
+
+    p {
+      margin-bottom: 0.8rem;
+      color: var(--text);
+    }
+
+    .obj-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .obj-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      background: var(--bg);
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+
+    .obj-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: 0.85rem 0 1.15rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: 0.85rem 0 1.15rem;
+    }
+
+    .info-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.05rem;
+    }
+
+    .info-card.fallacy {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+    }
+
+    .info-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.25rem;
+    }
+
+    .info-card.fallacy .info-label {
+      color: var(--danger);
+    }
+
+    .info-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+
+    .info-card p {
+      font-size: 0.89rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      margin: 0.85rem 0 1.1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      background: #ffffff;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.72rem 0.88rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td.num-cell, th.num-cell {
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      border: none;
+      border-radius: 999px;
+      padding: 0.48rem 1rem;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-orange {
+      background: var(--accent-orange);
+      color: #ffffff;
+    }
+
+    .btn-orange:hover {
+      background: #c26417;
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid #b5d6c5;
+    }
+
+    .btn-outline:hover {
+      background: var(--primary-light);
+    }
+
+    .btn-danger-outline {
+      background: #ffffff;
+      color: var(--danger);
+      border: 1px solid var(--danger-border);
+    }
+
+    .btn-danger-outline:hover {
+      background: var(--danger-bg);
+    }
+
+    /* Discussion Topic & Timer (8.1) */
+    .topic-choice {
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.95rem 1.05rem;
+      background: #ffffff;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+
+    .topic-choice:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .topic-choice.selected {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      box-shadow: 0 0 0 3px rgba(0, 104, 74, 0.12);
+    }
+
+    .timer-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      background: var(--primary-soft);
+      border: 1px solid #cce6d8;
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.2rem;
+      margin: 0.85rem 0 1rem;
+    }
+
+    .timer-display {
+      font-size: 2rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--primary-dark);
+      line-height: 1.1;
+    }
+
+    .timer-display.warn {
+      color: var(--accent-amber);
+    }
+
+    .timer-display.over {
+      color: var(--danger);
+    }
+
+    /* Reflection Builder (8.2) */
+    .builder-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.15rem;
+      margin: 0.85rem 0 0.5rem;
+    }
+
+    .field-group {
+      margin-bottom: 0.8rem;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.6rem 0.82rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: #ffffff;
+      resize: vertical;
+      min-height: 72px;
+    }
+
+    textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    /* Quiz 1 Section */
+    .quiz-banner {
+      background: var(--accent-amber-bg);
+      border: 1px solid var(--accent-amber-border);
+      border-left: 4px solid var(--accent-orange);
+      border-radius: var(--radius-sm);
+      padding: 0.95rem 1.15rem;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      color: #78350f;
+    }
+
+    .quiz-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: var(--primary-soft);
+      border: 1px solid #cce6d8;
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 1.05rem;
+      margin-bottom: 1rem;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .filter-pill {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 600;
+      padding: 0.36rem 0.82rem;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .filter-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .q-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.05rem 1.15rem;
+      margin-bottom: 0.85rem;
+      background: #ffffff;
+    }
+
+    .q-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      margin-bottom: 0.68rem;
+    }
+
+    .q-num {
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 0.18rem 0.58rem;
+      border-radius: 8px;
+      flex-shrink: 0;
+      margin-top: 0.12rem;
+      white-space: nowrap;
+    }
+
+    .q-text {
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .opt-list {
+      display: grid;
+      gap: 0.42rem;
+    }
+
+    .opt-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.58rem;
+      padding: 0.52rem 0.78rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.89rem;
+      background: var(--bg);
+      transition: all 0.14s ease;
+    }
+
+    .opt-label:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .opt-label.selected {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      font-weight: 600;
+    }
+
+    .opt-label input[type="radio"] {
+      margin-top: 0.28rem;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--primary-dark);
+      color: #ffffff;
+      padding: 0.65rem 1.1rem;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 1100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .ref-list {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      padding-left: 1.2rem;
+    }
+
+    .ref-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 768px) {
+      .grid-2, .grid-3, .ta-la-box {
+        grid-template-columns: 1fr;
+      }
+      .nav-pills {
+        order: 3;
+        width: 100%;
+      }
+      .card {
+        padding: 1.2rem;
+      }
+      .hero-top {
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      h1 {
+        font-size: 1.25rem;
+      }
+    }
+
+    @media print {
+      .topbar, .progress-track, .timer-box button, .quiz-toolbar button, .filter-row, .toast {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .card {
+        box-shadow: none;
+      }
+    }
+  
+    /* Simulation Role-Play Studio (8.1) */
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.55rem;
+      margin: 0.85rem 0 1.15rem;
+    }
+    .sched-card {
+      background: var(--primary-soft);
+      border: 1px solid #cce6d8;
+      border-radius: 12px;
+      padding: 0.7rem 0.75rem;
+      font-size: 0.82rem;
+    }
+    .sched-time {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.78rem;
+      margin-bottom: 0.15rem;
+    }
+    .sched-title {
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+      margin-bottom: 0.2rem;
+    }
+    .sched-desc {
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      line-height: 1.35;
+    }
+    .sim-panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.15rem 1.2rem;
+      margin: 0.8rem 0 1rem;
+    }
+    .sim-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 0.75rem;
+    }
+    .sim-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+    .sim-context {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+    .role-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-top: 0.75rem;
+    }
+    .role-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--primary);
+      border-radius: 10px;
+      padding: 0.72rem 0.85rem;
+      font-size: 0.86rem;
+    }
+    .role-name {
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.18rem;
+    }
+    .role-goal {
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      line-height: 1.45;
+    }
+    .phase-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.65rem;
+    }
+    .phase-pill {
+      border: 1px solid #b5d6c5;
+      background: #ffffff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .phase-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    @media (max-width: 768px) {
+      .schedule-grid, .role-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+  
+    /* Exam Integrity Mode (Quiz 1) */
+    .exam-protected {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none;
+    }
+    .exam-protected textarea,
+    .exam-protected input[type="text"],
+    .exam-protected input[type="password"] {
+      -webkit-user-select: text;
+      -moz-user-select: text;
+      user-select: text;
+    }
+    .integrity-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      background: #ffffff;
+      border: 1.5px solid #cce6d8;
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 1.05rem;
+      margin-bottom: 1rem;
+    }
+    .integrity-bar.warn {
+      background: var(--accent-amber-bg);
+      border-color: var(--accent-amber);
+    }
+    .integrity-bar.locked {
+      background: var(--danger-bg);
+      border-color: var(--danger);
+    }
+    .student-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin-bottom: 0.9rem;
+    }
+    .student-row input {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.55rem 0.8rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: #ffffff;
+      color: var(--text);
+    }
+    .exam-gate {
+      background: var(--primary-soft);
+      border: 1.5px solid #b5d6c5;
+      border-radius: var(--radius-sm);
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .exam-gate ul {
+      padding-left: 1.25rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0.55rem 0 1rem;
+    }
+    .exam-gate li {
+      margin-bottom: 0.25rem;
+    }
+    .lock-panel {
+      background: var(--danger-bg);
+      border: 1.5px solid var(--danger-border);
+      border-left: 5px solid var(--danger);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.15rem;
+      margin-bottom: 1rem;
+      color: #7f1d1d;
+      font-size: 0.9rem;
+    }
+    .unlock-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.7rem;
+    }
+    .unlock-row input {
+      border: 1px solid var(--danger-border);
+      border-radius: 8px;
+      padding: 0.42rem 0.7rem;
+      font-family: inherit;
+      font-size: 0.85rem;
+      width: 170px;
+    }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.62);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 2000;
+    }
+    .modal-card {
+      background: #ffffff;
+      border-radius: 18px;
+      max-width: 460px;
+      width: 100%;
+      padding: 1.4rem 1.5rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+      border-top: 5px solid var(--accent-orange);
+    }
+    .modal-card.danger {
+      border-top-color: var(--danger);
+    }
+    .modal-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.45rem;
+    }
+    .modal-body {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+    @media (max-width: 768px) {
+      .student-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
+    .submit-status-banner {
+      display: none;
+      margin-top: 0.85rem;
+      padding: 0.8rem 1rem;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      line-height: 1.55;
+      font-weight: 500;
+    }
+    .submit-status-banner.show { display: block; }
+    .submit-status-banner.success { background: #ecfdf5; border: 1.5px solid #6ee7b7; color: #065f46; }
+    .submit-status-banner.error { background: #fef2f2; border: 1.5px solid #fca5a5; color: #991b1b; }
+    .submit-status-banner.info { background: #eff6ff; border: 1.5px solid #93c5fd; color: #1e40af; }
+    .btn-submit-sheet {
+      background: #00684a;
+      color: #ffffff;
+      border: none;
+    }
+    .btn-submit-sheet:hover { background: #00523a; }
+    .btn-submit-sheet:disabled { opacity: 0.6; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="readingProgress"></div>
+  </div>
+
+  <!-- Top Navigation matching 713221-167syllabus -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#overview" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">713221-167</div>
+          <div class="brand-sub">ส่งเสริมการเกษตร • ม.ศิลปากร</div>
+        </div>
+      </a>
+
+      <nav class="nav-pills" aria-label="เมนูบทเรียนสัปดาห์ที่ 8">
+        <a href="#overview" class="nav-pill active" data-section="overview">ภาพรวมบทที่ 8</a>
+        <a href="#lecture" class="nav-pill" data-section="lecture">Toulmin &amp; บทบาทกลุ่ม</a>
+        <a href="#activities" class="nav-pill" data-section="activities">ใบกิจกรรม 8.1–8.2</a>
+        <a href="#quiz1" class="nav-pill" data-section="quiz1">ทดสอบย่อยครั้งที่ 1</a>
+      </nav>
+
+      <div class="font-control" role="group" aria-label="ปรับขนาดตัวอักษร">
+        <span>ขนาดอักษร:</span>
+        <button type="button" class="font-btn active" id="fontNormalBtn">ปกติ</button>
+        <button type="button" class="font-btn" id="fontLargeBtn">ใหญ่</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero & Overview -->
+    <section id="overview" class="card">
+      <div class="hero-top">
+        <div class="week-badge" aria-label="สัปดาห์ที่ 8">
+          <span class="w-label">W</span>
+          <span class="w-num">8</span>
+        </div>
+        <div>
+          <div class="tag-row">
+            <span class="tag tag-green">สัปดาห์ที่ 8 • 5 ชม.</span>
+            <span class="tag tag-green">CLO 1, 2</span>
+            <span class="tag tag-orange-solid">ทดสอบย่อยครั้งที่ 1 (7.5%)</span>
+            <span class="tag tag-amber">ใบงานชิ้นที่ 6 (1%) + อภิปรายกลุ่ม (หมวด 4)</span>
+            <span class="tag tag-outline">พุธ 20 ม.ค. 2570</span>
+          </div>
+          <h1>บทที่ 8: การให้เหตุผลและการอภิปรายกลุ่มอย่างสร้างสรรค์ บทบาทผู้นำและผู้ตามในการสื่อสาร และแบบทดสอบย่อยครั้งที่ 1</h1>
+        </div>
+      </div>
+
+      <div class="ta-la-box">
+        <div><strong>กิจกรรมการสอน (TA):</strong> TA1 การบรรยาย, TA2 การอภิปราย, TA17 การฝึกปฏิบัติ (บรรยาย 45 น. / เตรียมบทบาท 30 น. / เวทีจำลอง 5 กลุ่ม 105 น. / สะท้อนคิด 15 น. / สอบย่อย 60 น.)</div>
+        <div><strong>กิจกรรมการเรียนรู้ (LA):</strong> LA2 การแลกเปลี่ยนความคิดเห็น, LA6 การวิเคราะห์แก้ปัญหา</div>
+      </div>
+
+      <h3>8.1 จุดประสงค์การเรียนรู้ประจำบท</h3>
+      <ul class="obj-list">
+        <li class="obj-item">
+          <span class="obj-dot">1</span>
+          <span>อธิบายองค์ประกอบการให้เหตุผลเชิงตรรกะตามแบบจำลอง Toulmin และจำแนกเหตุผลวิบัติที่พบบ่อยในการสื่อสารชุมชนได้</span>
+        </li>
+        <li class="obj-item">
+          <span class="obj-dot">2</span>
+          <span>ปฏิบัติการอภิปรายกลุ่มอย่างสร้างสรรค์โดยแสดงบทบาทผู้นำและผู้ตามที่ส่งเสริมทั้งงานและความสัมพันธ์ของกลุ่มได้</span>
+        </li>
+        <li class="obj-item">
+          <span class="obj-dot">3</span>
+          <span>ประมวลความรู้ความเข้าใจเนื้อหาบทที่ 1–8 ผ่านแบบทดสอบย่อยวัดความรู้ครั้งที่ 1</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 8.2 Lecture Content -->
+    <section id="lecture" class="card">
+      <div class="section-header">
+        <span class="section-num">8.2</span>
+        <h2>สาระสำคัญทางวิชาการ</h2>
+      </div>
+
+      <h3>8.2.1 โครงสร้างการให้เหตุผลอย่างมีหลักการ (Toulmin Model of Argumentation)</h3>
+      <p>
+        Toulmin (2003) เสนอโครงสร้างการให้เหตุผลที่ช่วยให้ข้อเสนอของนักส่งเสริมการเกษตรมีน้ำหนักและตรวจสอบได้ ประกอบด้วย <strong>3 แกนหลัก</strong> และ <strong>3 ส่วนขยาย</strong>:
+      </p>
+
+      <div class="grid-3">
+        <div class="info-card">
+          <div class="info-label">แกนหลักที่ 1 • Claim</div>
+          <div class="info-title">ข้ออ้าง / ข้อเสนอ</div>
+          <p>ข้อสรุปหรือข้อเสนอที่ต้องการให้ผู้ฟังยอมรับ เช่น <em>"กลุ่มวิสาหกิจควรแปรรูปกล้วยตากมาตรฐาน อย."</em></p>
+        </div>
+        <div class="info-card">
+          <div class="info-label">แกนหลักที่ 2 • Data / Grounds</div>
+          <div class="info-title">หลักฐานสนับสนุน</div>
+          <p>ข้อเท็จจริง สถิติ หรือผลการทดลองที่ยืนยันข้ออ้าง เช่น <em>"ผลสำรวจตลาดพบว่าสินค้าแปรรูปมีมูลค่าเพิ่มสูงกว่าผลสด 2.5 เท่า"</em></p>
+        </div>
+        <div class="info-card">
+          <div class="info-label">แกนหลักที่ 3 • Warrant</div>
+          <div class="info-title">เหตุผลเชื่อมโยง</div>
+          <p>หลักการหรือตรรกะที่เชื่อมระหว่างหลักฐานกับข้ออ้าง เช่น <em>"การเพิ่มมูลค่าช่วยลดความเสี่ยงเมื่อผลผลิตสดล้นตลาด"</em></p>
+        </div>
+      </div>
+
+      <div class="info-card" style="background: var(--primary-soft); border-color: #cce6d8; margin-bottom: 1.15rem;">
+        <div class="info-label">ส่วนขยายเสริมความรอบคอบ (3 องค์ประกอบเสริม)</div>
+        <p style="color: var(--text);">
+          <strong>1. ข้อมูลหนุนหลัง (Backing):</strong> หลักฐานเสริมความน่าเชื่อถือของ Warrant &nbsp;|&nbsp;
+          <strong>2. คำจำกัดความ/เงื่อนไข (Qualifier):</strong> เช่น "โดยทั่วไป" หรือ "ภายใต้เงื่อนไขการควบคุมความชื้น" &nbsp;|&nbsp;
+          <strong>3. ข้อโต้แย้งที่คาดการณ์ (Rebuttal):</strong> การเตรียมทางรับมือข้อทักท้วงไว้ล่วงหน้า
+        </p>
+      </div>
+
+      <h3>8.2.2 เหตุผลวิบัติ (Logical Fallacies) ที่ควรระวังในการอภิปรายชุมชน</h3>
+      <div class="grid-2">
+        <div class="info-card fallacy">
+          <div class="info-label">1. Ad Hominem</div>
+          <div class="info-title">การโจมตีตัวบุคคล</div>
+          <p>วิจารณ์ตัวผู้พูด (เช่น วัย ประสบการณ์ หรือภูมิหลัง) แทนที่จะโต้แย้งที่เหตุผลหรือข้อมูล</p>
+        </div>
+        <div class="info-card fallacy">
+          <div class="info-label">2. Hasty Generalization</div>
+          <div class="info-title">การด่วนสรุปจากตัวอย่างน้อยเกินไป</div>
+          <p>นำประสบการณ์จากแปลงเดียวหรือครั้งเดียวมาสรุปเหมารวมว่าวิธีนี้ใช้ไม่ได้ผลทั้งตำบล</p>
+        </div>
+        <div class="info-card fallacy">
+          <div class="info-label">3. Appeal to Tradition / Popularity</div>
+          <div class="info-title">การอ้างความนิยมหรือธรรมเนียมเดิมโดยไร้หลักฐาน</div>
+          <p>อ้างว่า "ทำกันมาแบบนี้ตั้งแต่รุ่นปู่ย่าจึงต้องถูกเสมอ" โดยไม่พิจารณาข้อมูลปัจจุบัน</p>
+        </div>
+        <div class="info-card fallacy">
+          <div class="info-label">4. False Dilemma</div>
+          <div class="info-title">การบีบให้เลือกเพียงสองทางสุดโต่ง</div>
+          <p>เสนอทางเลือกแค่ 2 ขั้ว (เช่น เคมี 100% หรืออินทรีย์ 100%) ทั้งที่มีแนวทางผสมผสานได้</p>
+        </div>
+      </div>
+
+      <h3>8.2.3 การอภิปรายกลุ่มอย่างสร้างสรรค์ และบทบาทผู้นำ–ผู้ตามในการสื่อสาร</h3>
+      <p>Beebe และ Masterson (2015) อธิบายว่าการอภิปรายกลุ่มที่มีคุณภาพต้องอาศัยความสมดุลของบทบาทที่ทั้งผู้นำและผู้ตามร่วมกันขับเคลื่อน:</p>
+
+      <div class="grid-3">
+        <div class="info-card">
+          <div class="info-label">Task Roles</div>
+          <div class="info-title">บทบาทมุ่งงาน</div>
+          <p>การริเริ่มเสนอประเด็น การขอและให้ข้อมูลหลักฐาน การสรุปเชื่อมโยงประเด็น และการควบคุมเวลาให้ตรงเป้าหมาย</p>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Maintenance Roles</div>
+          <div class="info-title">บทบาทมุ่งความสัมพันธ์</div>
+          <p>การชวนสมาชิกที่เงียบให้แสดงความเห็น การประนีประนอมเมื่อเห็นต่าง การรับฟังอย่างให้เกียรติ และการรักษาบรรยากาศที่เป็นมิตร</p>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Effective Followership</div>
+          <div class="info-title">บทบาทผู้ตามที่มีคุณภาพ</div>
+          <p>ไม่ใช่การคล้อยตามอย่างไร้ข้อสงสัย แต่คือการรับฟังอย่างตั้งใจ ช่วยตรวจสอบช่องโหว่ด้วยเหตุผลสุภาพ เสนอข้อมูลเพิ่ม และร่วมรับผิดชอบมติกลุ่ม</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8.3 Activities -->
+    <section id="activities" class="card">
+      <div class="section-header">
+        <span class="section-num">8.3</span>
+        <h2>ใบกิจกรรมการเรียนรู้ (ใบกิจกรรม 8.1 และ 8.2)</h2>
+      </div>
+
+      <h3>ใบกิจกรรม 8.1: เวทีจำลองสถานการณ์อภิปรายหน้าชั้นเรียน "ประชาคมเกษตรชุมชน" (10 คะแนน — หมวด 4 อภิปรายกลุ่ม)</h3>
+      <p>
+        แบ่งนักศึกษา 23 คน ออกเป็น <strong>5 กลุ่ม (กลุ่มละ 4–5 คน)</strong> แต่ละกลุ่มสุ่มรับ <strong>สถานการณ์จำลอง 1 โจทย์</strong> แบ่งบทบาทตัวละครในเวทีประชาคม แล้วออกมาพูดอภิปรายจำลองสถานการณ์หน้าชั้นเรียนกลุ่มละ <strong>20 นาที</strong> (เปิดเวที 2 นาที + อภิปรายแลกเปลี่ยนด้วยหลัก Toulmin 12 นาที + สรุปมติ 2 นาที + Q&amp;A และข้อเสนอแนะจากเพื่อน/อาจารย์ 4 นาที)
+      </p>
+
+      <div class="schedule-grid" aria-label="แผนจัดสรรเวลาคาบเรียน 5 ชั่วโมง">
+        <div class="sched-card">
+          <div class="sched-time">ช่วงที่ 1 • 45 นาที</div>
+          <div class="sched-title">ปูพื้น + แบ่ง 5 กลุ่ม</div>
+          <div class="sched-desc">บรรยาย Toulmin เหตุผลวิบัติ บทบาทกลุ่ม และจับสลากสถานการณ์</div>
+        </div>
+        <div class="sched-card">
+          <div class="sched-time">ช่วงที่ 2 • 30 นาที</div>
+          <div class="sched-title">เตรียมบทบาทสมมติ</div>
+          <div class="sched-desc">แบ่งตัวละคร 5 บทบาท ร่าง Claim–Data–Warrant ของฝ่ายตน</div>
+        </div>
+        <div class="sched-card">
+          <div class="sched-time">ช่วงที่ 3 • 105 นาที</div>
+          <div class="sched-title">เวทีจำลองหน้าชั้น</div>
+          <div class="sched-desc">อภิปรายครบ 5 กลุ่ม กลุ่มละ 20 น. (เปิด 2 / อภิปราย 12 / สรุป 2 / Q&amp;A 4)</div>
+        </div>
+        <div class="sched-card">
+          <div class="sched-time">ช่วงที่ 4 • 15 นาที</div>
+          <div class="sched-title">พัก + สะท้อนคิด 8.2</div>
+          <div class="sched-desc">พักเบรกและเขียนบันทึกสะท้อนบทบาทผู้นำ–ผู้ตาม (ใบงานชิ้นที่ 6)</div>
+        </div>
+        <div class="sched-card">
+          <div class="sched-time">ช่วงที่ 5 • 60 นาที</div>
+          <div class="sched-title">ทดสอบย่อยครั้งที่ 1</div>
+          <div class="sched-desc">สอบ Quiz 1 ครอบคลุมบทที่ 1–8 (20 ปรนัย + 2 อัตนัย = 7.5%)</div>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.55rem;">
+        <div class="filter-row" id="discussionTopics" style="margin-bottom: 0;" role="tablist" aria-label="เลือกสถานการณ์จำลอง">
+          <button type="button" class="filter-pill active" data-dtopic="1">สถานการณ์ 1: ลดเผาตอซัง</button>
+          <button type="button" class="filter-pill" data-dtopic="2">สถานการณ์ 2: เกษตรผสมผสาน</button>
+          <button type="button" class="filter-pill" data-dtopic="3">สถานการณ์ 3: ออนไลน์ vs สหกรณ์</button>
+          <button type="button" class="filter-pill" data-dtopic="4">สถานการณ์ 4: ลดปุ๋ยเคมี 50%</button>
+          <button type="button" class="filter-pill" data-dtopic="5">สถานการณ์ 5: ขยะเกษตรชุมชน</button>
+        </div>
+        <button type="button" class="btn btn-orange" id="randomSimBtn">สุ่มสถานการณ์ให้กลุ่ม</button>
+      </div>
+
+      <div class="sim-panel" id="simPanel">
+        <div class="sim-header">
+          <div>
+            <div class="sim-title" id="simTitle"></div>
+            <div class="sim-context" id="simContext"></div>
+          </div>
+          <span class="tag tag-green" id="simVenue"></span>
+        </div>
+        <div style="font-size: 0.88rem; font-weight: 700; color: var(--text);">การ์ดบทบาทสมมติสำหรับสมาชิกกลุ่ม (4–5 คน — หากกลุ่มมี 4 คน ให้รวมบทบาทที่ 1 กับ 5):</div>
+        <div class="role-grid" id="simRoleGrid"></div>
+      </div>
+
+      <div class="timer-box">
+        <div style="flex: 1; min-width: 240px;">
+          <div class="phase-pills" id="simPhasePills" role="tablist" aria-label="เลือกช่วงเวลานาฬิกาเวทีจำลอง">
+            <button type="button" class="phase-pill" data-phase="open">1. เปิดเวที (2 น.)</button>
+            <button type="button" class="phase-pill active" data-phase="discuss">2. อภิปรายจำลอง (12 น.)</button>
+            <button type="button" class="phase-pill" data-phase="summary">3. สรุปมติ (2 น.)</button>
+            <button type="button" class="phase-pill" data-phase="qa">4. Q&amp;A / ฟีดแบ็ก (4 น.)</button>
+          </div>
+          <div class="timer-display" id="discTimer">12:00</div>
+          <div style="font-size: 0.84rem; color: var(--text-muted);" id="discHint">ช่วงอภิปรายจำลอง (12 นาที): ใช้เหตุผล Claim–Data–Warrant และคุมบทบาทสมดุล</div>
+        </div>
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <button type="button" class="btn btn-primary" id="discStartBtn">เริ่มจับเวลา</button>
+          <button type="button" class="btn btn-outline" id="discResetBtn">รีเซ็ตช่วงนี้</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ประเด็นประเมินเวทีจำลองสถานการณ์อภิปรายหน้าชั้นเรียน (CLO1 &amp; CLO2)</th>
+              <th class="num-cell">ดีมาก</th>
+              <th class="num-cell">ดี</th>
+              <th class="num-cell">พอใช้</th>
+              <th class="num-cell">ควรปรับปรุง</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>คุณภาพการให้เหตุผลตามโครงสร้าง Claim–Data–Warrant และปลอดเหตุผลวิบัติ</strong> (3 คะแนน)</td>
+              <td class="num-cell">3</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">0</td>
+            </tr>
+            <tr>
+              <td><strong>ความสมจริงของการสวมบทบาทผู้นำและผู้ตามอย่างสมดุล (Task &amp; Maintenance Roles)</strong> (3 คะแนน)</td>
+              <td class="num-cell">3</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">0</td>
+            </tr>
+            <tr>
+              <td><strong>มารยาทการอภิปราย การรับฟัง การโต้แย้งอย่างสร้างสรรค์ และการตอบ Q&amp;A</strong> (2 คะแนน)</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">0</td>
+            </tr>
+            <tr>
+              <td><strong>การสรุปมติกลุ่มและการบริหารเวลาตามช่วง (เปิด 2 / อภิปราย 12 / สรุป 2 นาที)</strong> (2 คะแนน)</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>ใบกิจกรรม 8.2: บันทึกสะท้อนคิดบทบาทผู้นำและผู้ตามในการสื่อสารกลุ่ม (10 คะแนน — หมวด 2 ใบงานชิ้นที่ 6)</h3>
+      <p>เขียนบันทึกสะท้อนคิดรายบุคคลหลังจบการอภิปรายกลุ่ม 3 ประเด็น (ความยาวประมาณ 150–250 คำ):</p>
+
+      <div class="builder-box">
+        <div class="field-group">
+          <label class="field-label" for="ref1">1. บทบาทที่ตนเองปฏิบัติในกลุ่ม (Task Roles / Maintenance Roles) และสิ่งที่ช่วยให้กลุ่มเดินหน้าได้</label>
+          <textarea id="ref1" placeholder="ระบุบทบาทที่คุณทำจริงในกลุ่มและตัวอย่างพฤติกรรมที่ช่วยขับเคลื่อนการอภิปราย..."></textarea>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="ref2">2. จุดที่ตนเองหรือกลุ่มใช้เหตุผลได้ดีที่สุด (ระบุ Claim–Data–Warrant) และจุดที่ควรปรับปรุง</label>
+          <textarea id="ref2" placeholder="ระบุข้ออ้าง หลักฐาน และเหตุผลเชื่อมโยงที่กลุ่มใช้ รวมถึงสิ่งที่ยังปรับปรุงได้..."></textarea>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="ref3">3. บทเรียนที่ได้จากการทำงานร่วมกันในฐานะผู้นำหรือผู้ตามเพื่อนำไปใช้ในการจัดเวทีชุมชนจริง</label>
+          <textarea id="ref3" placeholder="สรุปแนวทางการประยุกต์ใช้ในการลงพื้นที่ส่งเสริมการเกษตร..."></textarea>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.6rem;">
+          <span style="font-size: 0.85rem; font-weight: 700; color: var(--primary-dark);" id="refCharCount">ความยาวบันทึกสะท้อนคิด: 0 ตัวอักษร</span>
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <button type="button" class="btn btn-submit-sheet" id="submitRefBtn">ส่งใบงาน 8.2 เข้า Google Sheets</button>
+            <button type="button" class="btn btn-outline" id="copyRefBtn">คัดลอกสำรอง</button>
+            <button type="button" class="btn btn-outline" id="printBtn">พิมพ์ / บันทึก PDF</button>
+          </div>
+        </div>
+        <div class="submit-status-banner" id="refSubmitStatus" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 8.4 Quiz 1 -->
+    <section id="quiz1" class="card exam-protected">
+      <div class="section-header">
+        <span class="section-num orange">Quiz 1</span>
+        <h2>แบบทดสอบย่อยวัดความรู้ความเข้าใจครั้งที่ 1 (สัดส่วน 7.5% ตาม มคอ.3)</h2>
+      </div>
+
+      <div class="quiz-banner">
+        <strong>ขอบเขตเนื้อหา:</strong> บทที่ 1–8 &nbsp;|&nbsp; <strong>เวลาทำข้อสอบ:</strong> 60 นาที &nbsp;|&nbsp; <strong>คะแนนดิบรวม:</strong> 30 คะแนน (ปรนัย 20 ข้อ = 20 คะแนน, อัตนัย 2 ข้อ = 10 คะแนน → แปลงเป็น 7.5%)<br />
+        <strong>โหมดควบคุมการสอบ:</strong> สุ่มลำดับข้อสอบ ปิดการคัดลอกโจทย์ ตรวจจับการสลับแท็บ/ออกจากหน้าจอ และล็อกข้อสอบอัตโนมัติเมื่อออกนอกหน้าจอเกิน 3 ครั้ง
+      </div>
+
+      <!-- Exam Start Gate -->
+      <div class="exam-gate" id="examStartGate">
+        <div style="font-weight: 700; color: var(--primary-dark); font-size: 1rem;">เตรียมพร้อมก่อนเข้าสู่โหมดควบคุมการสอบ</div>
+        <ul>
+          <li>ระบบจะขยายเป็น <strong>หน้าจอเต็ม (Fullscreen)</strong> และเริ่มจับเวลา <strong>60 นาที</strong> ทันทีเมื่อกดเริ่มสอบ</li>
+          <li><strong>ห้ามสลับแท็บ ย่อหน้าต่าง หรือออกจากโหมดเต็มจอ</strong> ระบบจะนับจำนวนครั้งและบันทึกเวลาทุกครั้ง หากออกนอกหน้าจอ <strong>เกิน 3 ครั้ง</strong> ข้อสอบจะถูกล็อกอัตโนมัติ</li>
+          <li>ระบบปิดการคลุมดำคัดลอกโจทย์ คลิกขวา และสุ่มลำดับข้อสอบปรนัย 20 ข้อให้อัตโนมัติ (ตอนคัดลอกส่งจะเรียงเลขข้อ 1–20 ให้อาจารย์ตรวจได้ทันที)</li>
+        </ul>
+        <div class="student-row">
+          <input type="text" id="studentIdInput" placeholder="รหัสนักศึกษา (เช่น 680910001)" />
+          <input type="text" id="studentNameInput" placeholder="ชื่อ–นามสกุลนักศึกษา" />
+        </div>
+        <div style="display: flex; gap: 0.55rem; flex-wrap: wrap;">
+          <button type="button" class="btn btn-orange" id="startExamModeBtn">เริ่มทำข้อสอบ (เข้าสู่โหมดเต็มจอ &amp; สุ่มโจทย์)</button>
+          <button type="button" class="btn btn-outline" id="previewExamBtn">ดูข้อสอบก่อนเริ่ม (โหมดอาจารย์ตรวจทาน)</button>
+        </div>
+      </div>
+
+      <!-- Integrity Live Bar -->
+      <div class="integrity-bar hidden" id="integrityBar">
+        <div>
+          <div style="font-weight: 700; font-size: 0.92rem;" id="integrityStatusText">สถานะ: กำลังสอบ (โหมดควบคุมการสอบทำงานอยู่)</div>
+          <div style="font-size: 0.83rem; color: var(--text-muted);" id="integrityLogSummary">จำนวนครั้งที่ออกนอกหน้าจอ: 0 / 3 ครั้ง (เกิน 3 ครั้งล็อกอัตโนมัติ)</div>
+        </div>
+        <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+          <button type="button" class="btn btn-outline" id="reenterFullscreenBtn">กลับสู่โหมดเต็มจอ</button>
+          <button type="button" class="btn btn-primary" id="finishExamBtn">เสร็จสิ้นการสอบ</button>
+        </div>
+      </div>
+
+      <!-- Auto-Lock Panel -->
+      <div class="lock-panel hidden" id="examLockPanel">
+        <strong>ข้อสอบถูกล็อกอัตโนมัติ!</strong> ตรวจพบการสลับแท็บหรือออกจากหน้าจอสอบเกิน 3 ครั้ง ระบบปิดการแก้ไขคำตอบแล้ว นักศึกษายังสามารถกดปุ่ม <em>"คัดลอกคำตอบทั้งหมด"</em> ด้านล่างเพื่อส่งหลักฐานและประวัติการสอบให้อาจารย์ได้
+        <div class="unlock-row">
+          <input type="password" id="instructorPinInput" placeholder="รหัสปลดล็อกสำหรับอาจารย์" />
+          <button type="button" class="btn btn-danger-outline" id="unlockExamBtn">ปลดล็อกข้อสอบ</button>
+        </div>
+      </div>
+
+      <!-- Exam Content Area -->
+      <div id="examContentArea" class="hidden">
+        <div class="quiz-toolbar">
+          <div>
+            <div style="font-size: 0.92rem; font-weight: 700; color: var(--primary-dark);" id="quizProgress">ทำไปแล้ว: 0 / 22 ข้อ</div>
+            <div style="font-size: 0.84rem; color: var(--text-muted);">เวลาสอบคงเหลือ: <strong id="examTimer">60:00</strong></div>
+          </div>
+          <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+            <button type="button" class="btn btn-orange" id="examTimerBtn">หยุดจับเวลา</button>
+            <button type="button" class="btn btn-outline" id="reshuffleBtn">สุ่มลำดับโจทย์ใหม่</button>
+            <button type="button" class="btn btn-submit-sheet" id="submitQuizBtn">ส่งคำตอบ Quiz 1 เข้า Google Sheets</button>
+            <button type="button" class="btn btn-outline" id="copyQuizBtn">คัดลอกสำรอง</button>
+            <button type="button" class="btn btn-danger-outline" id="clearQuizBtn">ล้างคำตอบ</button>
+          </div>
+        </div>
+
+        <div class="filter-row" role="tablist" aria-label="กรองข้อสอบปรนัยตามบท">
+          <button type="button" class="filter-pill active" data-qfilter="all">แสดงปรนัยทั้งหมด (20 ข้อ)</button>
+          <button type="button" class="filter-pill" data-qfilter="1-4">บทที่ 1–4 (ข้อ 1–8)</button>
+          <button type="button" class="filter-pill" data-qfilter="5-8">บทที่ 5–8 (ข้อ 9–20)</button>
+        </div>
+
+        <h3 style="margin-top: 0.3rem;">ตอนที่ 1: ข้อสอบปรนัย 20 ข้อ (ข้อละ 1 คะแนน รวม 20 คะแนน — สุ่มลำดับข้อสอบ)</h3>
+        <div id="quizMcqContainer"></div>
+
+        <h3>ตอนที่ 2: ข้อสอบอัตนัย 2 ข้อ (ข้อละ 5 คะแนน รวม 10 คะแนน)</h3>
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">ข้อที่ 21</span>
+            <div class="q-text">(บูรณาการบทที่ 5–7) ท่านได้รับเชิญอย่างกะทันหันให้ขึ้นพูด 2 นาทีในเวทีประชุมกลุ่มเกษตรกรเพื่อชี้แจงเรื่อง "การเตรียมรับมือสภาพอากาศแปรปรวนในฤดูเพาะปลูก" จงร่างคำพูดตามโครงสร้าง PREP ให้ครบทั้ง 4 ส่วน พร้อมระบุแนวทางการใช้ภาษากายและน้ำเสียงอย่างน้อย 2 ประการเพื่อให้สอดคล้องกับสาร (5 คะแนน)</div>
+          </div>
+          <textarea id="essay21" placeholder="พิมพ์คำตอบข้อที่ 21 (ระบุ P–R–E–P ครบ 4 ส่วน + ภาษากายและน้ำเสียงอย่างน้อย 2 ประการ)..."></textarea>
+        </div>
+
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">ข้อที่ 22</span>
+            <div class="q-text">(บูรณาการบทที่ 4 และบทที่ 8) ในเวทีอภิปรายกลุ่มเกษตรกรเรื่องการจัดการขยะทางการเกษตร เกิดความเห็นขัดแย้งระหว่างกลุ่มที่ต้องการให้เทศบาลจัดเก็บทั้งหมดกับกลุ่มที่ต้องการคัดแยกขายสร้างรายได้ หากท่านทำหน้าที่เป็นผู้ดำเนินการอภิปราย (ผู้นำกลุ่ม) ท่านจะใช้หลักการให้เหตุผลแบบ Toulmin (Claim–Data–Warrant) และบทบาทมุ่งความสัมพันธ์ (Maintenance Role) อย่างไรเพื่อให้การอภิปรายดำเนินไปอย่างสร้างสรรค์และได้ข้อสรุปร่วมกัน (5 คะแนน)</div>
+          </div>
+          <textarea id="essay22" placeholder="พิมพ์คำตอบข้อที่ 22 (ระบุการใช้ Toulmin Model และ Maintenance Role)..."></textarea>
+        </div>
+
+        <div style="margin-top: 1.1rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; justify-content: space-between;">
+          <div style="font-size: 0.85rem; color: var(--text-muted);">ระบบจะส่งคำตอบปรนัยข้อ 1–20 (เรียงลำดับเดิมอัตโนมัติ) + อัตนัยข้อ 21–22 + รายงานความสุจริตการสอบ เข้าแท็บ <code>Submissions_Week8</code></div>
+          <button type="button" class="btn btn-submit-sheet" id="submitQuizBottomBtn">ส่งคำตอบ Quiz 1 เข้า Google Sheets</button>
+        </div>
+        <div class="submit-status-banner" id="quizSubmitStatus" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- References & Footer -->
+    <section class="card">
+      <h3 style="margin-top: 0;">เอกสารอ้างอิงประจำบท (APA 7)</h3>
+      <ul class="ref-list">
+        <li>Beebe, S. A., &amp; Masterson, J. T. (2015). <em>Communicating in small groups: Principles and practices</em> (11th ed.). Pearson.</li>
+        <li>Toulmin, S. E. (2003). <em>The uses of argument</em> (Updated ed.). Cambridge University Press.</li>
+      </ul>
+      <footer>
+        รายวิชา 713221-167 การพัฒนาบุคลิกภาพและการพูดในที่สาธารณะ • ภาคการศึกษาที่ 2/2569<br />
+        อาจารย์ กตญ มหาชนะวงศ์ สุวรรณแพทย์ • คณะสัตวศาสตร์และเทคโนโลยีการเกษตร มหาวิทยาลัยศิลปากร
+      </footer>
+    </section>
+  </main>
+
+  <div class="modal-backdrop hidden" id="violationModal" role="dialog" aria-modal="true" aria-labelledby="violationModalTitle">
+    <div class="modal-card" id="violationModalCard">
+      <div class="modal-title" id="violationModalTitle">แจ้งเตือนการออกนอกหน้าจอสอบ</div>
+      <div class="modal-body" id="violationModalBody"></div>
+      <div style="display: flex; justify-content: flex-end; gap: 0.5rem;">
+        <button type="button" class="btn btn-primary" id="closeViolationModalBtn">รับทราบและกลับสู่หน้าสอบ</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toastMsg" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "su_713221_167_week8_state_v1";
+      // นำ URL ของ Web App จาก Google Apps Script (ลงท้ายด้วย /exec) มาวางแทนที่ข้อความด้านล่าง
+      const APPS_SCRIPT_URL = "YOUR_APPS_SCRIPT_WEB_APP_URL_HERE";
+
+      const quizMcqs = [
+        { id: "q1", ch: "1-4", num: "ข้อ 1 (บท 1)", q: "บุคลิกภาพภายใน (Internal Personality) ของนักส่งเสริมการเกษตรที่ส่งผลต่อความไว้วางใจระยะยาวของชุมชนคือข้อใด?", opts: ["ก. การสวมชุดสูทราคาแพงทุกครั้งที่ลงพื้นที่", "ข. ความจริงใจ วุฒิภาวะทางอารมณ์ และการเคารพภูมิปัญญาเกษตรกร", "ค. การยืนตัวตรงเพียงอย่างเดียว", "ง. การใช้ศัพท์วิชาการภาษาอังกฤษตลอดการสนทนา"] },
+        { id: "q2", ch: "1-4", num: "ข้อ 2 (บท 1)", q: "ในองค์ประกอบการสื่อสาร 7 ประการ เสียงเครื่องสูบน้ำและความร้อนในแปลงสาธิตจัดเป็นองค์ประกอบใด?", opts: ["ก. สิ่งรบกวน (Noise)", "ข. ข้อมูลป้อนกลับ (Feedback)", "ค. ช่องทาง (Channel)", "ง. สถานการณ์ (Context)"] },
+        { id: "q3", ch: "1-4", num: "ข้อ 3 (บท 2)", q: "ตามแบบจำลองบุคลิกภาพ Big Five (OCEAN) นักส่งเสริมการเกษตรที่มีความรับผิดชอบสูง วางแผนลงพื้นที่เป็นระบบ และตรงต่อเวลา สะท้อนคะแนนสูงในมิติใด?", opts: ["ก. การเปิดรับประสบการณ์ (Openness)", "ข. การแสดงออกทางสังคม (Extraversion)", "ค. การมีสติและวินัย (Conscientiousness)", "ง. ความหวั่นไหวทางอารมณ์ (Neuroticism)"] },
+        { id: "q4", ch: "1-4", num: "ข้อ 4 (บท 2)", q: "ตามหน้าต่างโจฮารี (Johari Window) หากนักศึกษาไม่รู้ตัวว่าตนเองมักพูดเร็วเกินไปจนเพื่อนต้องช่วยสะท้อนให้ฟัง พฤติกรรมดังกล่าวอยู่ในพื้นที่ใดก่อนได้รับข้อมูลป้อนกลับ?", opts: ["ก. พื้นที่เปิดเผย (Open Area)", "ข. พื้นที่ซ่อนเร้น (Hidden Area)", "ค. พื้นที่ลึกลับ (Unknown Area)", "ง. พื้นที่จุดบอด (Blind Area)"] },
+        { id: "q5", ch: "1-4", num: "ข้อ 5 (บท 3)", q: "หลักการจัดระเบียบร่างกายแบบเส้นดิ่ง (Plumb Line) เมื่อมองจากด้านข้าง จุดใดควรเรียงตรงกันเป็นแนวเดียว?", opts: ["ก. ใบหู – หัวไหล่ – ข้อสะโพก – หัวเข่า – ข้อเท้า", "ข. ปลายคาง – หน้าอก – ปลายเท้า", "ค. ศีรษะ – ข้อศอก – ปลายนิ้วมือ", "ง. หัวไหล่ – หลังมือ – ส้นเท้า"] },
+        { id: "q6", ch: "1-4", num: "ข้อ 6 (บท 3)", q: "การแต่งกายสำหรับลงพื้นที่เยี่ยมแปลงผักของเกษตรกรตามหลักกาลเทศะควรยึดแนวทางใด?", opts: ["ก. สวมรองเท้าส้นสูงและชุดพิธีการเต็มยศ", "ข. สวมเสื้อโปโลคอปกหรือเสื้อเชิ้ตสุภาพ กางเกงทรงทะมัดทะแมง และรองเท้าหุ้มส้นที่เดินบนดินได้สะดวก", "ค. สวมเสื้อกล้ามและรองเท้าแตะเพื่อความเป็นกันเอง", "ง. สวมชุดนอนเพื่อไม่ให้เกษตรกรเกร็ง"] },
+        { id: "q7", ch: "1-4", num: "ข้อ 7 (บท 4)", q: 'ตามทฤษฎีความสุภาพ (Politeness Theory) การกล่าวตำหนิเกษตรกรอาวุโสต่อหน้าเพื่อนบ้านว่า "วิธีที่ลุงทำมันล้าสมัยแล้ว" ถือเป็นการกระทำใด?', opts: ["ก. การสร้างบรรยากาศแบบเกื้อกูล", "ข. การฟังเชิงรุก", "ค. การคุกคามหน้า (Face-Threatening Act) ที่ทำลายความภาคภูมิใจของคู่สนทนา", "ง. การใช้หลักกาลเทศะตามมารยาทไทย"] },
+        { id: "q8", ch: "1-4", num: "ข้อ 8 (บท 4)", q: "ข้อใดสะท้อนบรรยากาศการสื่อสารแบบเกื้อกูล (Supportive Climate) ในการทำงานกับชุมชนมากที่สุด?", opts: ["ก. การพูดเชิงสั่งการและตัดสินผิดถูกทันที", "ข. การตั้งท่าทีวางตัวเหนือกว่าในฐานะผู้รู้", "ค. การปกปิดข้อมูลข้อจำกัดของโครงการ", "ง. การบรรยายข้อเท็จจริงอย่างเปิดเผยและร่วมกันหาทางออกอย่างเท่าเทียม"] },
+        { id: "q9", ch: "5-8", num: "ข้อ 9 (บท 5)", q: "เมื่อผู้ฟังเลือกจดจำเฉพาะข้อมูลที่สอดคล้องกับความเชื่อเดิมของตนและลืมข้อมูลที่ขัดแย้ง ปรากฏการณ์นี้เรียกว่าอะไร?", opts: ["ก. การเลือกจดจำ (Selective Retention)", "ข. การสื่อสารแบบสองทาง", "ค. ปริภาษา (Paralanguage)", "ง. การสร้างกรอบความคิด"] },
+        { id: "q10", ch: "5-8", num: "ข้อ 10 (บท 5)", q: "พฤติกรรมใดต่อไปนี้จัดเป็นความสอดคล้องของวัจนภาษาและอวัจนภาษา (Congruence)?", opts: ["ก. พูดชื่นชมเกษตรกรด้วยสีหน้าเบื่อหน่าย", "ข. พูดแสดงความห่วงใยปัญหาภัยแล้งด้วยน้ำเสียงจริงจัง สีหน้าตั้งใจฟัง และสบตาผู้พูด", "ค. พูดเชิญชวนให้ถามคำถามแต่ยืนกอดอกและก้มหน้า", "ง. พูดขอบคุณแต่หันหลังเก็บอุปกรณ์ทันที"] },
+        { id: "q11", ch: "5-8", num: "ข้อ 11 (บท 6)", q: "ข้อใดคือลำดับขั้นตอนการเตรียมบทพูดในที่สาธารณะที่เหมาะสมที่สุด?", opts: ["ก. ขึ้นเวทีพูดทันทีแล้วค่อยคิดหัวข้อ", "ข. ท่องจำคำพูดทุกตัวอักษรโดยไม่ต้องวิเคราะห์ผู้ฟัง", "ค. วิเคราะห์ผู้ฟังและวัตถุประสงค์ → ค้นคว้าข้อมูล → วางโครงร่าง 3 ส่วน → ฝึกซ้อมและจับเวลา", "ง. ออกแบบสไลด์ก่อนแล้วค่อยกำหนดวัตถุประสงค์การพูด"] },
+        { id: "q12", ch: "5-8", num: "ข้อ 12 (บท 6)", q: 'ลักษณะเด่นของการกล่าว "แนะนำวิทยากร" ที่ดีคือข้อใด?', opts: ["ก. เล่าประวัติส่วนตัวตั้งแต่ประถมศึกษาอย่างละเอียด", "ข. สรุปเนื้อหาที่จะบรรยายแทนวิทยากรทั้งหมด", "ค. ใช้เวลา 10 นาทีเพื่อให้คุ้มค่า", "ง. กระชับ ชัดเจน ถูกต้องทั้งชื่อ–ตำแหน่ง และเชื่อมโยงความเชี่ยวชาญของวิทยากรกับหัวข้อที่ผู้ฟังจะได้รับ"] },
+        { id: "q13", ch: "5-8", num: "ข้อ 13 (บท 6)", q: 'เทคนิคใดช่วยจัดการความประหม่าทางสรีรวิทยาในระยะ "ก่อนขึ้นพูด" ได้อย่างมีประสิทธิภาพ?', opts: ["ก. การหายใจเข้าลึกและผ่อนออกช้า ๆ ควบคู่กับการฝึกซ้อมออกเสียงล่วงหน้า", "ข. การงดรับประทานอาหารและน้ำทั้งวัน", "ค. การเปรียบเทียบตนเองกับผู้พูดที่เก่งที่สุดแล้วตำหนิตนเอง", "ง. การอ่านสคริปต์ในใจอย่างรวดเร็วโดยไม่เคยซ้อมออกเสียง"] },
+        { id: "q14", ch: "5-8", num: "ข้อ 14 (บท 7)", q: "ในโครงสร้างการพูดฉับพลัน PREP ตัวอักษร E หมายถึงองค์ประกอบใด?", opts: ["ก. Emotion (อารมณ์)", "ข. Example (ตัวอย่างหรือหลักฐานประกอบที่ชัดเจน)", "ค. Ending (การกล่าวอำลา)", "ง. Evaluation (การประเมินผล)"] },
+        { id: "q15", ch: "5-8", num: "ข้อ 15 (บท 7)", q: "หากกำลังพูดสาธิตในศาลาประชาคมแล้วไฟฟ้าดับทำให้ไม่สามารถฉายสไลด์ได้ ผู้พูดควรแก้ปัญหาเฉพาะหน้าอย่างไร?", opts: ["ก. ยกเลิกการอบรมและเดินทางกลับทันที", "ข. บ่นตำหนิเจ้าหน้าที่สถานที่ต่อหน้าเกษตรกร", "ค. ตั้งสติ ยิ้มรับ ปรับเสียงให้ชัดเจน และใช้อุปกรณ์จริงหรือการเล่าเรื่องดำเนินเนื้อหาต่อ", "ง. ยืนเงียบจนกว่าไฟฟ้าจะกลับมาโดยไม่สื่อสารกับผู้ฟัง"] },
+        { id: "q16", ch: "5-8", num: "ข้อ 16 (บท 7)", q: "เมื่อเกษตรกรถามคำถามเชิงเทคนิคที่นักส่งเสริมการเกษตรยังไม่แน่ใจในข้อมูลตัวเลข ข้อใดคือการตอบที่เหมาะสมและมีจริยธรรมที่สุด?", opts: ["ก. ตอบตัวเลขประมาณการขึ้นมาเองเพื่อให้ดูรอบรู้", "ข. เปลี่ยนเรื่องคุยทันทีโดยไม่ตอบคำถาม", "ค. แจ้งว่าคำถามนี้ไม่เกี่ยวกับหัวข้อวันนี้", "ง. ขอบคุณสำหรับคำถาม ยอมรับอย่างตรงไปตรงมาว่าจะตรวจสอบข้อมูลที่แม่นยำและแจ้งกลับผ่านช่องทางที่นัดหมาย"] },
+        { id: "q17", ch: "5-8", num: "ข้อ 17 (บท 8)", q: 'ตามแบบจำลองการให้เหตุผลของ Toulmin (2003) ข้อความที่ว่า "ผลทดลองในแปลงสาธิต 3 ฤดูกาลพบว่าการใช้ปุ๋ยตามค่าวิเคราะห์ดินช่วยลดต้นทุนได้เฉลี่ยไร่ละ 650 บาท" ทำหน้าที่เป็นส่วนใด?', opts: ["ก. หลักฐานสนับสนุน (Data/Grounds)", "ข. เหตุผลวิบัติ (Fallacy)", "ค. ข้อโต้แย้ง (Rebuttal)", "ง. คำจำกัดความ (Qualifier)"] },
+        { id: "q18", ch: "5-8", num: "ข้อ 18 (บท 8)", q: 'ข้อความที่ว่า "อย่าไปเชื่อข้อเสนอเรื่องเกษตรอินทรีย์ของเขาเลย เขาเพิ่งเรียนจบใหม่ ยังไม่เคยทำนามาทั้งชีวิต" จัดเป็นเหตุผลวิบัติประเภทใด?', opts: ["ก. การด่วนสรุป (Hasty Generalization)", "ข. การโจมตีตัวบุคคล (Ad Hominem)", "ค. การบีบทางเลือกสองขั้ว (False Dilemma)", "ง. การอ้างความนิยม (Appeal to Popularity)"] },
+        { id: "q19", ch: "5-8", num: "ข้อ 19 (บท 8)", q: "ในการอภิปรายกลุ่ม การที่สมาชิกคนหนึ่งช่วยชวนเพื่อนที่ยังไม่ได้พูดให้แสดงความคิดเห็นและช่วยสรุปประเด็นที่เห็นพ้องกัน ตรงกับบทบาทใด?", opts: ["ก. บทบาทขัดขวางกลุ่ม", "ข. บทบาทมุ่งงานเพียงอย่างเดียว", "ค. การผสมผสานบทบาทมุ่งความสัมพันธ์ (Maintenance Role) และบทบาทมุ่งงาน (Task Role)", "ง. การผูกขาดการสนทนา"] },
+        { id: "q20", ch: "5-8", num: "ข้อ 20 (บท 8)", q: 'ลักษณะของ "ผู้ตามที่มีคุณภาพ (Effective Follower)" ในการอภิปรายกลุ่มคือข้อใด?', opts: ["ก. เห็นด้วยกับผู้นำทุกเรื่องโดยไม่ตั้งคำถาม", "ข. นั่งเงียบไม่แสดงความคิดเห็นใด ๆ", "ค. โต้แย้งผู้นำทุกประเด็นเพื่อแสดงความเหนือกว่า", "ง. รับฟังอย่างมีวิจารณญาณ เสนอข้อมูลสนับสนุนหรือข้อทักท้วงด้วยเหตุผลสุภาพ และร่วมรับผิดชอบมติกลุ่ม"] }
+      ];
+
+      let state = {
+        fontLarge: false,
+        dtopic: "1",
+        ref1: "",
+        ref2: "",
+        ref3: "",
+        mcq: {},
+        essay21: "",
+        essay22: "",
+        studentId: "",
+        studentName: "",
+        examActive: false,
+        examFinished: false,
+        examLocked: false,
+        violations: 0,
+        violationLogs: [],
+        questionOrder: []
+      };
+
+      let activeFilter = "all";
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) state = Object.assign(state, JSON.parse(raw));
+        } catch (e) {}
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      let toastTimer = null;
+      const toastEl = document.getElementById("toastMsg");
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 2200);
+      }
+
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { showToast(successMsg); }).catch(function () { fallbackCopy(text, successMsg); });
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(successMsg);
+        } catch (e) {
+          showToast("ไม่สามารถคัดลอกได้ กรุณาคัดลอกด้วยตนเอง");
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Font Size
+      const fontNormalBtn = document.getElementById("fontNormalBtn");
+      const fontLargeBtn = document.getElementById("fontLargeBtn");
+      function applyFontSize() {
+        document.documentElement.classList.toggle("font-large", Boolean(state.fontLarge));
+        fontNormalBtn.classList.toggle("active", !state.fontLarge);
+        fontLargeBtn.classList.toggle("active", Boolean(state.fontLarge));
+      }
+      fontNormalBtn.addEventListener("click", function () { state.fontLarge = false; applyFontSize(); saveState(); });
+      fontLargeBtn.addEventListener("click", function () { state.fontLarge = true; applyFontSize(); saveState(); });
+
+      // Simulation Scenarios & 4-Phase Timer (8.1)
+      const simScenarios = {
+        "1": {
+          title: 'สถานการณ์ที่ 1: ศึกแปลงนาลดเผา — ยุติการเผาตอซังข้าวเพื่อลด PM2.5 vs ต้นทุนไถกลบที่พุ่งสูง',
+          venue: "สถานที่จำลอง: ศาลาประชาคมตำบล",
+          context: "โจทย์ความขัดแย้ง: อบต. เสนอมาตรการงดเผาตอซัง 100% ในฤดูเก็บเกี่ยวหน้า แต่ชาวนากังวลเรื่องค่าจ้างรถไถกลบและเวลาเตรียมดินที่กระชั้นชิด กลุ่มต้องอภิปรายหาข้อตกลงร่วมกันที่ทำได้จริง",
+          roles: [
+            { name: "1. ผู้ดำเนินการอภิปราย (นักส่งเสริมการเกษตร)", goal: "เปิดเวที คุมเวลา 12 นาที เชื่อมโยงประเด็น (Task) และชวนทุกคนแสดงความเห็นอย่างเท่าเทียม (Maintenance)" },
+            { name: "2. ฝ่ายเสนอแนวทางใหม่ (นักวิชาการดิน/สิ่งแวดล้อม)", goal: "ใช้ข้อมูล Claim–Data–Warrant ชี้ผลดีของการไถกลบตอซังต่ออินทรียวัตถุในดินและการลดฝุ่น PM2.5" },
+            { name: "3. ฝ่ายตั้งข้อกังวล (ชาวนาอาวุโสพื้นที่ 30 ไร่)", goal: "สะท้อนต้นทุนค่าไถกลบ ค่าน้ำมัน และความเสี่ยงโรคแมลงสะสม พร้อมตั้งคำถามให้ตรวจสอบได้ (ระวังอย่าใช้เหตุผลวิบัติ)" },
+            { name: "4. ฝ่ายนวัตกรรม (เกษตรกรรุ่นใหม่ / กลุ่มเครื่องจักรกล)", goal: "เสนอทางเลือกแบบผสมผสาน เช่น รถอัดฟางขายสร้างรายได้ หรือจ้างไถกลบร่วมกันเป็นกลุ่มเพื่อลดต้นทุน" },
+            { name: "5. ผู้นำชุมชน / ผู้สรุปมติ (กำนันหรือประธานศูนย์ข้าวชุมชน)", goal: "ประนีประนอมข้อเห็นต่าง และสรุปมติทางออก 3 ข้อพร้อมแผนทดลองนำร่องภายใน 2 นาทีสุดท้าย" }
+          ]
+        },
+        "2": {
+          title: 'สถานการณ์ที่ 2: ทางแยกเกษตรผสมผสาน — เปลี่ยนไร่เชิงเดี่ยวเป็นเกษตรผสมผสานทั้งหมู่บ้านดีหรือไม่?',
+          venue: "สถานที่จำลอง: เวทีประชุมหมู่บ้าน",
+          context: "โจทย์ความขัดแย้ง: หมู่บ้านได้รับงบสนับสนุนโครงการปรับเปลี่ยนพื้นที่จากพืชเชิงเดี่ยว (อ้อย/มันสำปะหลัง) เป็นเกษตรผสมผสาน แต่เกษตรกรแบ่งเป็นสองฝ่ายระหว่างกลุ่มที่อยากกระจายความเสี่ยงกับกลุ่มที่กังวลเรื่องแหล่งน้ำและตลาด",
+          roles: [
+            { name: "1. ผู้ดำเนินการอภิปราย (นักส่งเสริมการเกษตร)", goal: "วางกรอบกติกาเวที ป้องกันการบีบทางเลือกสุดโต่ง (False Dilemma) และคุมบรรยากาศให้สร้างสรรค์" },
+            { name: "2. ฝ่ายเสนอ (ปราชญ์เกษตรผสมผสาน)", goal: "นำเสนอหลักฐานรายได้รายวัน–รายเดือนจากการปลูกพืชหลายชนิดและลดความเสี่ยงราคาผันผวน" },
+            { name: "3. ฝ่ายตั้งข้อกังวล (เกษตรกรไร่เชิงเดี่ยว)", goal: "ชี้ข้อจำกัดเรื่องระบบน้ำ แรงงานในครัวเรือน และสัญญาซื้อขายเดิมกับโรงงาน" },
+            { name: "4. ฝ่ายสนับสนุนข้อมูล (ผู้แทนธนาคาร/สหกรณ์ท้องถิ่น)", goal: "ให้ข้อมูลต้นทุนปรับแปลง ระยะเวลาคืนทุน และแนวทางแบ่งพื้นที่ทดลอง 20–30% ก่อน" },
+            { name: "5. ผู้นำชุมชน / ผู้สรุปมติ (ผู้ใหญ่บ้าน)", goal: "สรุปข้อตกลงแบบค่อยเป็นค่อยไปที่สอดคล้องกับศักยภาพน้ำและแรงงานของแต่ละครัวเรือน" }
+          ]
+        },
+        "3": {
+          title: 'สถานการณ์ที่ 3: ตลาดชุมชนยุคใหม่ — ขายตรงออนไลน์ผ่านเพจวิสาหกิจ vs รวบรวมขายผ่านสหกรณ์',
+          venue: "สถานที่จำลอง: ห้องประชุมสหกรณ์การเกษตร",
+          context: "โจทย์ความขัดแย้ง: ผลผลิตผลไม้และสินค้าแปรรูปของตำบลกำลังออกสู่ตลาดพร้อมกัน สมาชิกถกเถียงกันว่าควรทุ่มงบทำตลาดออนไลน์ขายตรงหรือรวบรวมขายผ่านสหกรณ์เพื่อความมั่นคงของปริมาณรับซื้อ",
+          roles: [
+            { name: "1. ผู้ดำเนินการอภิปราย (นักส่งเสริมการเกษตร)", goal: "จัดลำดับการนำเสนอหลักฐานของทั้งสองฝ่าย ชวนสมาชิกที่เงียบออกความเห็น และสรุปจุดร่วม" },
+            { name: "2. ฝ่ายขายตรงออนไลน์ (Young Smart Farmer)", goal: "แสดงตัวเลขส่วนต่างราคาที่สูงขึ้น การสร้างแบรนด์เรื่องราวท้องถิ่น และช่องทาง Live ขายตรง" },
+            { name: "3. ฝ่ายสหกรณ์ (กรรมการสหกรณ์การเกษตร)", goal: "ชี้ข้อดีของการรวบรวมผลผลิตปริมาณมาก ระบบคัดเกรด การลดความเสี่ยงขนส่ง และลูกค้าประจำ" },
+            { name: "4. ฝ่ายสมาชิกผู้ผลิต (แม่บ้านกลุ่มแปรรูป)", goal: "สะท้อนข้อจำกัดเรื่องทักษะดิจิทัล การแพ็กพัสดุ และความต้องการเงินสดหมุนเวียนที่แน่นอน" },
+            { name: "5. ประธานวิสาหกิจชุมชน / ผู้สรุปมติ", goal: "สรุปโมเดลตลาดคู่ขนาน (แบ่งเกรดพรีเมียมขายออนไลน์ + เกรดมาตรฐานผ่านสหกรณ์) อย่างชัดเจน" }
+          ]
+        },
+        "4": {
+          title: 'สถานการณ์ที่ 4: โครงการลดปุ๋ยเคมี 50% — ปรับใช้ปุ๋ยอินทรีย์ร่วมกับปุ๋ยสั่งตัดตามค่าวิเคราะห์ดิน',
+          venue: "สถานที่จำลอง: แปลงเรียนรู้ประจำตำบล",
+          context: "โจทย์ความขัดแย้ง: หน่วยงานเกษตรชวนหมู่บ้านเข้าร่วมโครงการลดปุ๋ยเคมีลงครึ่งหนึ่งเพื่อลดต้นทุน แต่เกษตรกรหลายรายเคยได้ยินข่าวจากตำบลอื่นว่าลดปุ๋ยแล้วผลผลิตลดลง จึงยังลังเลไม่กล้าเข้าร่วม",
+          roles: [
+            { name: "1. ผู้ดำเนินการอภิปราย (นักส่งเสริมการเกษตร)", goal: "คุมเวทีอย่างสุภาพ ใช้หลักรับฟัง–ให้เกียรติ และช่วยแยกแยะข้อเท็จจริงออกจากการด่วนสรุป (Hasty Generalization)" },
+            { name: "2. ฝ่ายวิชาการ (หมอดินอาสา)", goal: "ชี้แจงผลตรวจวิเคราะห์ดินและตัวเลขลดต้นทุนเฉลี่ยไร่ละ 400–650 บาท เมื่อใส่ปุ๋ยตามค่าวิเคราะห์ดิน" },
+            { name: "3. ฝ่ายตั้งข้อกังวล (เกษตรกรผู้ปลูกผักเศรษฐกิจ)", goal: "แสดงความห่วงใยเรื่องคุณภาพผิวผลผลิตและความเร็วในการโตของพืชหากลดปุ๋ยเคมีทันที" },
+            { name: "4. ฝ่ายต้นแบบ (เกษตรกรที่เคยทดลองแปลงสาธิต)", goal: "เล่าประสบการณ์จริงทั้งข้อดีและข้อจำกัดของการทำปุ๋ยหมักใช้เองและช่วงเปลี่ยนผ่านปีแรก" },
+            { name: "5. ผู้นำกลุ่มผู้ใช้น้ำ / ผู้สรุปมติ", goal: "สรุปแผนทดลองแบ่งแปลง 1 งานเพื่อเปรียบเทียบผลผลิตจริงร่วมกันในฤดูกาลนี้" }
+          ]
+        },
+        "5": {
+          title: 'สถานการณ์ที่ 5: จัดการขยะเกษตรและภาชนะสารเคมี — ให้เทศบาลเก็บทั้งหมด vs ตั้งธนาคารขยะเกษตรคัดแยกขาย',
+          venue: "สถานที่จำลอง: เวทีประชาคมสิ่งแวดล้อมตำบล",
+          context: "โจทย์ความขัดแย้ง: ชุมชนประสบปัญหาขยะพลาสติกคลุมดิน ถุงปุ๋ย และขวดสารเคมีตกค้างข้างคลองชลประทาน จึงต้องหาข้อสรุปว่าจะจ่ายค่าธรรมเนียมให้เทศบาลจัดเก็บทั้งหมด หรือตั้งจุดคัดแยกสร้างรายได้และแยกขยะอันตราย",
+          roles: [
+            { name: "1. ผู้ดำเนินการอภิปราย (นักส่งเสริมการเกษตร)", goal: "เชื่อมโยงมุมมองสุขภาพ สิ่งแวดล้อม และรายได้ พร้อมคุมเวลาให้ครบทุกช่วงอย่างสมดุล" },
+            { name: "2. ฝ่ายเสนอธนาคารขยะ (ผู้แทนกลุ่มเยาวชน/แม่บ้านเกษตร)", goal: "เสนอข้อมูลราคาคัดแยกถุงปุ๋ยและพลาสติกสะอาดที่สร้างกองทุนสวัสดิการชุมชนได้" },
+            { name: "3. ฝ่ายเสนอให้เทศบาลจัดเก็บ (เกษตรกรรายใหญ่)", goal: "ชี้ข้อจำกัดเรื่องเวลา แรงงาน และความปลอดภัยในการจัดการขวดสารเคมีอันตราย" },
+            { name: "4. ฝ่ายสาธารณสุข/อบต. (เจ้าหน้าที่สิ่งแวดล้อม)", goal: "ให้ข้อมูลข้อกำหนดความปลอดภัยในการแยกขวดสารเคมีออกจากขยะรีไซเคิลทั่วไป" },
+            { name: "5. ผู้นำชุมชน / ผู้สรุปมติ", goal: "สรุปแนวทางแยกขยะ 2 ระบบ (คัดแยกถุงปุ๋ยขายเข้ากองทุน + จุดรวบรวมขวดสารเคมีให้เทศบาลกำจัดถูกวิธี)" }
+          ]
+        }
+      };
+
+      const dTopicBtns = document.querySelectorAll("[data-dtopic]");
+      const simTitle = document.getElementById("simTitle");
+      const simContext = document.getElementById("simContext");
+      const simVenue = document.getElementById("simVenue");
+      const simRoleGrid = document.getElementById("simRoleGrid");
+
+      function applyDTopic() {
+        const key = simScenarios[state.dtopic] ? state.dtopic : "1";
+        state.dtopic = key;
+        dTopicBtns.forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-dtopic") === key);
+        });
+        const sc = simScenarios[key];
+        simTitle.textContent = sc.title;
+        simContext.textContent = sc.context;
+        simVenue.textContent = sc.venue;
+        simRoleGrid.innerHTML = "";
+        sc.roles.forEach(function (r) {
+          const card = document.createElement("div");
+          card.className = "role-card";
+          const nm = document.createElement("div");
+          nm.className = "role-name";
+          nm.textContent = r.name;
+          const gl = document.createElement("div");
+          gl.className = "role-goal";
+          gl.textContent = r.goal;
+          card.appendChild(nm);
+          card.appendChild(gl);
+          simRoleGrid.appendChild(card);
+        });
+      }
+
+      dTopicBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.dtopic = btn.getAttribute("data-dtopic");
+          applyDTopic();
+          saveState();
+        });
+      });
+
+      document.getElementById("randomSimBtn").addEventListener("click", function () {
+        const keys = Object.keys(simScenarios);
+        let next = keys[Math.floor(Math.random() * keys.length)];
+        if (next === state.dtopic && keys.length > 1) {
+          next = keys[(keys.indexOf(state.dtopic) + 1) % keys.length];
+        }
+        state.dtopic = next;
+        applyDTopic();
+        saveState();
+        showToast("สุ่มได้สถานการณ์ที่ " + next + " เรียบร้อยแล้ว");
+      });
+
+      // 4-Phase Simulation Timer (2m Open / 12m Discuss / 2m Summary / 4m Q&A)
+      const simPhases = {
+        open: { sec: 2 * 60, label: "ช่วงเปิดเวทีและแนะนำบทบาท (2 นาที): ปูบริบทสถานการณ์และแนะนำสมาชิกแต่ละฝ่าย" },
+        discuss: { sec: 12 * 60, label: "ช่วงอภิปรายจำลอง (12 นาที): ใช้เหตุผล Claim–Data–Warrant และคุมบทบาทสมดุล" },
+        summary: { sec: 2 * 60, label: "ช่วงสรุปมติกลุ่ม (2 นาที): ประมวลข้อตกลงร่วมกันและแนวทางปฏิบัติของชุมชน" },
+        qa: { sec: 4 * 60, label: "ช่วง Q&A และฟีดแบ็ก (4 นาที): ตอบคำถามเพื่อนร่วมชั้นและรับข้อเสนอแนะจากอาจารย์" }
+      };
+
+      let currentPhase = "discuss";
+      let discInterval = null;
+      let discSec = simPhases.discuss.sec;
+      const discTimer = document.getElementById("discTimer");
+      const discHint = document.getElementById("discHint");
+      const discStartBtn = document.getElementById("discStartBtn");
+      const phasePills = document.querySelectorAll("[data-phase]");
+
+      function fmtMMSS(sec) {
+        const s = Math.max(0, sec);
+        return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+      }
+
+      function renderDiscTimer() {
+        discTimer.textContent = fmtMMSS(discSec);
+        discTimer.classList.remove("warn", "over");
+        if (discSec === 0) {
+          discTimer.classList.add("over");
+          discHint.textContent = "หมดเวลาช่วงนี้แล้ว กรุณาสลับไปยังช่วงถัดไป";
+        } else if (discSec <= 30) {
+          discTimer.classList.add("warn");
+          discHint.textContent = "เหลือเวลาอีกไม่เกิน 30 วินาที เตรียมปิดประเด็นช่วงนี้";
+        } else {
+          discHint.textContent = simPhases[currentPhase].label;
+        }
+      }
+
+      function setPhase(phaseKey) {
+        if (discInterval) { clearInterval(discInterval); discInterval = null; }
+        currentPhase = phaseKey;
+        discSec = simPhases[phaseKey].sec;
+        discStartBtn.textContent = "เริ่มจับเวลา";
+        phasePills.forEach(function (p) {
+          p.classList.toggle("active", p.getAttribute("data-phase") === phaseKey);
+        });
+        renderDiscTimer();
+      }
+
+      phasePills.forEach(function (p) {
+        p.addEventListener("click", function () {
+          setPhase(p.getAttribute("data-phase"));
+        });
+      });
+
+      discStartBtn.addEventListener("click", function () {
+        if (discInterval) {
+          clearInterval(discInterval);
+          discInterval = null;
+          discStartBtn.textContent = "จับเวลาต่อ";
+          renderDiscTimer();
+        } else {
+          if (discSec <= 0) discSec = simPhases[currentPhase].sec;
+          discStartBtn.textContent = "หยุดชั่วคราว";
+          discInterval = setInterval(function () {
+            discSec -= 1;
+            if (discSec <= 0) {
+              discSec = 0;
+              clearInterval(discInterval);
+              discInterval = null;
+              discStartBtn.textContent = "เริ่มจับเวลา";
+              showToast("ครบเวลาช่วงนี้แล้ว");
+            }
+            renderDiscTimer();
+          }, 1000);
+          renderDiscTimer();
+        }
+      });
+
+      document.getElementById("discResetBtn").addEventListener("click", function () {
+        setPhase(currentPhase);
+      });
+
+      // Activity 8.2 Reflection Builder
+      const ref1 = document.getElementById("ref1");
+      const ref2 = document.getElementById("ref2");
+      const ref3 = document.getElementById("ref3");
+      const refCharCount = document.getElementById("refCharCount");
+
+      function updateRefCount() {
+        const chars = (ref1.value + ref2.value + ref3.value).replace(/\s/g, "").length;
+        refCharCount.textContent = "ความยาวบันทึกสะท้อนคิด: " + chars + " ตัวอักษร (เป้าหมาย 150–250 คำ)";
+      }
+
+      [ref1, ref2, ref3].forEach(function (el, idx) {
+        const key = "ref" + (idx + 1);
+        el.addEventListener("input", function () {
+          state[key] = el.value;
+          updateRefCount();
+          saveState();
+        });
+      });
+
+      document.getElementById("copyRefBtn").addEventListener("click", function () {
+        const txt = [
+          "ใบกิจกรรม 8.2: บันทึกสะท้อนคิดบทบาทผู้นำและผู้ตาม (713221-167 | ใบงานชิ้นที่ 6)",
+          "สถานการณ์จำลองที่อภิปราย: " + (simScenarios[state.dtopic] ? simScenarios[state.dtopic].title : state.dtopic),
+          "",
+          "1. บทบาทที่ตนเองปฏิบัติในกลุ่ม:\n" + (ref1.value.trim() || "-"),
+          "",
+          "2. การใช้เหตุผล Claim–Data–Warrant และจุดที่ควรปรับปรุง:\n" + (ref2.value.trim() || "-"),
+          "",
+          "3. บทเรียนเพื่อนำไปใช้ในเวทีชุมชนจริง:\n" + (ref3.value.trim() || "-")
+        ].join("\n");
+        copyText(txt, "คัดลอกใบกิจกรรม 8.2 เรียบร้อยแล้ว");
+      });
+
+      document.getElementById("printBtn").addEventListener("click", function () { window.print(); });
+
+      // Quiz 1 Exam Integrity Mode, Shuffling, Anti-Copy & 60-min Timer
+      const INSTRUCTOR_PIN = "713221";
+      const MAX_ALLOWED_VIOLATIONS = 3;
+      let examInterval = null;
+      let examSec = 60 * 60;
+      let lastViolationTs = 0;
+
+      const quizSection = document.getElementById("quiz1");
+      const examStartGate = document.getElementById("examStartGate");
+      const integrityBar = document.getElementById("integrityBar");
+      const integrityStatusText = document.getElementById("integrityStatusText");
+      const integrityLogSummary = document.getElementById("integrityLogSummary");
+      const examLockPanel = document.getElementById("examLockPanel");
+      const examContentArea = document.getElementById("examContentArea");
+      const studentIdInput = document.getElementById("studentIdInput");
+      const studentNameInput = document.getElementById("studentNameInput");
+      const examTimer = document.getElementById("examTimer");
+      const examTimerBtn = document.getElementById("examTimerBtn");
+      const quizMcqContainer = document.getElementById("quizMcqContainer");
+      const essay21 = document.getElementById("essay21");
+      const essay22 = document.getElementById("essay22");
+      const quizProgress = document.getElementById("quizProgress");
+      const violationModal = document.getElementById("violationModal");
+      const violationModalCard = document.getElementById("violationModalCard");
+      const violationModalTitle = document.getElementById("violationModalTitle");
+      const violationModalBody = document.getElementById("violationModalBody");
+
+      function shuffleIds(ids) {
+        const arr = ids.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const tmp = arr[i];
+          arr[i] = arr[j];
+          arr[j] = tmp;
+        }
+        return arr;
+      }
+
+      function ensureQuestionOrder() {
+        const allIds = quizMcqs.map(function (q) { return q.id; });
+        if (!Array.isArray(state.questionOrder) || state.questionOrder.length !== allIds.length) {
+          state.questionOrder = shuffleIds(allIds);
+        }
+      }
+
+      function requestExamFullscreen() {
+        try {
+          const el = document.documentElement;
+          if (!document.fullscreenElement && el.requestFullscreen) {
+            const p = el.requestFullscreen();
+            if (p && typeof p.catch === "function") p.catch(function () {});
+          }
+        } catch (e) {}
+      }
+
+      function stopExamTimer() {
+        if (examInterval) {
+          clearInterval(examInterval);
+          examInterval = null;
+        }
+        examTimerBtn.textContent = "เริ่มจับเวลาต่อ";
+      }
+
+      function startExamTimer() {
+        if (examInterval || state.examLocked) return;
+        if (examSec <= 0) examSec = 60 * 60;
+        examTimerBtn.textContent = "หยุดจับเวลา";
+        examInterval = setInterval(function () {
+          examSec -= 1;
+          examTimer.textContent = fmtMMSS(examSec);
+          if (examSec <= 0) {
+            stopExamTimer();
+            state.examLocked = true;
+            state.examActive = false;
+            syncExamUI();
+            saveState();
+            showToast("หมดเวลาสอบ 60 นาที ระบบล็อกข้อสอบแล้ว");
+          }
+        }, 1000);
+      }
+
+      function syncExamUI() {
+        const showContent = state.examActive || state.examLocked || state.examFinished;
+        examStartGate.classList.toggle("hidden", showContent);
+        examContentArea.classList.toggle("hidden", !showContent);
+        integrityBar.classList.toggle("hidden", !showContent);
+        examLockPanel.classList.toggle("hidden", !state.examLocked);
+
+        integrityBar.classList.remove("warn", "locked");
+        if (state.examLocked) {
+          integrityBar.classList.add("locked");
+          integrityStatusText.textContent = "สถานะ: ข้อสอบถูกล็อกอัตโนมัติ (ออกนอกหน้าจอเกิน 3 ครั้ง)";
+        } else if (state.examFinished) {
+          integrityStatusText.textContent = "สถานะ: เสร็จสิ้นการสอบแล้ว (พร้อมคัดลอกคำตอบส่งอาจารย์)";
+        } else if (state.violations > 0) {
+          integrityBar.classList.add("warn");
+          integrityStatusText.textContent = "สถานะ: กำลังสอบ — มีการแจ้งเตือนการออกนอกหน้าจอ!";
+        } else {
+          integrityStatusText.textContent = "สถานะ: กำลังสอบ (โหมดควบคุมการสอบทำงานอยู่)";
+        }
+
+        const logText = state.violationLogs.length > 0 ? " | เวลาที่ตรวจพบ: " + state.violationLogs.join(", ") : "";
+        integrityLogSummary.textContent = "จำนวนครั้งที่ออกนอกหน้าจอ: " + state.violations + " / " + MAX_ALLOWED_VIOLATIONS + " ครั้ง (เกิน 3 ครั้งล็อกอัตโนมัติ)" + logText;
+
+        // Disable/enable inputs when locked
+        const disableInputs = Boolean(state.examLocked);
+        quizMcqContainer.querySelectorAll('input[type="radio"]').forEach(function (r) {
+          r.disabled = disableInputs;
+        });
+        essay21.disabled = disableInputs;
+        essay22.disabled = disableInputs;
+      }
+
+      function recordViolation(reason) {
+        if (!state.examActive || state.examLocked || state.examFinished) return;
+        const now = Date.now();
+        if (now - lastViolationTs < 1200) return;
+        lastViolationTs = now;
+
+        state.violations += 1;
+        const timeStr = new Date().toLocaleTimeString("th-TH", { hour12: false });
+        state.violationLogs.push(timeStr + " (" + reason + ")");
+
+        if (state.violations > MAX_ALLOWED_VIOLATIONS) {
+          state.examLocked = true;
+          state.examActive = false;
+          stopExamTimer();
+          violationModalCard.classList.add("danger");
+          violationModalTitle.textContent = "ข้อสอบถูกล็อกอัตโนมัติ (ครั้งที่ " + state.violations + ")";
+          violationModalBody.textContent = "ระบบตรวจพบการออกนอกหน้าจอสอบเกิน 3 ครั้ง (" + reason + ") จึงล็อกข้อสอบอัตโนมัติ กรุณากดคัดลอกคำตอบพร้อมรายงานประวัติการสอบส่งให้อาจารย์ หรือแจ้งอาจารย์เพื่อปลดล็อก";
+        } else {
+          violationModalCard.classList.remove("danger");
+          violationModalTitle.textContent = "คำเตือนครั้งที่ " + state.violations + " / " + MAX_ALLOWED_VIOLATIONS + ": ออกนอกหน้าจอสอบ";
+          violationModalBody.textContent = "ระบบตรวจพบเหตุการณ์: " + reason + " เมื่อเวลา " + timeStr + " น. หากออกนอกหน้าจอเกิน 3 ครั้ง ข้อสอบจะถูกล็อกอัตโนมัติทันที";
+        }
+
+        violationModal.classList.remove("hidden");
+        syncExamUI();
+        saveState();
+      }
+
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden && state.examActive && !state.examLocked) {
+          recordViolation("สลับแท็บหรือพับหน้าต่าง");
+        }
+      });
+
+      window.addEventListener("blur", function () {
+        if (state.examActive && !state.examLocked) {
+          recordViolation("คลิกออกนอกหน้าต่างสอบ");
+        }
+      });
+
+      document.addEventListener("fullscreenchange", function () {
+        if (!document.fullscreenElement && state.examActive && !state.examLocked) {
+          recordViolation("ออกจากโหมดเต็มจอ");
+        }
+      });
+
+      // Anti-copy protection on Quiz 1 questions (still allows typing inside textareas/inputs)
+      quizSection.addEventListener("copy", function (e) {
+        if (state.examActive && e.target.tagName !== "TEXTAREA" && e.target.tagName !== "INPUT") {
+          e.preventDefault();
+          showToast("ปิดการคัดลอกโจทย์ระหว่างทำแบบทดสอบ");
+        }
+      });
+
+      quizSection.addEventListener("contextmenu", function (e) {
+        if (state.examActive && e.target.tagName !== "TEXTAREA" && e.target.tagName !== "INPUT") {
+          e.preventDefault();
+          showToast("ปิดเมนูคลิกขวาบนโจทย์ระหว่างทำแบบทดสอบ");
+        }
+      });
+
+      document.getElementById("closeViolationModalBtn").addEventListener("click", function () {
+        violationModal.classList.add("hidden");
+        if (state.examActive && !state.examLocked) {
+          requestExamFullscreen();
+        }
+      });
+
+      document.getElementById("startExamModeBtn").addEventListener("click", function () {
+        state.studentId = studentIdInput.value.trim();
+        state.studentName = studentNameInput.value.trim();
+        ensureQuestionOrder();
+        state.examActive = true;
+        state.examFinished = false;
+        state.examLocked = false;
+        renderQuizMcqs();
+        syncExamUI();
+        saveState();
+        requestExamFullscreen();
+        startExamTimer();
+        showToast("เริ่มทำแบบทดสอบในโหมดควบคุมการสอบแล้ว");
+      });
+
+      document.getElementById("previewExamBtn").addEventListener("click", function () {
+        ensureQuestionOrder();
+        state.examActive = false;
+        state.examFinished = true;
+        state.examLocked = false;
+        renderQuizMcqs();
+        syncExamUI();
+        saveState();
+        showToast("เปิดดูข้อสอบในโหมดตรวจทาน (ไม่จับสลับแท็บ)");
+      });
+
+      document.getElementById("reenterFullscreenBtn").addEventListener("click", function () {
+        requestExamFullscreen();
+      });
+
+      document.getElementById("finishExamBtn").addEventListener("click", function () {
+        state.examActive = false;
+        state.examFinished = true;
+        stopExamTimer();
+        syncExamUI();
+        saveState();
+        showToast("บันทึกสถานะเสร็จสิ้นการสอบแล้ว กดคัดลอกคำตอบส่งอาจารย์ได้");
+      });
+
+      document.getElementById("unlockExamBtn").addEventListener("click", function () {
+        const pinEl = document.getElementById("instructorPinInput");
+        if (pinEl.value.trim() === INSTRUCTOR_PIN) {
+          state.examLocked = false;
+          state.examActive = true;
+          state.violations = 0;
+          pinEl.value = "";
+          syncExamUI();
+          saveState();
+          requestExamFullscreen();
+          startExamTimer();
+          showToast("ปลดล็อกข้อสอบโดยอาจารย์เรียบร้อยแล้ว");
+        } else {
+          showToast("รหัสปลดล็อกไม่ถูกต้อง");
+        }
+      });
+
+      document.getElementById("reshuffleBtn").addEventListener("click", function () {
+        if (state.examLocked) {
+          showToast("ข้อสอบถูกล็อกอยู่ ไม่สามารถสุ่มใหม่ได้");
+          return;
+        }
+        state.questionOrder = shuffleIds(quizMcqs.map(function (q) { return q.id; }));
+        renderQuizMcqs();
+        syncExamUI();
+        saveState();
+        showToast("สุ่มลำดับข้อสอบปรนัย 20 ข้อใหม่แล้ว");
+      });
+
+      examTimerBtn.addEventListener("click", function () {
+        if (examInterval) {
+          stopExamTimer();
+        } else {
+          startExamTimer();
+        }
+      });
+
+      function updateQuizProgress() {
+        let done = 0;
+        quizMcqs.forEach(function (q) { if (state.mcq[q.id]) done += 1; });
+        if (essay21.value.trim().length > 0) done += 1;
+        if (essay22.value.trim().length > 0) done += 1;
+        quizProgress.textContent = "ทำไปแล้ว: " + done + " / 22 ข้อ";
+      }
+
+      function renderQuizMcqs() {
+        ensureQuestionOrder();
+        const byId = {};
+        quizMcqs.forEach(function (q) { byId[q.id] = q; });
+        quizMcqContainer.innerHTML = "";
+
+        let displayIdx = 0;
+        state.questionOrder.forEach(function (qid) {
+          const item = byId[qid];
+          if (!item) return;
+          if (activeFilter !== "all" && item.ch !== activeFilter) return;
+          displayIdx += 1;
+
+          const card = document.createElement("div");
+          card.className = "q-card";
+
+          const head = document.createElement("div");
+          head.className = "q-head";
+          const num = document.createElement("span");
+          num.className = "q-num";
+          num.textContent = "ลำดับที่ " + displayIdx + " • " + item.num;
+          const qText = document.createElement("div");
+          qText.className = "q-text";
+          qText.textContent = item.q;
+          head.appendChild(num);
+          head.appendChild(qText);
+
+          const optList = document.createElement("div");
+          optList.className = "opt-list";
+
+          item.opts.forEach(function (optText) {
+            const label = document.createElement("label");
+            label.className = "opt-label" + (state.mcq[item.id] === optText ? " selected" : "");
+            const radio = document.createElement("input");
+            radio.type = "radio";
+            radio.name = item.id;
+            radio.value = optText;
+            radio.checked = state.mcq[item.id] === optText;
+            radio.disabled = Boolean(state.examLocked);
+
+            radio.addEventListener("change", function () {
+              if (state.examLocked) return;
+              state.mcq[item.id] = optText;
+              optList.querySelectorAll(".opt-label").forEach(function (l) { l.classList.remove("selected"); });
+              label.classList.add("selected");
+              updateQuizProgress();
+              saveState();
+            });
+
+            const span = document.createElement("span");
+            span.textContent = optText;
+            label.appendChild(radio);
+            label.appendChild(span);
+            optList.appendChild(label);
+          });
+
+          card.appendChild(head);
+          card.appendChild(optList);
+          quizMcqContainer.appendChild(card);
+        });
+      }
+
+      document.querySelectorAll("[data-qfilter]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeFilter = btn.getAttribute("data-qfilter");
+          document.querySelectorAll("[data-qfilter]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+          renderQuizMcqs();
+        });
+      });
+
+      studentIdInput.addEventListener("input", function () { state.studentId = studentIdInput.value; saveState(); });
+      studentNameInput.addEventListener("input", function () { state.studentName = studentNameInput.value; saveState(); });
+      essay21.addEventListener("input", function () { state.essay21 = essay21.value; updateQuizProgress(); saveState(); });
+      essay22.addEventListener("input", function () { state.essay22 = essay22.value; updateQuizProgress(); saveState(); });
+
+      document.getElementById("copyQuizBtn").addEventListener("click", function () {
+        const statusStr = state.examLocked ? "ถูกล็อกอัตโนมัติ (ออกนอกหน้าจอเกิน 3 ครั้ง)" : (state.examFinished ? "เสร็จสิ้นการสอบ" : "กำลังสอบ");
+        const lines = [
+          "คำตอบแบบทดสอบย่อยครั้งที่ 1 (บทที่ 1–8 | 713221-167)",
+          "รหัสนักศึกษา: " + (state.studentId || "-") + " | ชื่อ–สกุล: " + (state.studentName || "-"),
+          "สถานะการสอบ: " + statusStr,
+          "รายงานการสลับหน้าจอ (Integrity Log): " + state.violations + " ครั้ง" + (state.violationLogs.length ? " [" + state.violationLogs.join(" ; ") + "]" : " [ปกติ ไม่มีการออกนอกหน้าจอ]"),
+          ""
+        ];
+        // Sort back to original Q1-Q20 order for easy instructor grading
+        quizMcqs.forEach(function (item) {
+          lines.push(item.num + ": " + (state.mcq[item.id] || "ยังไม่ได้ตอบ"));
+        });
+        lines.push("", "ข้อที่ 21 (อัตนัย 5 คะแนน):\n" + (essay21.value.trim() || "ยังไม่ได้ตอบ"));
+        lines.push("", "ข้อที่ 22 (อัตนัย 5 คะแนน):\n" + (essay22.value.trim() || "ยังไม่ได้ตอบ"));
+        copyText(lines.join("\n"), "คัดลอกคำตอบและรายงานความสุจริตการสอบเรียบร้อยแล้ว");
+      });
+
+      document.getElementById("clearQuizBtn").addEventListener("click", function () {
+        if (state.examLocked) {
+          showToast("ข้อสอบถูกล็อกอยู่ กรุณาติดต่ออาจารย์");
+          return;
+        }
+        state.mcq = {};
+        state.essay21 = "";
+        state.essay22 = "";
+        essay21.value = "";
+        essay22.value = "";
+        renderQuizMcqs();
+        updateQuizProgress();
+        saveState();
+        showToast("ล้างคำตอบแบบทดสอบย่อยเรียบร้อยแล้ว");
+      });
+
+      // Scroll Progress & Active Nav
+      const progressBar = document.getElementById("readingProgress");
+      const navPills = document.querySelectorAll(".nav-pill");
+      const sections = ["overview", "lecture", "activities", "quiz1"].map(function (id) {
+        return document.getElementById(id);
+      });
+
+      function onScroll() {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+        progressBar.style.width = pct + "%";
+
+        let currentId = "overview";
+        const offset = window.scrollY + 130;
+        sections.forEach(function (sec) {
+          if (sec && sec.offsetTop <= offset) currentId = sec.id;
+        });
+        navPills.forEach(function (pill) {
+          pill.classList.toggle("active", pill.getAttribute("data-section") === currentId);
+        });
+      }
+
+      window.addEventListener("scroll", onScroll, { passive: true });
+
+
+      // Google Sheets Direct Submission (Submissions_Week8)
+      const refSubmitStatus = document.getElementById("refSubmitStatus");
+      const quizSubmitStatus = document.getElementById("quizSubmitStatus");
+      const submitRefBtn = document.getElementById("submitRefBtn");
+      const submitQuizBtn = document.getElementById("submitQuizBtn");
+      const submitQuizBottomBtn = document.getElementById("submitQuizBottomBtn");
+
+      function setW8Status(el, type, msg) {
+        if (!el) return;
+        el.className = "submit-status-banner show " + type;
+        el.textContent = msg;
+      }
+
+      async function sendWeek8Payload(mode) {
+        const sid = (studentIdInput.value || state.studentId || "").trim();
+        const sname = (studentNameInput.value || state.studentName || "").trim();
+        const statusEl = mode === "ref" ? refSubmitStatus : quizSubmitStatus;
+
+        if (!sid || !sname) {
+          setW8Status(statusEl, "error", "กรุณากรอกรหัสนักศึกษาและชื่อ–นามสกุลในช่องข้อมูลผู้เข้าสอบด้านล่าง (หัวข้อ Quiz 1) ก่อนกดส่งคำตอบ");
+          studentIdInput.scrollIntoView({ behavior: "smooth", block: "center" });
+          studentIdInput.focus();
+          showToast("กรุณากรอกรหัสนักศึกษาและชื่อ–นามสกุลก่อนส่ง");
+          return;
+        }
+
+        if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.indexOf("YOUR_APPS_SCRIPT_WEB_APP_URL") !== -1) {
+          setW8Status(statusEl, "info", "ยังไม่ได้ตั้งค่าลิงก์ Google Apps Script (APPS_SCRIPT_URL) ในไฟล์ HTML — อาจารย์สามารถวาง URL เว็บแอปจากไฟล์ Code.gs หรือให้นักศึกษากด 'คัดลอกสำรอง' ชั่วคราวได้");
+          showToast("ยังไม่ได้ตั้งค่า URL ของ Google Apps Script");
+          return;
+        }
+
+        const hasRef = Boolean((ref1.value || "").trim() || (ref2.value || "").trim() || (ref3.value || "").trim());
+        const submitType = mode === "ref" ? "ใบงาน 8.2" : (hasRef ? "ใบงาน 8.2 + Quiz 1" : "Quiz 1");
+        const examStatusStr = state.examLocked
+          ? "ถูกล็อกอัตโนมัติ (ออกนอกหน้าจอเกิน 3 ครั้ง)"
+          : (state.examFinished ? "ส่งข้อสอบแล้ว (ปกติ)" : "ส่งข้อสอบ (ปกติ)");
+
+        // Normalize MCQ answers by original q1..q20 IDs regardless of shuffle order
+        const normalizedMcq = {};
+        quizMcqs.forEach(function (item) {
+          if (state.mcq && state.mcq[item.id]) {
+            normalizedMcq[item.id] = state.mcq[item.id];
+          }
+        });
+
+        const payload = {
+          courseCode: "713221-167",
+          week: "Week8",
+          submitType: submitType,
+          studentId: sid,
+          studentName: sname,
+          studentGroup: "ส่งเสริมการเกษตร ปี 2",
+          ref1: (ref1.value || "").trim(),
+          ref2: (ref2.value || "").trim(),
+          ref3: (ref3.value || "").trim(),
+          mcqAnswers: mode === "ref" ? {} : normalizedMcq,
+          essay21: mode === "ref" ? "" : (essay21.value || "").trim(),
+          essay22: mode === "ref" ? "" : (essay22.value || "").trim(),
+          examStatus: mode === "ref" ? "" : examStatusStr,
+          violations: mode === "ref" ? 0 : (state.violations || 0),
+          violationLogs: mode === "ref" ? [] : (state.violationLogs || []),
+          remainingTime: mode === "ref" ? "" : fmtMMSS(typeof examSecondsLeft === "number" ? examSecondsLeft : 0)
+        };
+
+        if (submitRefBtn) submitRefBtn.disabled = true;
+        if (submitQuizBtn) submitQuizBtn.disabled = true;
+        if (submitQuizBottomBtn) submitQuizBottomBtn.disabled = true;
+        setW8Status(statusEl, "info", "กำลังส่งข้อมูล (" + submitType + ") เข้าแท็บ Submissions_Week8 กรุณารอสักครู่...");
+
+        try {
+          const resp = await fetch(APPS_SCRIPT_URL, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload)
+          });
+          const res = await resp.json();
+          if (res && res.ok) {
+            if (mode === "quiz") {
+              state.examFinished = true;
+              stopExamTimer();
+              syncExamUI();
+              saveState();
+            }
+            setW8Status(statusEl, "success", "✓ " + (res.message || "บันทึกคำตอบเรียบร้อยแล้ว") + " | เวลาบันทึก: " + (res.timestamp || "-") + " | แท็บปลายทาง: " + (res.sheet || "Submissions_Week8"));
+            showToast("ส่งข้อมูลเข้า Google Sheets สำเร็จ!");
+          } else {
+            throw new Error((res && res.error) ? res.error : "ไม่สามารถยืนยันการบันทึกได้");
+          }
+        } catch (err) {
+          setW8Status(statusEl, "error", "ส่งคำตอบไม่สำเร็จ: " + err.message + " — กรุณาลองกดส่งใหม่อีกครั้ง หรือกด 'คัดลอกสำรอง' เก็บไว้ก่อน");
+          showToast("เกิดข้อผิดพลาดในการส่งคำตอบ กรุณาลองใหม่");
+        } finally {
+          if (submitRefBtn) submitRefBtn.disabled = false;
+          if (submitQuizBtn) submitQuizBtn.disabled = false;
+          if (submitQuizBottomBtn) submitQuizBottomBtn.disabled = false;
+        }
+      }
+
+      if (submitRefBtn) submitRefBtn.addEventListener("click", function () { sendWeek8Payload("ref"); });
+      if (submitQuizBtn) submitQuizBtn.addEventListener("click", function () { sendWeek8Payload("quiz"); });
+      if (submitQuizBottomBtn) submitQuizBottomBtn.addEventListener("click", function () { sendWeek8Payload("quiz"); });
+
+      // Initialize
+      loadState();
+      applyFontSize();
+      applyDTopic();
+      renderDiscTimer();
+      ref1.value = state.ref1 || "";
+      ref2.value = state.ref2 || "";
+      ref3.value = state.ref3 || "";
+      updateRefCount();
+      studentIdInput.value = state.studentId || "";
+      studentNameInput.value = state.studentName || "";
+      essay21.value = state.essay21 || "";
+      essay22.value = state.essay22 || "";
+      renderQuizMcqs();
+      syncExamUI();
+      updateQuizProgress();
+      onScroll();
+    })();
+  </script>
+</body>
+</html>
